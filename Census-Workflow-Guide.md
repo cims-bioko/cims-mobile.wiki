@@ -66,7 +66,7 @@ This will push all the forms up to the server.
 ### Check the Server
 
 Go to the [server](http://bioko-cims-test.rcg.usm.maine.edu:8080/openhds/login.faces) and login with the same credentials as the tablet's supervisor: **username**: `admin` **password**: `test`.
-Click `Utility Routines` in menu on the left and click `Tasks` underneath it.
+Click `Utility Routines` in the menu on the left and click `Tasks` underneath it.
 
 In the text field labeled: `Round Number` write the number `1`.
 
