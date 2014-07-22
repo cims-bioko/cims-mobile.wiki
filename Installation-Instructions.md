@@ -79,8 +79,17 @@ Finally, you must download fresh form definitions.  These are what field workers
 #### Install OpenHDS
 The next step is to download and install the new .apk file that contains the OpenHDS app.  You can find a link to the latest .apk file at the [[Release Notes]] page.  These installation instructions should work with the latest release, at the top of the page.
 
+##### Get the .apk file
 * With your device's browser, navigate to one of the .apk file links on the [[Release Notes]] page.  It should start to download automatically.
   * When the download finishes, the app may begin to install automatically.  If not, launch your device's Downloads app and find the file named `openhds-tablet.apk`.  Click on it to begin installation.
 * You may be prompted to “Complete action using…” Choose the `Package Installer`.
 * You may be prompted to allow allow certain permissions for the app. Click `Install` or `Yes`, depending on device.
 * You may be prompted to verify that you want to install the app from a non-Market source. Click 'Yes' or 'Okay'
+
+##### Configure OpenHDS
+Finally you must set the address of the OpenHDS server:
+* Start the OpenHDS app.
+* Click the `Preferences` button in top right corner.
+* Click on `OpenHDS Server URL`.
+* Enter the address of our OpenHDS server
+   * http://bioko-cims-test.rcg.usm.maine.edu:8080/openhds
