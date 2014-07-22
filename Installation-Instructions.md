@@ -35,5 +35,5 @@ The next step is to download and install the new .apk file that contains the Ope
 * With your device's browser, navigate to one of the .apk file links on the [[Release Notes]] page.  It should start to download automatically.
   * When the download finishes, the app may begin to install automatically.  If not, launch your device's Downloads app and find the file named `openhds-tablet.apk`.  Click on it to begin installation.
 * You may be prompted to “Complete action using…” Choose the “Package Installer”.
-* You may be prompted to allow allow certain permissions for the application. Click `Install` or `Yes`, depending on device.
+* You may be prompted to allow allow certain permissions for the app. Click `Install` or `Yes`, depending on device.
 * You may be prompted to verify that you want to install the app from a non-Market source. Click 'Yes' or 'Okay'
