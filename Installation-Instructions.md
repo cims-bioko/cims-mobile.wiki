@@ -4,7 +4,7 @@ Here are instructions for installing the OpenHDS and ODK Collect mobile apps on 
 Before installing the software you must allow non-Market apps to be installed on your device:
 * Go into your device’s main menu.
 * Find the `Settings` icon and click it
-* You must now find the option to allow installation of non-Market apps, or apps from sources other than the Google Play Store.  This is most likely found in either:
+* You must now find the option to allow installation of non-Market apps, or apps from sources other than the Google Play Store.  This is most likely found in one of the following places:
    * The `Security` section of your device’s settings
    * The `Applications` section of your device’s settings
    * The `Developer Options` section of your device’s settings
