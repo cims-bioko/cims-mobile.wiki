@@ -34,6 +34,7 @@ Now you should install a fresh version of ODK Collect.  You can install it like 
 * Go to the Android `Market` or `Play Store` and search for ODK Collect.  The correct app has a small clipboard icon and is authored by OPEN DATA KIT.
 * Install this app. 	 	
 
+##### Configure to work with OpenHDS
 After ODK Collect finishes installing, you must configure it to work with OpenHDS:
 * Launch the ODK Collect app
 * Click the menu button.  This is often in the top right corner of the screen, with an icon that looks like 3 squares.
@@ -43,6 +44,7 @@ After ODK Collect finishes installing, you must configure it to work with OpenHD
 * In the USER INTERFACE section, deselect all items, except
    * `Default to finalized`
 
+##### Configure for security
 You must also configure ODK Collect for security.  This restricts access to some data and helps OpenHDS to encrypt the forms on your device.
 * Navigate back to ODK Collect’s main screen. 
 * Click the menu button.  This is often in the top right corner of the screen, with an icon that looks like 3 squares.
@@ -56,6 +58,7 @@ You must also configure ODK Collect for security.  This restricts access to some
    * `Change Language`
    * `Go To Prompt`
 
+##### Remove old forms
 You must also delete and old forms that are still saved on your device:
 * Navigate back to ODK Collect’s main screen. 
 * Click the `Delete Saved Form` button.
@@ -66,6 +69,7 @@ You must also delete and old forms that are still saved on your device:
 * Click `Toggle All` to select all forms listed.
 * Click `Delete Selected` to remove any old blank form definitions.
 
+##### Get fresh forms
 Finally, you must download fresh form definitions.  These are what field workers will fill out:
 * Navigate back to ODK Collect’s main screen. 
 * Click the `Get Blank Form` button.
@@ -77,6 +81,6 @@ The next step is to download and install the new .apk file that contains the Ope
 
 * With your device's browser, navigate to one of the .apk file links on the [[Release Notes]] page.  It should start to download automatically.
   * When the download finishes, the app may begin to install automatically.  If not, launch your device's Downloads app and find the file named `openhds-tablet.apk`.  Click on it to begin installation.
-* You may be prompted to “Complete action using…” Choose the “Package Installer”.
+* You may be prompted to “Complete action using…” Choose the `Package Installer`.
 * You may be prompted to allow allow certain permissions for the app. Click `Install` or `Yes`, depending on device.
 * You may be prompted to verify that you want to install the app from a non-Market source. Click 'Yes' or 'Okay'
