@@ -57,7 +57,7 @@ Once again log in as a supervisor with the credentials **username**: `admin` **p
 
 ### Send the Forms to the Server
 
-Press the send forms button, this will launch ODKCollect. 
+Press the `Send Forms` button, this will launch ODKCollect. 
 
 Click the `Toggle All` button followed by the `Send Selected` button.
 
