@@ -29,6 +29,44 @@ In order to do this:
 
 `Clear Data`, `Clear Cache`, and `Uninstall` are all necessary in order to prevent unexpected behavior.
 
+#### Install ODK Collect
+Now you should install a fresh version of ODK Collect.  You can install it like any other Android app:
+* Go to the Android `Market` or `Play Store` and search for ODK Collect.  The correct app has a small clipboard icon and is authored by OPEN DATA KIT.
+* Install this app. 	 	
+
+After ODK Collect finishes installing, you must configure it to communicate with the correct server:
+* Launch the ODK Collect app
+* Click the menu button.  This is usually in the top right corner of the screen, with an icon that looks like 3 squares.
+* Click on `General Settings`.
+* Under the SERVER SETTINGS section change the URL to our OpenHDS server: 
+  * http://bioko-cims-test.rcg.usm.maine.edu:8080/ODKAggregate
+
+You should now set the admin password for ODK Collect and configure what options are available to the general user. These steps ensure that the data on the tablet remains secure and encrypted, and that the only way to meaningfully interact with the forms is through the OpenHDS application itself. From the ODK Collect main screen:
+
+1. Click the menu symbol in the top right corner that looks like 3 squares and select “Admin Settings”.
+2. Select “Admin Password”
+3. Create an admin password (for our immediate purposes, “test” is fine)
+4. Back within Admin Settings, deselect all items except for the following three: “Get Blank Form,” “Change Language,” and “Go To Prompt.” Again, those three items should be the only ones selected on this screen.
+5. Next, scroll to the top of this Admin Settings screen and select “General Settings.”
+6. Here, make sure “Default to finalized” is selected. It is the only checkbox that needs to be selected.
+
+
+You must also delete and old forms that are still saved on your device:
+* Navigate back to ODK Collect’s main screen. 
+* Click the `Delete Saved Form` button.
+* Click on the `SAVED FORMS` tab.
+* Click `Toggle All` to select all forms listed.
+* Click `Delete Selected` to remove any old forms that were filled out.
+* Click on the `BLANK FORMS` tab.
+* Click `Toggle All` to select all forms listed.
+* Click `Delete Selected` to remove any old blank form definitions.
+
+Finally, you must download fresh form definitions.  These are what field workers will fill out:
+* Navigate back to ODK Collect’s main screen. 
+* Click the `Get Blank Form` button.
+* Click `Toggle All` to select all forms listed.
+* Click `Get Selected`
+
 #### Install OpenHDS
 The next step is to download and install the new .apk file that contains the OpenHDS app.  You can find a link to the latest .apk file at the [[Release Notes]] page.  These installation instructions should work with the latest release, at the top of the page.
 
