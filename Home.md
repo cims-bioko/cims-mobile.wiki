@@ -1,5 +1,5 @@
-Welcome to the OpenHDS Mobile Bioko Project wiki.
+Welcome to the wiki for the [Bioko Island OpenHDS project](About)
 
-* [[Installation Instructions]]
-* [[Release Notes]]
-* [[About]]
+Here are some notes about the [latest release](Release Notes).
+
+Here are some basic [[Installation Instructions]].
