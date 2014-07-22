@@ -17,7 +17,7 @@ If you already have OpenHDS and ODK installed, you must completely remove them a
 In order to do this:
 * Navigate to your device’s `Settings` icon and click it
 * Find the `Application Manager` in the settings and click it
-* Make sure the tab at the top of the list of applications says `Downloaded`
+* Click on the `Downloaded` tab
 * Find ODK Collect and click all three of the following: 
    * `Clear Data`
    * `Clear Cache`
