@@ -59,7 +59,7 @@ You must also configure ODK Collect for security.  This restricts access to some
    * `Go To Prompt`
 
 ##### Remove old forms
-You must also delete and old forms that are still saved on your device:
+You must also delete any old forms that are still saved on your device:
 * Navigate back to ODK Collect’s main screen. 
 * Click the `Delete Saved Form` button.
 * Click on the `SAVED FORMS` tab.
