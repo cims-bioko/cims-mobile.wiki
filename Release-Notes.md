@@ -3,8 +3,8 @@ This milestone includes a major new feature for *Update* data collection.  The a
 
 ##### Download
 The Android .apk file for this milestone is available at Dropbox (either link works):
-* https://www.dropbox.com/s/wyuz8dyvlw4e2zr/openhds-tablet-24July2013.apk
-* http://tinyurl.com/n6umpkc
+* https://www.dropbox.com/s/u127mmuh5opvglg/opends-tablet-24July2014.apk
+* https://db.tt/xHZczqog
 
 ##### Workflows
 Two new wiki pages document some usage and expected behavior for Census data collection and the new Update data collection:
