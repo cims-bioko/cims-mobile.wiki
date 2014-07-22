@@ -1,5 +1,5 @@
 #### 24July2014
-This milestone includes a major new feature related to Update data collection.  It now supports both Census and Update data collection.  It also includes several smaller enhancements and bug fixes.
+This milestone includes a major new feature for *Update* data collection.  The app now supports both *Census* and *Update* data collection.  It also includes several smaller enhancements and bug fixes.
 
 ##### Download
 The Android .apk file for this milestone is available at Dropbox (either link works):
