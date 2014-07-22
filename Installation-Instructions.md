@@ -30,12 +30,10 @@ In order to do this:
 `Clear Data`, `Clear Cache`, and `Uninstall` are all necessary in order to prevent unexpected behavior.
 
 #### Install OpenHDS
-The next step is to download and install the new .apk file that contains the OpenHDS app.  You can find a link to the latest .apk file at the [[Release Notes]] page.  These installation instructions are expected to work with the latest release, at the top of the pate.
+The next step is to download and install the new .apk file that contains the OpenHDS app.  You can find a link to the latest .apk file at the [[Release Notes]] page.  These installation instructions should work with the latest release, at the top of the page.
 
-
-Navigate to the provided link with your device’s browser - it should start to download automatically.
-Navigate to where the .apk was installed and click on it to install. The easiest way to do this if it does not automatically prompt you after the download has finished is to go into your device’s menu and find the “Downloads” icon - the .apk should be listed there.
-After clicking the .apk you may be prompted to “Complete action using…” The default application on Android devices is called “Package Installer”, so choose this.
-After clicking “Package Installer” you may be prompted to allow the application’s access permissions. Click “Install” or “Yes,” depending on your version of the Android OS.
-Because the .apk you’re installing is from a non-Market source, you may be prompted to verify that you want to install it. Click “yes” or “okay” to any verification prompts. 
-
+* With your device's browser, navigate to one of the .apk file links on the [[Release Notes]] page.  It should start to download automatically.
+  * When the download finishes, the app may begin to install automatically.  If not, launch your device's Downloads app and find the file named `openhds-tablet.apk`.  Click on it to begin installation.
+* You may be prompted to “Complete action using…” Choose the “Package Installer”.
+* You may be prompted to allow allow certain permissions for the application. Click `Install` or `Yes`, depending on device.
+* You may be prompted to verify that you want to install the app from a non-Market source. Click 'Yes' or 'Okay'
