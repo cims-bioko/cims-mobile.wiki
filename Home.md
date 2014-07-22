@@ -1,5 +1,11 @@
 Welcome to the wiki for the [Bioko Island OpenHDS project](About)
 
-Here are some notes about the [latest release](Release Notes).
+#### Getting Started
+Here are some pages to help you install the latest release:
+* [[Installation Instructions]]
+* [[Release Notes]]
 
-Here are some basic [[Installation Instructions]].
+#### Workflows
+Here are some pages that demonstrate specific ways to use the app:
+* Census data collection (in progress)
+* Update data collection (in progress)
