@@ -1,6 +1,6 @@
 Welcome to the OpenHDS Mobile Bioko Project wiki.
 
-* Installation Instructions
+* [Installation Instructions](https://github.com/USM-RCG/openhds-tablet/wiki/Installation-Instructions)
 * Current Release
 * Previous Releases
 * About
