@@ -7,7 +7,7 @@ The Android .apk file for this milestone is available at Dropbox (either link wo
 * http://tinyurl.com/n6umpkc
 
 ##### Workflows
-Two new wiki pages document some usage and expected behavior for Census Update data collection:
+Two new wiki pages document some usage and expected behavior for Census data collection and the new Update data collection:
 * [[Census Workflow Guide]]
 * [[Update Workflow Guide]]
 
