@@ -1,6 +1,6 @@
 The steps below assume that you've either followed the Census Workflow Guide or already have individuals on the tablet that have been synced with the server. If using your own data, the guide below should still be helpful - only the hierarchy navigation steps will be different.
 
-On opening the OpenHDS Mobile application, make sure you have the most up to date data by logging in as a supervisor and hitting the `Sync Database` and `Sync Field Workers` buttons. Once the sync is complete, you can log in as a Field Worker. You will then be presented with the Field Worker portal, which displays the various activities available to each Field Worker. Select `Update Activity`. 
+On opening the OpenHDS Mobile application, make sure you have the most current data by logging in as a supervisor and hitting the `Sync Database` and `Sync Field Workers` buttons. Once the sync is complete, you can log in as a Field Worker. You will then be presented with the Field Worker portal, which displays the various activities available to each Field Worker. Select `Update Activity`. 
 
 Next, navigate down the location hierarchy to find the household created during the Census guide. The sequence is: `Bioko -> Bioko Norte -> Baney -> BA02 -> M0401 -> S071 -> MyLocation`. After selecting the household, you should see the option to `Start a Visit`. Each update demographic event - such as a migration or pregnancy outcome, for example - will correspond to the ID of a particular visit. Begin the household visit by pressing the button.
 
