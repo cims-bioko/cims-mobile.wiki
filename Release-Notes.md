@@ -12,7 +12,7 @@ Two new wiki pages document some usage and expected behavior for Census data col
 * [[Update Workflow Guide]]
 
 ##### Update data collection
-The major new Update data collection includes:
+Update data collection is a major new feature.  It includes:
 * When a field worker logs in, they are presented with a choice of Census or Update data collection. 
 * A new type of navigation which presents new forms that field workers may fill out.
    * *Visit* forms make a record of whenever a field worker visits a household.
