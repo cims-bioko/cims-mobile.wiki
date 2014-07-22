@@ -1,7 +1,7 @@
 This guide will follow the creation of a household visit and registering an out migration for an existing individual.
 
 ###Setup
-The steps below assume that you've either followed the Census Workflow Guide or already have individuals on the tablet that have been synced with the server. If using your own data, the guide below should still be helpful - only the hierarchy navigation steps will be different.
+The steps below assume that you've either followed the [Census Workflow Guide](https://github.com/USM-RCG/openhds-tablet/wiki/Census-Workflow) or already have individuals on the tablet that have been synced with the server. If using your own data, the guide below should still be helpful - only the hierarchy navigation steps will be different.
 
 On opening the OpenHDS Mobile application, make sure you have the most current data by logging in as a supervisor and hitting the `Sync Database` and `Sync Field Workers` buttons. Once the sync is complete, you can log in as a Field Worker. You will then be presented with the Field Worker portal, which displays the various activities available to each Field Worker. Select `Update Activity`. 
 
