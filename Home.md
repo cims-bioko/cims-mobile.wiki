@@ -7,5 +7,5 @@ Here are some pages to help you install the latest release:
 
 #### Workflows
 Here are some pages that demonstrate specific ways to use the app:
-* Census data collection (in progress)
-* Update data collection (in progress)
+* [[Census Workflow Guide]] (in progress)
+* [[Update Workflow Guide]] (in progress)
