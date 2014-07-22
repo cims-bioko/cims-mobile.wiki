@@ -34,18 +34,16 @@ Now you should install a fresh version of ODK Collect.  You can install it like 
 * Go to the Android `Market` or `Play Store` and search for ODK Collect.  The correct app has a small clipboard icon and is authored by OPEN DATA KIT.
 * Install this app. 	 	
 
-After ODK Collect finishes installing, you must configure it to communicate with the correct server:
+After ODK Collect finishes installing, you must configure it to work with OpenHDS:
 * Launch the ODK Collect app
 * Click the menu button.  This is often in the top right corner of the screen, with an icon that looks like 3 squares.
 * Click on `General Settings`.
-* Under the SERVER SETTINGS section enter the URL for our OpenHDS server: 
+* In the SERVER SETTINGS section click on `URL` and enter the address of our OpenHDS server: 
   * http://bioko-cims-test.rcg.usm.maine.edu:8080/ODKAggregate
+* In the USER INTERFACE section, deselect all items, except
+   * `Default to finalized`
 
-5. Next, scroll to the top of this Admin Settings screen and select “General Settings.”
-6. Here, make sure “Default to finalized” is selected. It is the only checkbox that needs to be selected.
-
-
-You must also configure ODK Collect to work along side OpenHDS app.  This helps keep collected data safe and encrypted.
+You must also configure ODK Collect for security.  This restricts access to some data and helps OpenHDS to encrypt the forms on your device.
 * Navigate back to ODK Collect’s main screen. 
 * Click the menu button.  This is often in the top right corner of the screen, with an icon that looks like 3 squares.
 * Click on `Admin Settings`.
