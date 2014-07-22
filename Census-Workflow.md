@@ -65,7 +65,7 @@ This will push all the forms up to the server.
 
 #8. Check the Server
 
-Go to the [server](http://bioko-cims-test.rcg.usm.maine.edu:8080/openhds/login.faces) and login with the same credentials as the tablet's supervisor: *username**: 'admin' **password**: 'test'.
+Go to the [server](http://bioko-cims-test.rcg.usm.maine.edu:8080/openhds/login.faces) and login with the same credentials as the tablet's supervisor: **username**: 'admin' **password**: 'test'.
 
 Click "Utility Routines" in menu on the left and click "Tasks" underneath it.
 
