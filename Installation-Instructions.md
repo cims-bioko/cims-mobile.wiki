@@ -50,6 +50,7 @@ You must also configure ODK Collect for security.  This restricts access to some
 * Click on `Admin Password` and enter a new password.  You must enter the password twice, for verification.
 * In the USER CAN ACCESS MAIN MENU ITEMS section, deselect all items, except
   * `Get Blank Form`
+  * `Delete Saved Form`
 * In the USER CAN ACCESS CHANGE SETTINGS ITEMS section, deselect all items.
 * In the USER CAN ACCESS FORM ENTRY ITEMS section, deselect all items, except
    * `Change Language`
