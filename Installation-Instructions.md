@@ -12,7 +12,7 @@ Before installing the software you must allow non-Market apps to be installed on
 You are now able to install non-Market apps onto your device.
 
 #### Remove Old App Versions
-If you already have OpenHDS and ODK installed, you must completely remove them and and all their data.  This is necessary because old data left on the device can cause unexpected behavior.
+If you already have OpenHDS and ODK installed, you must completely remove them and all of their data.  This is necessary because old data left on the device can cause unexpected behavior.
 
 In order to do this:
 * Navigate to your device’s `Settings` icon and click it
