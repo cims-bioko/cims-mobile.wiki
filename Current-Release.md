@@ -1,2 +1,5 @@
-Current Release (version) features go here:
-Workflow script goes here:
+## Current Release (version)
+* feature
+* feature
+
+### Workflow Example
