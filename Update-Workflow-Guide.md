@@ -1,3 +1,5 @@
+This guide will follow the creation of a household visit and registering an out migration for an existing individual.
+
 ###Setup
 The steps below assume that you've either followed the Census Workflow Guide or already have individuals on the tablet that have been synced with the server. If using your own data, the guide below should still be helpful - only the hierarchy navigation steps will be different.
 
