@@ -1,4 +1,4 @@
-#### 24July2014
+### 24July2014
 This milestone includes a major new feature for *Update* data collection.  The app now supports both *Census* and *Update* data collection.  It also includes several smaller enhancements and bug fixes.
 
 ##### Download
@@ -15,8 +15,8 @@ Two new wiki pages document some usage and expected behavior for Census data col
 Update data collection is a major new feature.  It includes:
 * When a field worker logs in, they are presented with a choice of Census or Update data collection. 
 * When a field worker chooses Update data collection, they are able to fill out new forms:
-   * *Visit* forms make a record of whenever a field worker visits a household.
-   * *Out Migration* forms record when a member of a household moved away from their previous residence.
+   * *Visit* forms make a record of when a field worker visits a household.
+   * *Out Migration* forms record when a member of a household moves away from the household.
 
 ##### Smaller changes
 Smaller changes include:
