@@ -36,20 +36,26 @@ Now you should install a fresh version of ODK Collect.  You can install it like 
 
 After ODK Collect finishes installing, you must configure it to communicate with the correct server:
 * Launch the ODK Collect app
-* Click the menu button.  This is usually in the top right corner of the screen, with an icon that looks like 3 squares.
+* Click the menu button.  This is often in the top right corner of the screen, with an icon that looks like 3 squares.
 * Click on `General Settings`.
-* Under the SERVER SETTINGS section change the URL to our OpenHDS server: 
+* Under the SERVER SETTINGS section enter the URL for our OpenHDS server: 
   * http://bioko-cims-test.rcg.usm.maine.edu:8080/ODKAggregate
 
-You should now set the admin password for ODK Collect and configure what options are available to the general user. These steps ensure that the data on the tablet remains secure and encrypted, and that the only way to meaningfully interact with the forms is through the OpenHDS application itself. From the ODK Collect main screen:
-
-1. Click the menu symbol in the top right corner that looks like 3 squares and select “Admin Settings”.
-2. Select “Admin Password”
-3. Create an admin password (for our immediate purposes, “test” is fine)
-4. Back within Admin Settings, deselect all items except for the following three: “Get Blank Form,” “Change Language,” and “Go To Prompt.” Again, those three items should be the only ones selected on this screen.
 5. Next, scroll to the top of this Admin Settings screen and select “General Settings.”
 6. Here, make sure “Default to finalized” is selected. It is the only checkbox that needs to be selected.
 
+
+You must also configure ODK Collect to work along side OpenHDS app.  This helps keep collected data safe and encrypted.
+* Navigate back to ODK Collect’s main screen. 
+* Click the menu button.  This is often in the top right corner of the screen, with an icon that looks like 3 squares.
+* Click on `Admin Settings`.
+* Click on `Admin Password` and enter a new password.  You must enter the password twice, for verification.
+* In the USER CAN ACCESS MAIN MENU ITEMS section, deselect all items, except
+  * `Get Blank Form`
+* In the USER CAN ACCESS CHANGE SETTINGS ITEMS section, deselect all items.
+* In the USER CAN ACCESS FORM ENTRY ITEMS section, deselect all items, except
+   * `Change Language`
+   * `Go To Prompt`
 
 You must also delete and old forms that are still saved on your device:
 * Navigate back to ODK Collect’s main screen. 
