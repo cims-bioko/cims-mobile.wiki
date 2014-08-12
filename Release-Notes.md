@@ -27,7 +27,8 @@ Smaller changes include:
 
 ##### Known Issues
 * The constraint between age and date of birth in the Individual form will give an error if a number greater than 12 is used for the age after "Months" have been chosen as the age units. 
-
+* The Age Uncertainty Range is currently not being recorded in the tablet database and must be filled in when an individual is edited.
+* Launcing ODK in one orientation, rotating the tablet while in ODK, and then returning to OpenHDS causes a crash.
 
 ## 24July2014
 This milestone includes a major new feature for *Update* data collection.  The app now supports both *Census* and *Update* data collection.  It also includes several smaller enhancements and bug fixes.
