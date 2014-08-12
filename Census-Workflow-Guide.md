@@ -21,13 +21,13 @@ Enter the credentials **username**: `UNK`, `TEST1`, `TEST2`, `TEST3`, `TEST4`, o
 
 After logging in, press the `Start Census Activity` button.
 
-### Navigate to Sector 071
+### Navigate to a Sector
 
-Sector 071 is located in an easy to remember place in the hierarchy. From the top of the hierarchy where you select a Region, only Bioko should be available. Select this and continue to select the top option for all levels in the hierarchy, you will see Sector 071. Select Sector 071.
+Navigate down through the hierarchy by clicking on the white options in the middle column until you come to the Sector level. Pick a Sector and remember its name (as well as the path you took down the hierarchy), you will want to traverse back here again later.
 
 ### Create a new Household
 
-Within Sector 071 the `Create new Household` button will appear. Click this to launch ODKCollect and create a new household with the **Location Ext Id**: `My Location`, **the Location Name**: `Test`, **the Location Type**: `Rural`, and the **Community Name**: `My Community`.
+Within your Sector the `Create new Household` button will appear. Click this to launch ODKCollect and create a new household with the **Location Ext Id**: `My Location`, **the Location Name**: `Test`, **the Location Type**: `Rural`, and the **Community Name**: `My Community`.
 
 _Note: The Location Name will actually be overwritten when you create the Head of Household as it will be named after him/her._
 
@@ -72,7 +72,7 @@ In the text field labeled: `Round Number` write the number `1`.
 
 Click all the `Start ____ Task` buttons.
 
-You should see under `Total Items Processed`: 2 Individuals, 2 Relationships, 1 Social Group, 2 Residencies, 2 Memberships, and 73431 Locations.
+You should see under `Total Items Processed`: 2 Individuals, 2 Relationships, 1 Social Group, 2 Residencies, 2 Memberships, and 1 more Location since before you synced.
 
 If you see this you've successfully run through the basic Census Workflow!
 
