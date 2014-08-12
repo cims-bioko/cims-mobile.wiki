@@ -25,6 +25,10 @@ Smaller changes include:
 * Individual forms now restrict date of birth and age within a range of 1, 5, or 10 years
 * The grouping of prompts on the forms has been changed to make filling them more convenient
 
+##### Known Issues
+* The constraint between age and date of birth in the Individual form will give an error if a number greater than 12 is used for the age after "Months" have been chosen as the age units. 
+
+
 ## 24July2014
 This milestone includes a major new feature for *Update* data collection.  The app now supports both *Census* and *Update* data collection.  It also includes several smaller enhancements and bug fixes.
 
