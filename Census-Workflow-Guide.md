@@ -27,7 +27,7 @@ Navigate down through the hierarchy by clicking on the white options in the midd
 
 ### Create a new Household
 
-Within your Sector the `Create new Household` button will appear. Click this to launch ODKCollect and create a new household with the **Location Ext Id**: `My Location`, **the Location Name**: `Test`, **the Location Type**: `Rural`, and the **Community Name**: `My Community`.
+Within your Sector the `Create new Household` button will appear. Click this to launch ODKCollect and create a new household with the **the Location Name**: `Test`, **the Location Type**: `Rural`, and the **Community Name**: `My Community`.
 
 _Note: The Location Name will actually be overwritten when you create the Head of Household as it will be named after him/her._
 
