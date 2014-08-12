@@ -3,8 +3,8 @@ This milestone includes two major new features: support for recording Bed Net in
 
 ##### Download
 The Android .apk file for this milestone is available at Dropbox (either link works):
-* needlink
-* needlink
+* [https://db.tt/M9F3hXJh](https://db.tt/M9F3hXJh)
+* [https://www.dropbox.com/s/fos738sgc7ggdnh/openhds-tablet-14August2014.apk](https://www.dropbox.com/s/fos738sgc7ggdnh/openhds-tablet-14August2014.apk)
 
 ##### Workflows
 One new workflow has been added for this release:
