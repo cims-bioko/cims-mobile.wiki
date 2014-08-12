@@ -3,8 +3,8 @@ This milestone includes two major new features: support for recording Bed Net in
 
 ##### Download
 The Android .apk file for this milestone is available at Dropbox (either link works):
-* https://www.dropbox.com/s/u127mmuh5opvglg/opends-tablet-24July2014.apk
-* https://db.tt/xHZczqog
+* needlink
+* needlink
 
 ##### Workflows
 One new workflow has been added for this release:
