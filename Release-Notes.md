@@ -1,4 +1,31 @@
-### 24July2014
+## 14August2014
+This milestone includes two major new features: support for recording Bed Net information for a household, and the ability to review and edit unsynced forms on the tablet. 
+
+##### Download
+The Android .apk file for this milestone is available at Dropbox (either link works):
+* https://www.dropbox.com/s/u127mmuh5opvglg/opends-tablet-24July2014.apk
+* https://db.tt/xHZczqog
+
+##### Workflows
+One new workflow has been added for this release:
+* [[Supervisor Review Workflow Guide]]
+
+##### Bed Net Support
+A Field Worker can now, after logging into the application, choose to go to the Bed Net Activity. This activity allows the user to traverse the same data as in the Census and Update activities and fill out Bed Net forms for specific locations in the hierarchy.
+
+##### Supervisor Review
+A Supervisor can now log in and see a list of all the edited forms that need review on the tablet. They can then choose to approve the forms which allows them to be sent to the server. We will eventually implement more options (delete, reject, etc). A simple list of all unsycned forms that reflect a Field Worker's recent work has also been added to the Field Worker home. 
+
+
+##### Smaller changes
+Smaller changes include:
+* Logout and Field Worker Home buttons have been added to the menu bar at the top of the screen
+* Location Ext Id's are automatically suggested based on the highest number building in that sector
+* The Hierarchy now includes a "Sub District" level and the new data has been imported
+* Individual forms now restrict date of birth and age within a range of 1, 5, or 10 years
+* The grouping of prompts on the forms has been changed to make filling them more convenient
+
+## 24July2014
 This milestone includes a major new feature for *Update* data collection.  The app now supports both *Census* and *Update* data collection.  It also includes several smaller enhancements and bug fixes.
 
 ##### Download
