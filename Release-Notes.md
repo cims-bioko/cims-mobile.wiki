@@ -28,7 +28,7 @@ Smaller changes include:
 ##### Known Issues
 * The constraint between age and date of birth in the Individual form will give an error if a number greater than 12 is used for the age after "Months" have been chosen as the age units. 
 * The Age Uncertainty Range is currently not being recorded in the tablet database and must be filled in when an individual is edited.
-* Launcing ODK in one orientation, rotating the tablet while in ODK, and then returning to OpenHDS causes a crash.
+* Launching ODKCollect in one orientation, rotating the tablet while in ODKCollect, and then returning to OpenHDS causes a crash.
 * Malabo is the only District with Locations underneath it, the other data (roughly 10,000 items) was not complete and was therefore filtered out during the import. 
 
 ## 24July2014
