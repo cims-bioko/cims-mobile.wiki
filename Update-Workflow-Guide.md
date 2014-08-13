@@ -15,10 +15,9 @@ Select an existing member of the household created during the Census Guide. You 
 
 Once again, you will be presented with a form in ODKCollect, with some of the information already pre-filled. Here, enter the migration date, name of destination, and migration reason. With the form complete, save the form to return to the OpenHDS application. You may now select `Finish Visit`.
 
+With the visit and out migration completed, you may now review the demographic update events in the Field Worker portal by selecting `Field Worker Home` in the top menu bar.
+
 ###Sending Forms and Caching the Server
 With the out-migration and visit recorded, return to the login screen, and log in as a supervisor. Next, select the `Send Forms` button. This will bring you to a screen in ODKCollect that displays a list of forms you have recently filled. Select the out-migration and visit forms you just completed, and then hit `Send Selected`. This will send the update forms to the OpenHDS server, where the effect of the out migration will be processed.
 
 To make the recently entered update events available to other tablets, you will need to cache the data on the server. In your web browser, navigate to [the OpenHDS server](http://bioko-cims-test.rcg.usm.maine.edu:8080/openhds). Log in with the credentials admin:test. From the tab on the left side, select `Utility Routines`, and under that, select `Tasks`. Here, enter 1 in the `Round Number` box, and then select each of the `Task` buttons. Once the tasks have completed - after each task has a recorded `End Time Stamp` - the effects of the update demographic forms will be available to any tablet that syncs.
-
-### Confirming Your Changes
-To confirm that the effect of the out migration was correctly processed by the server, re-sync your tablet with the newly-cached data from the server. First, log in as a supervisor, and select `Sync Database`. Once the sync is complete, navigate back to the household under which you originally registered the out migration. You will know that the out migration was successful if the individual that moved no longer appears under the household.
