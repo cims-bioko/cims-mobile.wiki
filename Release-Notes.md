@@ -1,3 +1,15 @@
+## 14August2014v2 (Intermediate Release)
+
+##### Download
+The Android .apk file for this intermediate release is available at Dropbox (either link works):
+* [https://db.tt/A8mfiXHb](https://db.tt/A8mfiXHb)
+* [https://www.dropbox.com/s/m3hwpmnlplly4h7/openhds-tablet-14August2014-v2.apk](https://www.dropbox.com/s/m3hwpmnlplly4h7/openhds-tablet-14August2014-v2.apk)
+
+##### Changes
+* The option to Add Bednets to a household is disabled after its first use on a household. This does not persist between syncs. (i.e. if you add bednets to a household, you will be able to add more bednets after a sync).
+* The Data in the Hierarchy should be imported correctly and traversing it should be faster.
+
+
 ## 14August2014
 This milestone includes two major new features: support for recording Bed Net information for a household, and the ability to review and edit unsynced forms on the tablet. 
 
