@@ -1,9 +1,7 @@
 This page will guide you through the process of filling out forms on the OpenHDS tablet, sending the forms to the OpenHDS server, and using your web browser to review form errors that were detected on the server.
 
 ###Setup
-The steps below assume that you've either followed the [Census Workflow Guide](https://github.com/USM-RCG/openhds-tablet/wiki/Census-Workflow-Guide) or already have individuals on the tablet that have been synced with the server. If using your own data, the guide below should still be helpful - only the hierarchy navigation steps will be different.
-
-You should make sure you can navigate to at least one household, and the household should contain a head of household plus two other household members.
+The steps below assume that you've either followed the [Census Workflow Guide](https://github.com/USM-RCG/openhds-tablet/wiki/Census-Workflow-Guide) or already have individuals on the tablet that have been synced with the server.  You should make sure you can navigate to at least one household, and the household should contain a head of household plus two other household members.
 
 On opening the OpenHDS Mobile application, make sure you have the most current data by logging in as a supervisor and hitting the `Sync Database` and `Sync Field Workers` buttons. Once the sync is complete, you can log in as a Field Worker. You will then be presented with the Field Worker portal, which displays the various activities available to each Field Worker.  Select `Update Activity`.
 
