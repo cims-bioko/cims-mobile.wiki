@@ -38,7 +38,7 @@ The first Out Migration form should be processed successfully.  The second form,
 ###Reviewing Errors in a Web Browser
 Above, you should have collected Out Migration data and sent it to the OpenHDS server for processing.  One of your Out Migration forms should have contained an invalid date and produced an error.  Now you can review that error using your web browser.
 
-Open your web browser and navigate to the OpenHDS server [Error Review](http://bioko-cims-test-clone.rcg.usm.maine.edu:8080/openhds/ErrorReview.html#/partials/home.html) page.  Select `All Unresolved Errors`.  You should see a bullet list of information about form processing errors.  For your Out Migration form, you should see information similar to the following:
+Open your web browser and navigate to the OpenHDS server [Error Review](http://bioko-cims-test.rcg.usm.maine.edu:8080/openhds/ErrorReview.html#/partials/home.html) page.  Select `All Unresolved Errors`.  You should see a bullet list of information about form processing errors.  For your Out Migration form, you should see information similar to the following:
  * UUID: ff8081814837eaf3014838192f7d001f
  * Field Worker: TEST2
  * Type: OutMigrationForm
