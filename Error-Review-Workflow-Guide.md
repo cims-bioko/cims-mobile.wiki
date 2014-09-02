@@ -3,7 +3,7 @@ This page will guide you through the process of filling out forms on the OpenHDS
 ###Setup
 The steps below assume that you've either followed the [Census Workflow Guide](https://github.com/USM-RCG/openhds-tablet/wiki/Census-Workflow-Guide) or already have individuals on the tablet that have been synced with the server.  You should make sure you can navigate to at least one household, and the household should contain a head of household plus two other household members.
 
-On opening the OpenHDS Mobile application, make sure you have the most current data by logging in as a supervisor and hitting the `Sync Database` and `Sync Field Workers` buttons. Once the sync is complete, you can log in as a Field Worker. You will then be presented with the Field Worker portal, which displays the various activities available to each Field Worker.  Select `Update Activity`.
+On opening the OpenHDS Mobile application, log in as a Field Worker. You will then be presented with the Field Worker portal, which displays the various activities available to each Field Worker.  Select `Update Activity`.
 
 ###Creating a Visit
 Once in the `Update Activity`, navigate down the location hierarchy to find the household that you created in the Census Guide. This household should have a head of household plus at least two other household members.
