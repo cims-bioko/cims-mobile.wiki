@@ -1,7 +1,9 @@
 This page will guide you through the process of filling out forms on the OpenHDS tablet, sending the forms to the OpenHDS server, and using your web browser to review form errors that were detected on the server.
 
 ###Setup
-The steps below assume that you've either followed the [Census Workflow Guide](https://github.com/USM-RCG/openhds-tablet/wiki/Census-Workflow-Guide) or already have individuals on the tablet that have been synced with the server.  You should make sure you can navigate to at least one household, and the household should contain a head of household plus two other household members.
+The steps below assume that you've either followed the [Census Workflow Guide](https://github.com/USM-RCG/openhds-tablet/wiki/Census-Workflow-Guide) or already have individuals on the tablet that have been synced with the server.
+
+You should make sure you can navigate to at least one household, and the household should contain a head of household plus two other household members.
 
 On opening the OpenHDS Mobile application, log in as a Field Worker. You will then be presented with the Field Worker portal, which displays the various activities available to each Field Worker.  Select `Update Activity`.
 
@@ -10,9 +12,9 @@ Once in the `Update Activity`, navigate down the location hierarchy to find the 
 
 Select the household, then select `Start a Visit`.  This will bring you to a visit form in ODKCollect. Since this information is auto-generated, you can quickly review and save the form.
 
+###Creating a Valid Out Migration
 During this visit, you will fill out two Out Migration forms.  The first form will contain valid data, so it should be processed by the OpenHDS server without error.  The second form will will contain an invalid date.  The OpenHDS server should detect this error and allow you to review it later from your web browser.
 
-###Creating a Valid Out Migration
 Select an existing member of the household and select the `Register Out-Migration` button.  You will be presented with a form in ODKCollect, with some of the information already pre-filled. Here, enter the migration date, name of destination, and migration reason. With the form complete, save the form to return to the OpenHDS application.
 
 For this Out Migration, you should use the default suggestion (today's date) for the date of out migration.  This will be a valid out migration date.
