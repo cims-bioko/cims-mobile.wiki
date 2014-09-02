@@ -6,7 +6,12 @@ The Android .apk file for this intermediate release is available at Dropbox (eit
 * [https://www.dropbox.com/s/321u0s0j653s0v8/openhds-tablet-04September2014.apk](https://www.dropbox.com/s/321u0s0j653s0v8/openhds-tablet-04September2014.apk)
 
 ##### Changes
-* TBA
+* This release builds upon the intermediate 14August2014v2 version of the tablet and server application.
+* We have begun implementing an error handling utility with a very basic web interface to keep track of known server-side errors.
+
+##### Workflows
+One new workflow has been added for this release:
+[Error Review Workflow Guide](https://github.com/USM-RCG/openhds-tablet/wiki/Error-Review-Workflow-Guide).
 
 
 
