@@ -50,4 +50,4 @@ The `UUID` is a unique identifier for the each detected error.  The `Field Worke
 
 `Status` and `Date of Resolution` both indicate that this error has not been resolved yet.  Error resolution will be covered in a future Workflow Guide.
 
-You can use the `Search` field to filter which error are displayed on the Error Review page.  You can type in any text and only error reports that contain that text will appear in the list.  For example, you can enter `TEST1` to view only errors associated with field worker `TEST1`.
+You can use the `Search` field to filter which error are displayed on the Error Review page.  You can type in any text, and only those error reports that contain the text will appear in the list.  For example, you can enter `TEST1` to view only those error reports associated with field worker `TEST1`.
