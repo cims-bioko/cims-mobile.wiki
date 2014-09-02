@@ -6,8 +6,7 @@ The Android .apk file for this intermediate release is available at Dropbox (eit
 * [https://www.dropbox.com/s/321u0s0j653s0v8/openhds-tablet-04September2014.apk](https://www.dropbox.com/s/321u0s0j653s0v8/openhds-tablet-04September2014.apk)
 
 ##### Changes
-* The option to Add Bednets to a household is disabled after its first use on a household. This does not persist between syncs. (i.e. if you add bednets to a household, you will be able to add more bednets after a sync).
-* The Data in the Hierarchy should be imported correctly and traversing it should be faster.
+* TBA
 
 
 
