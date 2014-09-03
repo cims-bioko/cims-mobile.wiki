@@ -15,7 +15,7 @@ Select the household, then select `Start a Visit`.  This will bring you to a vis
 ###Creating a Valid Out Migration
 During this visit, you will fill out two Out Migration forms.  The first form will contain valid data, so it should be processed by the OpenHDS server without error.  The second form will will contain an invalid date.  The OpenHDS server should detect this error and allow you to review it later from your web browser.
 
-Select an existing member of the household and select the `Register Out-Migration` button.  You will be presented with a form in ODKCollect, with some of the information already pre-filled. Here, enter the migration date, name of destination, and migration reason. With the form complete, save the form to return to the OpenHDS application.
+Select an existing member of the household and select the `Register Out-Migration` button.  You will be presented with a form in ODKCollect, with some of the information already pre-filled. Here, enter the migration date, name of destination, and migration reason.
 
 For this Out Migration, you should use the default suggestion (today's date) for the date of out migration.  This will be a valid out migration date.
 
