@@ -31,7 +31,7 @@ Again, save this form to return to the OpenHDS application.
 Now select `Finish Visit` to conclude your data collection, and return to the login screen by pressing the `LOGOUT` button in the top menu bar.
 
 ###Sending Forms to the OpenHDS Server
-Log in as a supervisor and select the `Send Forms` button.  This will bring you to a screen in ODKCollect that displays a list of recent forms, including the two Out Migration forms you just filled out.  Select the Out Migration forms and press `Send Selected` to send them to the OpenHDS server.
+Log in as a supervisor and select the `Send Forms` button.  This will bring you to a screen in ODKCollect that displays a list of recent forms, including the two Out Migration forms you just filled out.  Select all the forms and press `Send Selected` to send them to the OpenHDS server.
 
 The first Out Migration form should be processed successfully.  The second form, with the invalid date, should produce an error that you can review.
 
