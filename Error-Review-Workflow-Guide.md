@@ -24,7 +24,7 @@ Now save this form to return to the OpenHDS application.
 ###Creating an Invalid Out Migration
 Now select a different member of the same household and again select the `Register Out-Migration` button.  You will be presented with a similar form in ODKCollect.
 
-For this invalid Out Migration, you should use an nonsense date of out migration.  Choose a date in the distant past, for example, a date in the year 1913.
+For this invalid Out Migration, you should use an nonsense date of out migration.  Choose a date in the distant past, for example a date in the year 1913.
 
 Again, save this form to return to the OpenHDS application.
 
