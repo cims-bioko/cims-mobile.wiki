@@ -11,3 +11,4 @@ Here are some pages that demonstrate specific ways to use the app:
 * [[Update Workflow Guide]]
 * [[Supervisor Review Workflow Guide]]
 * [[Error Review Workflow Guide]]
+* [[Supervisor Search Workflow Guide]]
