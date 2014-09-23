@@ -1,6 +1,4 @@
-# Work in progress
-
-This page will show you how to search for data on the OpenHDS tablet, as a supervisor.  Supervisors may search for may types of data at any time, in order check or verify what's currently stored on the tablet.
+This guide will show you how to search for data on the OpenHDS tablet, as a supervisor.  Supervisors may search for may types of data at any time, in order check or verify what's currently stored on the tablet.
 
 ### Setup
 The steps below assume that you've either followed the [[Census Workflow Guide]] or already have field workers, individuals, locations, and households on the tablet that have been synced with the server.
