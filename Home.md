@@ -9,5 +9,5 @@ Here are some pages to help you install the latest release:
 Here are some pages that demonstrate specific ways to use the app:
 * [[Census Workflow Guide]]
 * [[Update Workflow Guide]]
-* [[Error Review Workflow Guide]]
 * [[Supervisor Review Workflow Guide]]
+* [[Error Review Workflow Guide]]
