@@ -3,7 +3,7 @@
 ##### Download
 The Android .apk file for this intermediate release is available at Dropbox (either link works):
 * NEED NEW LINK
-* https://www.dropbox.com/s/pw5277s68nf135j/openhds-tablet-25September2014.apk?dl=0
+* https://www.dropbox.com/s/pw5277s68nf135j/openhds-tablet-25September2014.apk
 
 ##### Changes
 * The tablet now supports several new update demographic events, including: Deaths, Pregnancy Observations, and In Migrations.
