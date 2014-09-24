@@ -24,7 +24,7 @@ An out migration records that an individual has left their current residency and
 You will not be able to record further update events for this individual, until you record an in migration for them.
 
 ##### Record an In Migration
-An in migration records that an individual moved into a residency in the study area.
+An in migration records that an individual has moved into a household in the study area.
 
 * Navigate to a household created during the Census Guide.
 * Press `Register In-Migration`. You will be presented with the form search activity.
