@@ -41,8 +41,24 @@ The individual will be listed at the new household and you will be able to recor
 For more about the OpenHDS search activity, see the [[Supervisor Search Workflow Guide]].
 
 ##### Record a Pregnancy Observation
+A pregnancy observation represents a field worker's observation that a female individual in the household is pregnant.
+
+* Navigate to a household created during the Census Guide.
+* Select a female individual listed at the household.
+* Press `Record a Pregnancy Observation`. You will be presented with a form in ODKCollect.
+* Enter the expected delivery date.
+* Press `Save Form and Exit`.
 
 ##### Record a Death
+Recording a death for an individual ensures that no further update demographic events will be able to be associated with them.
+
+* Navigate to a household created during the Census Guide.
+* Select an individual listed at the household.
+* Press `Register a Death`. You will be presented with a form in ODKCollect.
+* Enter the date, place and cause of death.
+* Press `Save Form and Exit`.
+
+A deceased individual's information will continue to be listed under their associated residency. All registered deaths are automatically flagged for supervisor approval in the supervisor portal.
 
 ###Sending Forms and Caching the Server
 With the visit and update events recorded, return to the login screen, and log in as a supervisor. Next, select the `Send Forms` button. This will bring you to a screen in ODKCollect that displays a list of forms you have recently filled. Select the update and visit forms you just completed, and then hit `Send Selected`. This will send the update forms to the OpenHDS server for processing and syncing with other tablets.
