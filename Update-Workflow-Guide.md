@@ -12,7 +12,7 @@ This will bring you to a visit form in ODKCollect. Since this information is aut
 
 ### Record Update Events
 
-#### Record an Out Migration
+##### Record an Out Migration
 An out migration records that an individual has left their current residency and moved elsewhere.
 
 * Navigate to a household created during the Census Guide.
@@ -21,7 +21,22 @@ An out migration records that an individual has left their current residency and
 * Enter the migration date, name of destination, and migration reason
 * Press `Save Form and Exit`.
 
-The out migration will be recorded but the individual will still be listed at the same household until you record an in migration at a new household.
+You will not be able to record further update events for this individual, until you record an in migration for them.
+
+##### Record an In Migration
+An in migration records that an individual moved into a residency in the study area.
+
+* Navigate to a household created during the Census Guide.
+* Press `Register In-Migration`. You will be presented with the form search activity.
+* Press `Find and individual`.
+* Enter the name of an individual in the text field labeled `First name` or `Last name`.
+* Press the search icon, which looks like a magnifying glass.  In the right column you should see a list of individuals with the name you entered.
+* Press one of the individuals in the right column.  The `Find and individual` item will turn from red to green and the individual's Id will appear.
+* Press `Done`.  You will be presented with a form in ODKCollect.
+* Enter the migration date, name of origin, and migration reason.
+* Press `Save Form and Exit`.
+
+The individual will be listed at the new household and you will be able to record further update events for this individual.
 
 ###Sending Forms and Caching the Server
 With the out-migration and visit recorded, return to the login screen, and log in as a supervisor. Next, select the `Send Forms` button. This will bring you to a screen in ODKCollect that displays a list of forms you have recently filled. Select the out-migration and visit forms you just completed, and then hit `Send Selected`. This will send the update forms to the OpenHDS server, where the effect of the out migration will be processed.
