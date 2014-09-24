@@ -40,9 +40,11 @@ The individual will be listed at the new household and you will be able to recor
 
 For more about the OpenHDS search activity, see the [[Supervisor Search Workflow Guide]].
 
+##### Record a Pregnancy Observation
 
+##### Record a Death
 
 ###Sending Forms and Caching the Server
-With the out-migration and visit recorded, return to the login screen, and log in as a supervisor. Next, select the `Send Forms` button. This will bring you to a screen in ODKCollect that displays a list of forms you have recently filled. Select the out-migration and visit forms you just completed, and then hit `Send Selected`. This will send the update forms to the OpenHDS server, where the effect of the out migration will be processed.
+With the visit and update events recorded, return to the login screen, and log in as a supervisor. Next, select the `Send Forms` button. This will bring you to a screen in ODKCollect that displays a list of forms you have recently filled. Select the update and visit forms you just completed, and then hit `Send Selected`. This will send the update forms to the OpenHDS server for processing and syncing with other tablets.
 
 To make the recently entered update events available to other tablets, you will need to cache the data on the server. In your web browser, navigate to [the OpenHDS server](http://bioko-cims-test.rcg.usm.maine.edu:8080/openhds). Log in with the credentials admin:test. From the tab on the left side, select `Utility Routines`, and under that, select `Tasks`. Here, enter 1 in the `Round Number` box, and then select each of the `Task` buttons. Once the tasks have completed - after each task has a recorded `End Time Stamp` - the effects of the update demographic forms will be available to any tablet that syncs.
