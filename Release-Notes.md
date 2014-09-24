@@ -1,3 +1,22 @@
+## 25September2014
+
+##### Download
+The Android .apk file for this intermediate release is available at Dropbox (either link works):
+* NEED NEW LINK
+* NEED NEW LINK
+
+##### Changes
+* The tablet now supports several new update demographic events, including: Deaths, Pregnancy Observations, and In Migrations.
+* The tablet now features a new search functionality reachable through the supervisor screen or when filling out an In Migration.
+* The Bed Net form has been changed since the previous major release.
+
+##### Workflows
+One new workflow has been added for this release:
+[[Supervisor Search Workflow Guide]]
+
+And one workflow has been updated:
+[[Update Workflow Guide]]
+
 ## 04September2014
 
 ##### Download
