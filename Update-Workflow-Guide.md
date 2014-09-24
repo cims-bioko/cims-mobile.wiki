@@ -27,7 +27,7 @@ You will not be able to record further update events for this individual, until 
 An in migration records that an individual has moved into a household in the study area.
 
 * Navigate to a household created during the Census Guide.
-* Press `Register In-Migration`. You will be presented with the form search activity.
+* Press `Register In-Migration`. You will be presented with the OpenHDS search activity.
 * Press `Find and individual`.
 * Enter the name of an individual in the text field labeled `First name` or `Last name`.
 * Press the search icon, which looks like a magnifying glass.  In the right column you should see a list of individuals with the name you entered.
@@ -37,6 +37,8 @@ An in migration records that an individual has moved into a household in the stu
 * Press `Save Form and Exit`.
 
 The individual will be listed at the new household and you will be able to record further update events for this individual.
+
+For more about the OpenHDS search activity, see the [[Supervisor Search Workflow Guide]].
 
 ###Sending Forms and Caching the Server
 With the out-migration and visit recorded, return to the login screen, and log in as a supervisor. Next, select the `Send Forms` button. This will bring you to a screen in ODKCollect that displays a list of forms you have recently filled. Select the out-migration and visit forms you just completed, and then hit `Send Selected`. This will send the update forms to the OpenHDS server, where the effect of the out migration will be processed.
