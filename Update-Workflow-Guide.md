@@ -40,6 +40,8 @@ The individual will be listed at the new household and you will be able to recor
 
 For more about the OpenHDS search activity, see the [[Supervisor Search Workflow Guide]].
 
+
+
 ###Sending Forms and Caching the Server
 With the out-migration and visit recorded, return to the login screen, and log in as a supervisor. Next, select the `Send Forms` button. This will bring you to a screen in ODKCollect that displays a list of forms you have recently filled. Select the out-migration and visit forms you just completed, and then hit `Send Selected`. This will send the update forms to the OpenHDS server, where the effect of the out migration will be processed.
 
