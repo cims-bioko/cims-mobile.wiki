@@ -13,9 +13,8 @@ This will bring you to a visit form in ODKCollect. Since this information is aut
 ###Creating an Out Migration
 Select an existing member of the household created during the Census Guide. You should be presented with that individual's details, as well as the option to `Register Out-Migration`. The out migration currently records that an individual has left their current residency and moved elsewhere, perhaps an unknown location outside of the research area. Registering an out-migration with an individual will remove them from the household. On the server, however, a reference to the individual will continue to exist in the event that the individual moves to another location within the research area. Select the `Register Out-Migration `button.
 
-Once again, you will be presented with a form in ODKCollect, with some of the information already pre-filled. Here, enter the migration date, name of destination, and migration reason. With the form complete, save the form to return to the OpenHDS application. You may now select `Finish Visit`.
+Once again, you will be presented with a form in ODKCollect, with some of the information already pre-filled. Here, enter the migration date, name of destination, and migration reason. With the form complete, save the form to return to the OpenHDS application.
 
-With the visit and out migration completed, you may now review the demographic update events in the Field Worker portal by selecting `Field Worker Home` in the top menu bar.
 
 ###Sending Forms and Caching the Server
 With the out-migration and visit recorded, return to the login screen, and log in as a supervisor. Next, select the `Send Forms` button. This will bring you to a screen in ODKCollect that displays a list of forms you have recently filled. Select the out-migration and visit forms you just completed, and then hit `Send Selected`. This will send the update forms to the OpenHDS server, where the effect of the out migration will be processed.
