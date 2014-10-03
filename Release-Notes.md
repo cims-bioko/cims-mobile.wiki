@@ -1,3 +1,15 @@
+## 03October2014 (Intermediate Release)
+
+##### Download
+The Android .apk file for this intermediate release is available at Dropbox (either link works):
+* myLink1
+* myLink2
+
+##### Changes
+* myChanges
+One new workflow has been added for this release:
+[[myWorkFlow]]
+
 ## 25September2014
 
 ##### Download
