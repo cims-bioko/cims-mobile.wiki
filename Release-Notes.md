@@ -7,9 +7,9 @@ The Android .apk file for this intermediate release is available at Dropbox (eit
 
 ##### Changes
 * `Lastname` is no longer a required field when creating an individual
-* `Other Names` is now `House Name` (Nombre de Casa). Once set for a head of household, the name of the
+* `Other Names` is now `House Name` `(Nombre de Casa)`. Once set for a head of household, the name of the
 location is changed as well - and the field is pre-filled for other members of the household.
-* `Conyuge` is now Esposo/Esposa
+* `Conyuge` is now `Esposo/Esposa`.
 * Added `Cousin` and `Nephew` as options for the relationship type.
 * **All** members of a household now have their point of contact information pre-filled with the head 
 household's phone number or point of contact information if phone number is missing. 
