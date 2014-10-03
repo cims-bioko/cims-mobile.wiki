@@ -3,7 +3,7 @@
 ##### Download
 The Android .apk file for this intermediate release is available at Dropbox (either link works):
 * https://www.dropbox.com/s/csd4ivvsl67vhxv/openhds-tablet-03October2014.apk?dl=0
-* myLink2
+* http://goo.gl/Jwy3kI
 
 ##### Changes
 * `Lastname` is no longer a required field when creating an individual
