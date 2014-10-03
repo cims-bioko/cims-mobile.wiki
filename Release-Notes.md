@@ -6,15 +6,15 @@ The Android .apk file for this intermediate release is available at Dropbox (eit
 * myLink2
 
 ##### Changes
-* 'Lastname' is no longer a required field when creating an individual
-* 'Other names' is now 'House Name' (Nombre de Casa). Once set for a head of household, the name of the
+* `Lastname` is no longer a required field when creating an individual
+* `Other Names` is now `House Name` (Nombre de Casa). Once set for a head of household, the name of the
 location is changed as well - and the field is pre-filled for other members of the household.
-* Conyuge is now Esposo/Esposa
-* Added 'Cousin' and 'Nephew' as options for the relationship type.
+* `Conyuge` is now Esposo/Esposa
+* Added `Cousin` and `Nephew` as options for the relationship type.
 * **All** members of a household now have their point of contact information pre-filled with the head 
 household's phone number or point of contact information if phone number is missing. 
-* NetCodes are now pre-filled and appear once in the bednet form.
-* The UI for the 'WhyNotSprayed' series of questions in the bednet form has been changed. The
+* `NetCodes` are now pre-filled and appear once in the bednet form.
+* The UI for the `WhyNotSprayed` series of questions in the bednet form has been changed. The
 data recorded from the questions is now the corresponding question number if the box next to the answer 
 was ticked. 
 * Minor language tweaks, and other constraint changes to the forms have been made.
