@@ -7,7 +7,7 @@ This page will walk you through the basic workflow of logging into the applicati
 
 ### Syncing the Data
 
-After starting the application, enter the credentials **username**: `admin` **password**: `test` into the Supervisor Login area and hit `Login`.
+After starting the application, log in as a supervisor.  For testing purposes you may be able to use the username `admin` password `test`.  Press `Login`.
 
 Press the `Sync Field Workers` Button to sync the tablet's data with the server's data.
 
@@ -17,7 +17,7 @@ When the sync is finished, press the back button to return to the login screen.
 
 ### Login as a Field Worker
 
-Enter the credentials **username**: `UNK`, `TEST1`, `TEST2`, `TEST3`, `TEST4`, or `TEST5` into the `Field Worker Login` area. No password is currently necessary to log in as a field worker.
+Now log in as a field worker.  You must use the `Field Worker ID` and password of a registered field worker.  For testing purposes you may be able to use one of the following Field Worker Ids: `TEST1`, `TEST2`, `TEST3`, `TEST4`, or `TEST5`.  The TEST field workers should use the password 'GoodLuck'.  Press `Login`.
 
 After logging in, press the `Start Census Activity` button.
 
