@@ -20,7 +20,8 @@ was ticked.
 * Minor language tweaks, and other constraint changes to the forms have been made.
 
 One new workflow has been added for this release:
-[[myWorkFlow]]
+
+[[Field Worker Registration Workflow Guide]]
 
 ## 25September2014
 
