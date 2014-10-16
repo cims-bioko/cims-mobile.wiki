@@ -3,7 +3,11 @@ This guide will follow the creation of a household visit and one of several upda
 ###Setup
 The steps below assume that you've either followed the [Census Workflow Guide](https://github.com/USM-RCG/openhds-tablet/wiki/Census-Workflow-Guide) or already have individuals on the tablet that have been synced with the server. If using your own data, the guide below should still be helpful - only the hierarchy navigation steps will be different.
 
-On opening the OpenHDS Mobile application, make sure you have the most current data by logging in as a supervisor and hitting the `Sync Database` and `Sync Field Workers` buttons. Once the sync is complete, you can log in as a Field Worker. You will then be presented with the Field Worker portal, which displays the various activities available to each Field Worker. Select `Update Activity`. 
+After starting the application, log in as a supervisor.  For testing purposes you may be able to use the username `admin` password `test`.  Press `Login`.
+
+To download your previous data, press the `Sync All` button in the lower left to download data from the OpenHDS server.  You should see progress updates in the nearby table.  For each OpenHDS entity, like field workers and locations, you should see the number of records downloaded from the server, and the number of errors encountered during download.
+
+When complete, you should see all `0` in the errors column.
 
 ###Creating a Visit
 Once in the `Update Activity`, navigate down the location hierarchy to find the household that you created in the Census Guide. After selecting the household, you should see the option to `Start a Visit`. Each update demographic event - such as a migration or pregnancy outcome, for example - will correspond to the ID of a particular visit. Begin the household visit by pressing the button.
