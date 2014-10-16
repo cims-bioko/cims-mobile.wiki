@@ -3,7 +3,13 @@ This guide will follow the process of making edits to an existing individual as 
 ###Setup
 The steps below assume that you've either followed the [Census Workflow Guide](https://github.com/USM-RCG/openhds-tablet/wiki/Census-Workflow-Guide) or already have individuals on the tablet that have been synced with the server. If using your own data, the guide below should still be helpful - only the hierarchy navigation steps will be different.
 
-On opening the OpenHDS Mobile application, make sure you have the most current data by logging in as a supervisor and hitting the `Sync Database` and `Sync Field Workers` buttons. Once the sync is complete, you can log in as a Field Worker. You will then be presented with the Field Worker portal, which displays the various activities available to each Field Worker.
+After starting the application, log in as a supervisor.  For testing purposes you may be able to use the username `admin` password `test`.  Press `Login`.
+
+To download your previous data, press the `Sync All` button in the lower left to download data from the OpenHDS server.  You should see progress updates in the nearby table.  For each OpenHDS entity, like field workers and locations, you should see the number of records downloaded from the server, and the number of errors encountered during download.
+
+When complete, you should see all `0` in the errors column.
+
+Once the sync is complete, you can press the back button and log in as a Field Worker. You will then be presented with the Field Worker portal, which displays the various activities available to each Field Worker.
 
 ###Edit an Individual
 In the Field Worker portal, select `Census Activity` and navigate down the location hierarchy to a household that already contains individuals, created either during the Census Guide or during your own data collection. Select one of the individuals in the household, then select `Edit Individual`. You will then be brought to the Individual form, where you can make changes to the selected individual. For now, change the individual's phone number in some way, then swipe to the end of the form and select `Save Form and Exit`. On returning to the OpenHDS application, you will notice that the individual's details have been updated to show the newly collected phone number.
