@@ -5,8 +5,14 @@ The Android .apk file for this intermediate release is available at Dropbox (eit
 * https://www.dropbox.com/s/y9v4qn95toynpeb/openhds-tablet-16October2014.apk?dl=0
 * http://goo.gl/WIfyyC
 
+
 ##### Changes
-coming soon...
+* The UI has been given a makeover: each activity has a color theme to help differentiate which one is in use. 
+* `House Name` is no longer pre-filled, and the location's name reflects the Head of Household's `Last Name`.
+* The tablet's Sync functionality has been improved to show progress and the state of the database.
+* The Spanish translations provided by the field team have been implemented. 
+* Individual `Nationality` is now recorded.
+* The Bed Net form has been translated and additional minor tweaks have been implemented.
 
 ## 03October2014 (Intermediate Release)
 
