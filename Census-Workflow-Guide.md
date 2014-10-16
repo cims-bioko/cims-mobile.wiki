@@ -9,11 +9,9 @@ This page will walk you through the basic workflow of logging into the applicati
 
 After starting the application, log in as a supervisor.  For testing purposes you may be able to use the username `admin` password `test`.  Press `Login`.
 
-Press the `Sync Field Workers` Button to sync the tablet's data with the server's data.
+Press the `Sync All` button in the lower left to download data from the OpenHDS server.  You should see progress updates in the nearby table.  For each OpenHDS entity, like field workers and locations, you should see the number of records downloaded from the server, and the number of errors reported during download.
 
-After the Field Workers have been synced, press the `Sync Database` button. This could take several minutes.
-
-When the sync is finished, press the back button to return to the login screen.
+When complete, you should see all `0` in the errors column.
 
 ### Login as a Field Worker
 
