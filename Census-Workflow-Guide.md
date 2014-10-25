@@ -7,7 +7,7 @@ This page will walk you through the basic workflow of logging into the applicati
 
 ### Syncing the Data
 
-After starting the application, log in as a supervisor.  For testing purposes you may be able to use the username `admin` password `test`.  Press `Login`.
+After starting the application, log in as a supervisor. Use the supervisor credentials provided to you by your administrator. Press `Login`.
 
 Press the `Sync All` button in the lower left to download data from the OpenHDS server.  You should see progress updates in the nearby table.  For each OpenHDS entity, like field workers and locations, you should see the number of records downloaded from the server, and the number of errors encountered during download.
 
@@ -15,7 +15,7 @@ When complete, you should see all `0` in the errors column.
 
 ### Login as a Field Worker
 
-Now log in as a field worker.  You must use the `Field Worker ID` and password of a registered field worker.  For testing purposes you may be able to use one of the following Field Worker Ids: `TEST1`, `TEST2`, `TEST3`, `TEST4`, or `TEST5`.  The TEST field workers should use the password 'GoodLuck'.  Press `Login`.
+Now log in as a field worker.  You must use the `Field Worker ID` and password of a registered field worker.  For a review of registering field workers, consult the [Field Worker Registration Workflow](https://github.com/USM-RCG/openhds-tablet/wiki/Field-Worker-Registration-Workflow-Guide)
 
 After logging in, press the `Start Census Activity` button.
 
@@ -51,7 +51,7 @@ Hit `Save Form and Exit` and once again you will see the new individual in the m
 
 Navigate back to the login screen by repeatedly pressing the back button. 
 
-Once again log in as a supervisor with the credentials **username**: `admin` **password**: `test`.
+Once again log in as a supervisor with your provided credentials.
 
 ### Send the Forms to the Server
 
@@ -63,7 +63,8 @@ This will push all the forms up to the server.
 
 ### Check the Server
 
-Go to the [server](http://cims-bioko.org:8080/openhds) and login with the same credentials as the tablet's supervisor: **username**: `admin` **password**: `test`.
+Go to the [server](http://cims-bioko.org:8080/openhds) and login with the same credentials as the tablet's supervisor.
+
 Click `Utility Routines` in the menu on the left and click `Tasks` underneath it.
 
 In the text field labeled: `Round Number` write the number `1`.
