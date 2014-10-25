@@ -2,7 +2,7 @@
 
 This release comes with several important changes, most notably:
 
-- the server is now hosted by Amazon and is located at [cims-bioko.org:8080/OpenHDS](cims-bioko.org:8080/OpenHDS)
+- the server is now hosted by Amazon and is located at [cims-bioko.org:8080/OpenHDS](http://cims-bioko.org:8080/openhds)
 - legitimate credentials are now needed to correctly set up and access the application
 
 **A complete wipe and re-installation of both ODKCollect and OpenHDS is required for this release.**
