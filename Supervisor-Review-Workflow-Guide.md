@@ -3,7 +3,7 @@ This guide will follow the process of making edits to an existing individual as 
 ###Setup
 The steps below assume that you've either followed the [Census Workflow Guide](https://github.com/USM-RCG/openhds-tablet/wiki/Census-Workflow-Guide) or already have individuals on the tablet that have been synced with the server. If using your own data, the guide below should still be helpful - only the hierarchy navigation steps will be different.
 
-After starting the application, log in as a supervisor.  For testing purposes you may be able to use the username `admin` password `test`.  Press `Login`.
+After starting the application, log in as a supervisor using the provided supervisor credentials.
 
 To download your previous data, press the `Sync All` button in the lower left to download data from the OpenHDS server.  You should see progress updates in the nearby table.  For each OpenHDS entity, like field workers and locations, you should see the number of records downloaded from the server, and the number of errors encountered during download.
 
@@ -25,7 +25,7 @@ Up to this point in the workflow, we have created three new forms: an edit to an
 While at this point the list consists only of Individual forms, any forms created from within the application - bed net registrations, out migrations, etc. - will appear here for the field worker to review his/her recent work. (You may be seeing several other forms listed here if, for example, you had done some work within the application and not synced with the server before starting this guide.)
 
 ###Approve Edits as a Supervisor
-While in the Field Worker portal, select `Logout` in the menu bar to return to the log in screen. Log in as a supervisor.  For testing purposes you may be able to use the credentials: `admin` : `test`.
+While in the Field Worker portal, select `Logout` in the menu bar to return to the log in screen. Log in as a supervisor.
 
 Here, you will see a list of any forms that represent edits to saved data in the application. Whenever an entity is edited in the application, that new information will now only be sent to the server and be available for syncing after the approval of a supervisor.
 
@@ -37,7 +37,7 @@ Once the forms have been sent, return to the application. You will notice that t
 
 ### Confirming Your Changes
 
-To make the recently approved edits available to other tablets, you will need to cache the data on the server. In your web browser, navigate to [the OpenHDS server](http://bioko-cims-test.rcg.usm.maine.edu:8080/openhds).  For testing purposes you may be able to log in with the credentials: `admin` : `test`. From the tab on the left side, select `Utility Routines`, and under that, select `Tasks`. Here, enter 1 in the `Round Number` box, and then select each of the `Task` buttons. Once the tasks have completed - after each task has a recorded `End Time Stamp` - the effects of the forms will be available to any tablet that syncs.
+To make the recently approved edits available to other tablets, you will need to cache the data on the server. In your web browser, navigate to [the OpenHDS server](http://cims-bioko.org:8080/openhds).  Log in with your supervisor credentials. From the tab on the left side, select `Utility Routines`, and under that, select `Tasks`. Here, enter 1 in the `Round Number` box, and then select each of the `Task` buttons. Once the tasks have completed - after each task has a recorded `End Time Stamp` - the effects of the forms will be available to any tablet that syncs.
 
 To confirm that the effect of the edit was correctly processed by the server, re-sync your tablet (or someone else's) with the newly-cached data from the server.
 
