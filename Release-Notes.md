@@ -1,6 +1,14 @@
 ## 25October2014 (Intermediate Release)
 
+This release comes with several important changes, most notably:
+
+- the server is now hosted by Amazon and is located at cims-bioko.org:8080/OpenHDS
+- legitimate credentials are now needed to correctly set up and access the application
+
+The work flow guides have been updated to reflect these changes.
+
 ##### Download
+
 The Android .apk file for this intermediate release is available at Dropbox (either link works):
 * Coming Soon...
 * Coming Soon...
