@@ -1,3 +1,14 @@
+## 25October2014 (Intermediate Release)
+
+##### Download
+The Android .apk file for this intermediate release is available at Dropbox (either link works):
+* Coming Soon...
+* Coming Soon...
+
+
+##### Changes
+* Coming Soon...
+
 ## 16October2014
 
 ##### Download
