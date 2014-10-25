@@ -10,8 +10,8 @@ The work flow guides have been updated to reflect these changes. The new credent
 ##### Download
 
 The Android .apk file for this intermediate release is available at Dropbox (either link works):
-* Coming Soon...
-* Coming Soon...
+* https://www.dropbox.com/s/p6lqsnnkuvixp6l/openhds-tablet-25October2014.apk?dl=0
+* http://goo.gl/zT99Xw
 
 
 ##### Changes
