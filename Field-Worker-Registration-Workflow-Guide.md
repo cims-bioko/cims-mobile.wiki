@@ -5,7 +5,7 @@ _Before going through this workflow you need to have followed [these install ins
 ### Registering on the OpenHDS Server
 A supervisor must register each new field worker on the OpenHDS server using a web browser.
 
-Navigate to the [OpenHDS server](http://bioko-cims-test.rcg.usm.maine.edu:8080/openhds/login.faces) and log in as a supervisor.  For testing purposes you may be able to use the username `admin` and the password `test`.
+Navigate to the [OpenHDS server](http://cims-bioko.org:8080/openhds/login.faces) and log in as a supervisor.  For testing purposes you may be able to use the username `admin` and the password `test`.
 
 In the left column click `GETTING STARTED` and then click `Create Field Workers`.  You will see a form titled Create Field Worker.  Enter the `First Name` and `Last Name` of the new field worker.
 
