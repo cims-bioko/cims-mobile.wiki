@@ -15,10 +15,6 @@ The Android .apk file for this intermediate release is available at Dropbox (eit
 * https://www.dropbox.com/s/p6lqsnnkuvixp6l/openhds-tablet-25October2014.apk?dl=0
 * http://goo.gl/zT99Xw
 
-
-##### Changes
-* Coming Soon...
-
 ## 16October2014
 
 ##### Download
