@@ -5,6 +5,8 @@ This release comes with several important changes, most notably:
 - the server is now hosted by Amazon and is located at [cims-bioko.org:8080/OpenHDS](cims-bioko.org:8080/OpenHDS)
 - legitimate credentials are now needed to correctly set up and access the application
 
+**A complete wipe and re-installation of both ODKCollect and OpenHDS is required for this release.**
+
 The work flow guides have been updated to reflect these changes. The new credentials will be needed when re-installing ODKCollect and when logging in as a supervisor in the application. See the [Installation Instructions](https://github.com/USM-RCG/openhds-tablet/wiki/Installation-Instructions) for further detail.
 
 ##### Download
