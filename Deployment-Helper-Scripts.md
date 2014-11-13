@@ -13,8 +13,8 @@ When you run the Gandalf scripts, you might have to type in a lot of passwords f
 The general pattern for invoking Gandalf scripts is to invoke `do-tags.sh` from the command line with multiple arguments:
 
 ```
-  cd openhds-deployment-helpers
-  ./deployment/do-tags.sh <script to run> <tag-name> <tag-number> <repo-branch>
+cd openhds-deployment-helpers
+./deployment/do-tags.sh <script to run> <tag-name> <tag-number> <repo-branch>
 ```
 
 The arguments are:
@@ -32,8 +32,8 @@ Read on for some specific examples.
 You should run this command from a machine that has all of the OpenHDS repositories on it, like your developer workstation.  That way all repositories can be tagged at once.
 
 ```
-  cd openhds-deployment-helpers
-  ./deployment/do-tags.sh create-tag.sh awesome-asteroid 1234 releases
+cd openhds-deployment-helpers
+./deployment/do-tags.sh create-tag.sh awesome-asteroid 1234 releases
 ```
 
 This will create a new repository tag called *awesome-asteroid* in all of the OpenHDS repositories.  The tag will be pushed back to the origin of each repository, so you might need to type in credentials.
@@ -58,8 +58,8 @@ For `openhds-deployment-helpers`, this will just capture the current state of th
 You should run this command from any machine where you want to update or revert to the *awesome-asteroid* tag.  It will skip any repositories that are missing.  For example, if you're on a server machine, it can skip the `openhds-tablet` repository.
 
 ```
-  cd openhds-deployment-helpers
-  ./deployment/do-tags.sh restore-tag.sh awesome-asteroid
+cd openhds-deployment-helpers
+./deployment/do-tags.sh restore-tag.sh awesome-asteroid
 ```
 
 This will checkout *awesome-asteroid* from all of the OpenHDS repositories it can find.  It will leave each repository in a "detached head" state.  That means, it does not create a full-fledged branch for *awesome-asteroid*.  This is good because we should not usually do development development on top of tags.  We should think of them as immutable snapshots.
@@ -68,8 +68,8 @@ This will checkout *awesome-asteroid* from all of the OpenHDS repositories it ca
 You should run this command from any machine where you want deploy OpenHDS, based on the currently checked out branch or tag.  It will skip any repositories that are missing.  For example, if you're on a server machine, it can skip the `openhds-tablet` repository.
 
 ```
-  cd openhds-deployment-helpers
-  ./deployment/do-tags.sh deploy-tag.sh awesome-asteroid
+cd openhds-deployment-helpers
+./deployment/do-tags.sh deploy-tag.sh awesome-asteroid
 ```
 
 This will do special deployment steps for each repository.
@@ -111,14 +111,14 @@ On a local workstation you should have all repositories checked out.  For each r
 
 First, create all the tags from the local workstation:
 ```
-  cd openhds-deployment-helpers
-  ./deployment/do-tags.sh create-tag.sh awesome-asteroid 1234 releases
+cd openhds-deployment-helpers
+./deployment/do-tags.sh create-tag.sh awesome-asteroid 1234 releases
 ```
 
 Then deploy the tablet application from the same workstation:
 ```
-  cd openhds-deployment-helpers
-  ./deployment/do-tags.sh deploy-tag.sh awesome-asteroid
+cd openhds-deployment-helpers
+./deployment/do-tags.sh deploy-tag.sh awesome-asteroid
 ```
 
 This will produce the tablet .apk in the local `APK_FOLDER` defined `openhds-env.sh`.  `APK_FOLDER` could be set up with a service like Dropbox to automatically publish the .apk to a place where clients can find it.
@@ -129,22 +129,22 @@ Now the *awesome-asteroid* tag should exist in all repositories.  So you can pro
 
 Connect to the sever and run:
 ```
-  cd openhds-deployment-helpers
-  ./deployment/do-tags.sh restore-tag.sh awesome-asteroid
-  ./deployment/do-tags.sh deploy-tag.sh awesome-asteroid
+cd openhds-deployment-helpers
+./deployment/do-tags.sh restore-tag.sh awesome-asteroid
+./deployment/do-tags.sh deploy-tag.sh awesome-asteroid
 ```
 
 This should put all the server application and config in place for *awesome-asteroid*.  This includes the the `openhds.war` file, the ODK Aggregate form definitions, and the Mirth channels and related config.
 
 This will not change the data stored in the OpenHDS database.  You might need to modify the data or start fresh.  To start fresh, connect to the server and run:
 ```
-  cd openhds-deployment-helpers
-  ./database/sample-data/run-me.sh
+cd openhds-deployment-helpers
+./database/sample-data/run-me.sh
 ```
 
 #### Bring up the Server
 The Gandalf scripts will stop Tomcat on the sever.  To bring it back up, connect to the server and run:
 ```
-  cd openhds-deployment-helpers
-  ./restart-openhds-tomcat.sh
+cd openhds-deployment-helpers
+./restart-openhds-tomcat.sh
 ```
