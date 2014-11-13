@@ -61,7 +61,7 @@ You should run this command from any machine where you want to update or revert 
 
 ```
 cd openhds-deployment-helpers
-./deployment/do-tags.sh restore-tag.sh awesome-asteroid
+./deployment/do-tags.sh restore-tag.sh awesome-asteroid 1234 releases
 ```
 
 This will checkout *awesome-asteroid* from all of the OpenHDS repositories it can find.  It will leave each repository in a "detached head" state.  That means, it does not create a full-fledged branch for *awesome-asteroid*.  This is good because we should not usually do development on top of tags.  We should think of them as immutable snapshots.
@@ -71,7 +71,7 @@ You should run this command from any machine where you want deploy OpenHDS, base
 
 ```
 cd openhds-deployment-helpers
-./deployment/do-tags.sh deploy-tag.sh awesome-asteroid
+./deployment/do-tags.sh deploy-tag.sh awesome-asteroid 1234 releases
 ```
 
 This will do special deployment steps for each repository.
@@ -120,7 +120,7 @@ cd openhds-deployment-helpers
 Then deploy the tablet application from the same workstation:
 ```
 cd openhds-deployment-helpers
-./deployment/do-tags.sh deploy-tag.sh awesome-asteroid
+./deployment/do-tags.sh deploy-tag.sh awesome-asteroid 1234 releases
 ```
 
 This will produce the tablet .apk in the local `APK_FOLDER` defined `openhds-env.sh`.  `APK_FOLDER` could be set up with a service like Dropbox to automatically publish the .apk to a place where clients can find it.
@@ -132,8 +132,8 @@ Now the *awesome-asteroid* tag should exist in all repositories.  So you can pro
 Connect to the sever and run:
 ```
 cd openhds-deployment-helpers
-./deployment/do-tags.sh restore-tag.sh awesome-asteroid
-./deployment/do-tags.sh deploy-tag.sh awesome-asteroid
+./deployment/do-tags.sh restore-tag.sh awesome-asteroid 1234 releases
+./deployment/do-tags.sh deploy-tag.sh awesome-asteroid 1234 releases
 ```
 
 This should put all the server application and config in place for *awesome-asteroid*.  This includes the the `openhds.war` file, the ODK Aggregate form definitions, and the Mirth channels and related config.
