@@ -125,7 +125,7 @@ cd openhds-deployment-helpers
 
 This will produce the tablet .apk in the local `APK_FOLDER` defined `openhds-env.sh`.  `APK_FOLDER` could be set up with a service like Dropbox to automatically publish the .apk to a place where clients can find it.
 
-This will attempt to do other deployments on the local machine as well.  These will fail, unless you have a server deployment set up on your local workstation.  To prevent annoying error messages you can edit your local `openhds-env.sh` to erase the path values for `OPENHDS_SERVER`, `MIRTH_CHANNELS`, and `MOBILE_FORMS`.
+This will attempt to do other deployments on the local machine as well.  These will fail, unless you have a server deployment set up on your local workstation.
 
 Now the *awesome-asteroid* tag should exist in all repositories.  So you can proceed to deploy *awesome-asteroid* on your server.
 
