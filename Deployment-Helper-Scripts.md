@@ -23,7 +23,7 @@ The arguments are:
    * `restore-tag.sh` - this will checkout `<tag-name>` in each repository
    * `deploy-tag.sh` - this take special actions for each repository to deploy the application
  * `<tag-name>` is the unique name for a snapshot or release of OpenHDS, perhaps *awesome-asteroid*
- * `<tag-number>` is the unique number for a snapshot or release of OpenHDS, perhaps *42*
+ * `<tag-number>` is the unique number for a snapshot or release of OpenHDS, perhaps *1234*
  * `<repo-branch>` is the name of the repository branch to use when creating a tag.  The default branch is *releases*
 
 Read on for some specific examples.
@@ -88,50 +88,63 @@ For the `openhds-tablet` repository, it will:
  * copy the renamed .apk to the `APK_FOLDER` folder specified in `openhds-env.sh`.  This should facilitate uploading the new .apk to Dropbox, for example.
 
 For the `mobile-forms` repository, it will:
- - do a maven build to generate version-tagged mobile form definitions
- - attempt to POST each form to ODK Aggregate at the AGGREGATE_URL specified in openhds-env.sh.  The POST will only succeed if the new form definitions have a higher <tag-number> than the forms currently loaded in ODK Aggregate.
+ * do a maven build to generate mobile form definitions that include the `version` attribute *1234* and `openhdsTagName` element *awesome-asteroid*.
+ * attempt to POST each form to ODK Aggregate at the `AGGREGATE_URL` specified in `openhds-env.sh`.  The POST will only succeed if the new form definitions have a higher `version` attribute than the forms currently loaded in ODK Aggregate.
 
 For the `mirth-channels` repository, it will:
- - generate a script of Mirth commands called deploy-channels.mirth 
- - connect to Mirth using the Mirth Connect Command Line Interface
- - execute deploy-channels.mirth on the Mirth server:
-   - stop all channels
-   - remove all channels
-   - import the OpenHDS Census Channel
-   - import the OpenHDS Update Channel
-   - import the OpenHDS global scripts
-   - import the OpenHDS code templates
-   - deploy all channels
+ * generate a script of Mirth commands called `deploy-channels.mirth` 
+ * connect to Mirth using the Mirth Connect Command Line Interface executable specified in `openhds-env.sh` as `MIRTH_CLI`
+ * execute the `deploy-channels.mirth` script on the Mirth server.  This script will do the following:
+   * stop all channels
+   * remove all channels
+   * import the OpenHDS Census Channel
+   * import the OpenHDS Update Channel
+   * import the OpenHDS global scripts
+   * import the OpenHDS code templates
+   * deploy all channels
 
 #### Example: Doing a Release
 
-Doing a release would take a few steps.  Say we're doing a release with <tag-name> awesome-asteroid and <tag-number> 1234.
+Doing a full release would take a few steps using the commands above.  Say we're doing a release with `<tag-name>` *awesome-asteroid* and `<tag-number>` *1234*.
 
-On a local workstation you should have all repositories checked out.  You should have all changes for the relase merged into a <repo-branch>, the default branch is releases.
+On a local workstation you should have all repositories checked out.  For each repository you should have all changes for the release merged a branched names `<repo-branch>`.  The default branch is *releases*.
 
-Create all the tags from the local workstation:
+First, create all the tags from the local workstation:
+```
   cd openhds-deployment-helpers
   ./deployment/do-tags.sh create-tag.sh awesome-asteroid 1234 releases
+```
 
-Deploy the tablet application from the local workstation:
+Then deploy the tablet application from the same workstation:
+```
   cd openhds-deployment-helpers
   ./deployment/do-tags.sh deploy-tag.sh awesome-asteroid
+```
 
-This will produce the tablet .apk locally.  Other deployments will fail unless you have a server deployed on your local workstation.  If this is annoying, you can edit your local openhds-env.sh to clear out the paths for OPENHDS_SERVER, MIRTH_CHANNELS, and MOBILE_FORMS.
+This will produce the tablet .apk in the local `APK_FOLDER` defined `openhds-env.sh`.  `APK_FOLDER` could be set up with a service like Dropbox to automatically publish the .apk to a place where clients can find it.
 
-Now the awesome-asteroid tag should exist in all repositories.  So you can deploy that tag on a server.
+This will attempt to do other deployments on the local machine as well.  These will fail, unless you have a server deployment set up on your local workstation.  To prevent annoying error messages you can edit your local `openhds-env.sh` to erase the path values for `OPENHDS_SERVER`, `MIRTH_CHANNELS`, and `MOBILE_FORMS`.
 
-Log in/ssh to the sever:
+Now the *awesome-asteroid* tag should exist in all repositories.  So you can proceed to deploy *awesome-asteroid* on your server.
+
+Connect to the sever and run:
+```
   cd openhds-deployment-helpers
   ./deployment/do-tags.sh restore-tag.sh awesome-asteroid
   ./deployment/do-tags.sh deploy-tag.sh awesome-asteroid
+```
 
-This should put all the server application and config in place, correctly versioned for awesome-asteroid: the openhds.war file, the ODK Aggregate form definitions, and the Mirth channels and related config.
+This should put all the server application and config in place for *awesome-asteroid*.  This includes the the `openhds.war` file, the ODK Aggregate form definitions, and the Mirth channels and related config.
 
-This will not change the data stored in the OpenHDS database.  You might need to modify the data or start fresh.  For example, to start fresh go to the server and run: 
+This will not change the data stored in the OpenHDS database.  You might need to modify the data or start fresh.  To start fresh, connect to the server and run:
+```
   cd openhds-deployment-helpers
   ./database/sample-data/run-me.sh
+```
 
-The server will have been stopped during the deployment.  To bring it back up:
+#### Bring up the Server
+The Gandalf scripts will stop Tomcat on the sever.  To bring it back up, connect to the server and run:
+```
   cd openhds-deployment-helpers
   ./restart-openhds-tomcat.sh
+```
