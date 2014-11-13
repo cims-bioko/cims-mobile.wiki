@@ -39,6 +39,7 @@ cd openhds-deployment-helpers
 This will create a new repository tag called *awesome-asteroid* in all of the OpenHDS repositories.  The tag will be pushed back to the origin of each repository, so you might need to type in credentials.
 
 The new tags in each repository will contain a file `version-tag.properties`.  It will contain the current tag name and number.  For example:
+`version-tag.properties`
 ```
 openhds.tag.name=awesome-asteroid
 openhds.tag.number=1234
