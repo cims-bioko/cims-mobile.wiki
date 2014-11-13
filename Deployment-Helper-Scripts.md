@@ -19,9 +19,9 @@ cd openhds-deployment-helpers
 
 The arguments are:
  * `<script to run>` is an operation to apply to each OpenHDS repository.  It may be:
-   * `create-tag.sh` - this will create `<tag-name>` in each repository, based on `<repo-branch>`
-   * `restore-tag.sh` - this will checkout `<tag-name>` in each repository
-   * `deploy-tag.sh` - this take special actions for each repository to deploy the application
+   * `create-tag.sh` - this will create the tag `<tag-name>` in each repository, based on `<repo-branch>`
+   * `restore-tag.sh` - this will checkout the `<tag-name>` from each repository
+   * `deploy-tag.sh` - this takes special actions for each repository to deploy the application
  * `<tag-name>` is the unique name for a snapshot or release of OpenHDS, perhaps *awesome-asteroid*
  * `<tag-number>` is the unique number for a snapshot or release of OpenHDS, perhaps *1234*
  * `<repo-branch>` is the name of the repository branch to use when creating a tag.  The default branch is *releases*
