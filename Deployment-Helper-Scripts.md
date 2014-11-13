@@ -109,7 +109,7 @@ For the `mirth-channels` repository, it will:
 
 Doing a full release would take a few steps using the commands above.  Say we're doing a release with `<tag-name>` *awesome-asteroid* and `<tag-number>` *1234*.
 
-On a local workstation you should have all repositories checked out.  For each repository you should have all changes for the release merged a branched names `<repo-branch>`.  The default branch is *releases*.
+On a local workstation you should have all repositories checked out.  For each repository you should have all changes for the release merged into a branch named `<repo-branch>`.  The default branch is *releases*.
 
 First, create all the tags from the local workstation:
 ```
