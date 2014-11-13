@@ -64,7 +64,7 @@ cd openhds-deployment-helpers
 ./deployment/do-tags.sh restore-tag.sh awesome-asteroid
 ```
 
-This will checkout *awesome-asteroid* from all of the OpenHDS repositories it can find.  It will leave each repository in a "detached head" state.  That means, it does not create a full-fledged branch for *awesome-asteroid*.  This is good because we should not usually do development development on top of tags.  We should think of them as immutable snapshots.
+This will checkout *awesome-asteroid* from all of the OpenHDS repositories it can find.  It will leave each repository in a "detached head" state.  That means, it does not create a full-fledged branch for *awesome-asteroid*.  This is good because we should not usually do development on top of tags.  We should think of them as immutable snapshots.
 
 #### Example: Deploying from a Tag
 You should run this command from any machine where you want deploy OpenHDS, based on the currently checked out branch or tag.  It will skip any repositories that are missing.  For example, if you're on a server machine, it can skip the `openhds-tablet` repository.
