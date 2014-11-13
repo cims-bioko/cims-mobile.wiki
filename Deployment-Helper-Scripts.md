@@ -55,41 +55,43 @@ For the `mirth-channels` repository, this will just capture the current state of
 For `openhds-deployment-helpers`, this will just capture the current state of the `openhds-deployment-helpers` code and config.  This includes sample data and data import scripts.
 
 #### Example: Restoring an Existing Tag
+You should run this command from any machine where you want to update or revert to the *awesome-asteroid* tag.  It will skip any repositories that are missing.  For example, if you're on a server machine, it can skip the `openhds-tablet` repository.
 
+```
   cd openhds-deployment-helpers
   ./deployment/do-tags.sh restore-tag.sh awesome-asteroid
+```
 
-You should run this command from any machine where you want apply or revert to awesome-asteroid.  It will skip any repositories that are missing.  For example, if you're on a server machine, it can skip the openhds-tablet repository.
+This will checkout *awesome-asteroid* from all of the OpenHDS repositories it can find.  It will leave each repository in a "detached head" state.  That means, it does not create a full-fledged branch for *awesome-asteroid*.  This is good because we should not usually do development development on top of tags.  We should think of them as immutable snapshots.
 
-This will checkout awesome-asteroid from all of the OpenHDS repositories it can find.  It will leave each repository in a "detached head" state.  That is, it does not create a full-fledged branch for awesome-asteroid.  This is good because we don't want to try to do development on top of tags.  We want to think of them as immutable snapshots.
+#### Example: Deploying from a Tag
+You should run this command from any machine where you want deploy OpenHDS, based on the currently checked out branch or tag.  It will skip any repositories that are missing.  For example, if you're on a server machine, it can skip the `openhds-tablet` repository.
 
-Example: Deploying from a Tag
-
+```
   cd openhds-deployment-helpers
   ./deployment/do-tags.sh deploy-tag.sh awesome-asteroid
+```
 
-You should run this command from any machine where you want deploy OpenHDS, based on the currently checked out branch or tag.  It will skip any repositories that are missing.  For example, if you're on a server machine, it can skip the openhds-tablet repository.
+This will do special deployment steps for each repository.
 
-This will do different deployment steps from each repository.
+For the `openhds-server` repository, it will:
+ * stop Tomcat
+ * pull to the currently checked out branch or tag (which may do nothing)
+ * copy project-specific config files into the `openhds-server` codebase
+ * build the `openhds.war` from the `openhds-server` codebase
+ * remove any `openhds.war` from Tomcat
+ * copy the newly built `openhds.war` to Tomcat
 
-For openhds-server, it will
- - stop Tomcat
- - pull to the currently checked out branch (if any)
- - copy project-specific config files into the openhds-server codebase
- - build the openhds.war from the openhds-server codebase
- - remove any openhds.war from Tomcat
- - copy the newly built openhds.war to Tomcat
+For the `openhds-tablet` repository, it will:
+ * build the `openhds-tablet.apk` from the `openhds-tablet` codebase
+ * rename the .apk to include the `<tag-name>` name, for example, `openhds-tablet-awesome-asteroid.apk`
+ * copy the renamed .apk to the `APK_FOLDER` folder specified in `openhds-env.sh`.  This should facilitate uploading the new .apk to Dropbox, for example.
 
-For openhds-tabet it will
- - build the openhds-tablet.apk from the openhds-tablet codebase
- - rename the .apk with the <tag-name> name, for example, openhds-tablet-awesome-asteroid.apk
- - copy the renamed .apk to the APK_FOLDER folder specified in openhds-env.sh.  This could facilitate uploading the new .apk to dropbox, for example.
-
-For mobile-forms it will
+For the `mobile-forms` repository, it will:
  - do a maven build to generate version-tagged mobile form definitions
  - attempt to POST each form to ODK Aggregate at the AGGREGATE_URL specified in openhds-env.sh.  The POST will only succeed if the new form definitions have a higher <tag-number> than the forms currently loaded in ODK Aggregate.
 
-For mirth-channels it will
+For the `mirth-channels` repository, it will:
  - generate a script of Mirth commands called deploy-channels.mirth 
  - connect to Mirth using the Mirth Connect Command Line Interface
  - execute deploy-channels.mirth on the Mirth server:
@@ -101,7 +103,7 @@ For mirth-channels it will
    - import the OpenHDS code templates
    - deploy all channels
 
-Example: Doing a Release
+#### Example: Doing a Release
 
 Doing a release would take a few steps.  Say we're doing a release with <tag-name> awesome-asteroid and <tag-number> 1234.
 
