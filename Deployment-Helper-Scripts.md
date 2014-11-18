@@ -31,7 +31,7 @@ When you run the Gandalf scripts, you might have to type in a lot of passwords. 
 
 ### Tag Management
 
-#### `deployment/create-tags.sh`
+#### Script: `deployment/create-tags.sh`
 This will create a tag with the same name in each repository.  You should run this command from a machine that has all of the OpenHDS repositories on it, like your developer workstation.  That way all repositories can be tagged at once.
 
 ```
@@ -64,7 +64,7 @@ For the `mirth-channels` repository, this will just capture the current state of
 
 For `openhds-deployment-helpers`, this will just capture the current state of the `openhds-deployment-helpers` code and config.  This includes sample data and data import scripts.
 
-#### `deployment/restore-tags.sh`
+#### Script: `deployment/restore-tags.sh`
 This will checkout a named tag from all of the repositories it can find.  You should run this command from any machine where you want to put the repositories in sync and do a deployment.
 
 ```
@@ -79,7 +79,7 @@ For each repository, this would check out *awesome-asteroid* and leave the repos
 
 ### Automatic Deployment 
 
-#### `deployment/openhds-tablet/deploy.sh`
+#### Script: `deployment/openhds-tablet/deploy.sh`
 This will build the OpenHDS tablet application.
 
 ```
@@ -95,7 +95,7 @@ The specific deployment steps are:
  * rename the .apk to include the `<tag-name>` name, for example, `openhds-tablet-awesome-asteroid.apk`
  * copy the renamed .apk to the `APK_FOLDER` folder specified in `openhds-env.sh`.  This should facilitate uploading the new .apk to Dropbox, for example.
 
-#### `deployment/openhds-server/deploy.sh`
+#### Script: `deployment/openhds-server/deploy.sh`
 This will deploy the OpenHDS server application.
 
 ```
@@ -111,7 +111,7 @@ The specific deployment steps are:
  * copy the newly built `openhds.war` to Tomcat
  * start Tomcat
 
-#### `deployment/mobile-forms/deploy.sh`
+#### Script: `deployment/mobile-forms/deploy.sh`
 This will deploy the xforms to the running ODK aggregate application.
 
 ```
@@ -126,7 +126,7 @@ The specific deployment steps are:
 The POST will only succeed if the new form definitions have a higher `version` attribute than the forms currently loaded in ODK Aggregate.
 
 
-#### `deployment/mirth-channels/deploy.sh`
+#### Script: `deployment/mirth-channels/deploy.sh`
 This will deploy Mirth channels and config running Mirth Connect application.
 
 ```
