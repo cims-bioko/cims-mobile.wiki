@@ -1,3 +1,5 @@
+### Overview
+
 This page describes utilities that the technical team will use to manage Bioko project OpenHDS deployments and versions.  Informally, we call these "Gandalf" scripts because they coordinate the activities of dissimilar components, causing them to cooperate.
 
 #### Setup
@@ -27,6 +29,7 @@ In general, you should run the Gandalf scripts from the `openhds-deployment-help
 
 When you run the Gandalf scripts, you might have to type in a lot of passwords.  Many scripts require *sudo* or access to repositories at Github and Stash.  To save some trouble, you can check out the OpenHDS repositories using ssh instead of https.
 
+### Tag Management
 
 #### `deployment/create-tags.sh`
 This will create a tag with the same name in each repository.  You should run this command from a machine that has all of the OpenHDS repositories on it, like your developer workstation.  That way all repositories can be tagged at once.
@@ -74,31 +77,65 @@ The only argument is:
 
 For each repository, this would check out *awesome-asteroid* and leave the repository in a "detached head".  So, it would does not create a full-fledged *awesome-asteroid* branch.  This is good because we should think of tags as immutable snapshots.  If we want to start a development branch based on a tag, we can do that by hand.
 
+### Automatic Deployment 
+
 #### `deployment/openhds-tablet/deploy.sh`
+This will build the OpenHDS tablet application.
+
+```
+cd openhds-deployment-helpers
+./deployment/openhds-tablet/deploy.sh <tag-name>
+```
+
+The only argument is:
+ * `<tag-name>` the unique name for a snapshot or release of OpenHDS, perhaps *awesome-asteroid*
+
+The specific deployment steps are:
  * build the `openhds-tablet.apk` from the `openhds-tablet` codebase
  * rename the .apk to include the `<tag-name>` name, for example, `openhds-tablet-awesome-asteroid.apk`
  * copy the renamed .apk to the `APK_FOLDER` folder specified in `openhds-env.sh`.  This should facilitate uploading the new .apk to Dropbox, for example.
 
-
-
 #### `deployment/openhds-server/deploy.sh`
+This will deploy the OpenHDS server application.
+
+```
+cd openhds-deployment-helpers
+./deployment/openhds-server/deploy.sh
+```
+
+The specific deployment steps are:
  * stop Tomcat
- * pull to the currently checked out branch or tag (which may do nothing)
- * copy project-specific config files into the `openhds-server` codebase
+ * copy project-specific config files from the `config` folder into the `openhds-server` codebase
  * build the `openhds.war` from the `openhds-server` codebase
  * remove any `openhds.war` from Tomcat
  * copy the newly built `openhds.war` to Tomcat
-
+ * start Tomcat
 
 #### `deployment/mobile-forms/deploy.sh`
- * do a maven build to generate mobile form definitions that include the `version` attribute *1234* and `openhdsTagName` element *awesome-asteroid*.
- * attempt to POST each form to ODK Aggregate at the `AGGREGATE_URL` specified in `openhds-env.sh`.  The POST will only succeed if the new form definitions have a higher `version` attribute than the forms currently loaded in ODK Aggregate.
+This will deploy the xforms to the running ODK aggregate application.
+
+```
+cd openhds-deployment-helpers
+./deployment/mobile-forms/deploy.sh
+```
+
+The specific deployment steps are:
+ * do a maven build to generate mobile form definitions that include the tagged `version` attribute like *1234* and `openhdsTagName` element like *awesome-asteroid*.
+ * POST each xform to ODK Aggregate at the `AGGREGATE_URL` specified in `openhds-env.sh`.
+
+The POST will only succeed if the new form definitions have a higher `version` attribute than the forms currently loaded in ODK Aggregate.
 
 
 #### `deployment/mirth-channels/deploy.sh`
- * generate a script of Mirth commands called `deploy-channels.mirth` 
- * connect to Mirth using the Mirth Connect Command Line Interface executable specified in `openhds-env.sh` as `MIRTH_CLI`
- * execute the `deploy-channels.mirth` script on the Mirth server.  This script will do the following:
+This will deploy Mirth channels and config running Mirth Connect application.
+
+```
+cd openhds-deployment-helpers
+./deployment/mirth-channels/deploy.sh
+```
+
+The specific deployment steps are:
+ * generate a script of Mirth commands called `deploy-channels.mirth`.  This script will do the following:
    * stop all channels
    * remove all channels
    * import the OpenHDS Census Channel
@@ -106,8 +143,10 @@ For each repository, this would check out *awesome-asteroid* and leave the repos
    * import the OpenHDS global scripts
    * import the OpenHDS code templates
    * deploy all channels
+ * connect to Mirth using the Mirth Connect Command Line Interface executable specified in `openhds-env.sh` as `MIRTH_CLI`
+ * execute the `deploy-channels.mirth` script on the Mirth server.  
 
-#### Example: Doing a Release
+### Doing a Release
 
 Doing a full release would take a few steps using the commands above.  Say we're doing a release with `<tag-name>` *awesome-asteroid* and `<tag-number>` *1234*.
 
