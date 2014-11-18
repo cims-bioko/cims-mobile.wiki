@@ -147,47 +147,48 @@ The specific deployment steps are:
  * execute the `deploy-channels.mirth` script on the Mirth server.  
 
 ### Doing a Release
+Doing a full release would take a few steps using the Gandalf scripts above.  Say we're doing a release with `<tag-name>` *awesome-asteroid* and `<tag-number>` *1234*.
 
-Doing a full release would take a few steps using the commands above.  Say we're doing a release with `<tag-name>` *awesome-asteroid* and `<tag-number>` *1234*.
-
+#### Local Workstation
 On a local workstation you should have all repositories checked out.  For each repository you should have all changes for the release merged into a branch named `<repo-branch>`.  The default branch is *releases*.
 
 First, create all the tags from the local workstation:
 ```
 cd openhds-deployment-helpers
-./deployment/do-tags.sh create-tag.sh awesome-asteroid 1234 releases
+./deployment/create-tags.sh awesome-asteroid 1234 releases
 ```
 
-Then deploy the tablet application from the same workstation:
+Then deploy the tablet application from the local workstation:
 ```
 cd openhds-deployment-helpers
-./deployment/do-tags.sh deploy-tag.sh awesome-asteroid 1234 releases
+./deployment/openhds-tablet/deploy.sh awesome-asteroid
 ```
 
 This will produce the tablet .apk in the local `APK_FOLDER` defined `openhds-env.sh`.  `APK_FOLDER` could be set up with a service like Dropbox to automatically publish the .apk to a place where clients can find it.
 
-This will attempt to do other deployments on the local machine as well.  These will fail, unless you have a server deployment set up on your local workstation.
+#### Remote Server
+Connect to the sever where OpenHDS will be deployed.  The server should have the `openhds-server`, `mobile-forms`, and `mirth-channels` repositories.  It should also have Tomcat.
 
-Now the *awesome-asteroid* tag should exist in all repositories.  So you can proceed to deploy *awesome-asteroid* on your server.
-
-Connect to the sever and run:
+First, put all the repositories in sync:
 ```
 cd openhds-deployment-helpers
-./deployment/do-tags.sh restore-tag.sh awesome-asteroid 1234 releases
-./deployment/do-tags.sh deploy-tag.sh awesome-asteroid 1234 releases
+./deployment/restore-tags.sh awesome-asteroid
 ```
 
-This should put all the server application and config in place for *awesome-asteroid*.  This includes the the `openhds.war` file, the ODK Aggregate form definitions, and the Mirth channels and related config.
+Then deploy from each repository:
+```
+cd openhds-deployment-helpers
+`deployment/openhds-tablet/deploy.sh`
+`deployment/openhds-server/deploy.sh` 
+`deployment/mirth-channels/deploy.sh`
+`deployment/mobile-forms/deploy.sh`
+```
 
-This will not change the data stored in the OpenHDS database.  You might need to modify the data or start fresh.  To start fresh, connect to the server and run:
+This should do it.
+
+### Fresh Database
+The scripts above should not modify any of the databases for OpenHDS, ODK Aggregate, or Mirth.  If you want to start theses databases fresh, connect to the server and run:
 ```
 cd openhds-deployment-helpers
 ./database/sample-data/run-me.sh
-```
-
-#### Bring up the Server
-The Gandalf scripts will stop Tomcat on the sever.  To bring it back up, connect to the server and run:
-```
-cd openhds-deployment-helpers
-./restart-openhds-tomcat.sh
 ```
