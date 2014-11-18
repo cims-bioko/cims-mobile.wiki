@@ -1,6 +1,6 @@
 ### Overview
 
-This page describes utilities that the technical team will use to manage Bioko project OpenHDS deployments and versions.  Informally, we call these "Gandalf" scripts because they coordinate the activities of dissimilar components, causing them to cooperate.
+This page describes utilities that the technical team will use to manage Bioko project OpenHDS deployments and versions.  Informally, we call these "Gandalf" scripts because they coordinate dissimilar components, causing them to cooperate.
 
 #### Setup
 These scripts are located in a private `openhds-deployment-helpers` repository maintained by the technical team.  The repository is private because it may contain sensitive information. 
