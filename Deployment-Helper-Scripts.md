@@ -1,44 +1,49 @@
-This page describes utilities that the technical team will use to manage Bioko project OpenHDS deployments and versions.  Informally, we call these "Gandalf" scripts because they coordinate the activities of dissimilar components.
+This page describes utilities that the technical team will use to manage Bioko project OpenHDS deployments and versions.  Informally, we call these "Gandalf" scripts because they coordinate the activities of dissimilar components, causing them to cooperate.
 
 #### Setup
 These scripts are located in a private `openhds-deployment-helpers` repository maintained by the technical team.  The repository is private because it may contain sensitive information. 
 
-Once you checkout the `openhds-deployment-helpers`, you must edit the file `openhds-env.sh` to reflect the configuration of you local machine.  For example you must specify the locations of other OpenHDS repositories.
+Once you checkout the `openhds-deployment-helpers`, you must edit a few files to reflect configuration of the local machine.  For any workstation or remote server:
+ * `openhds-env.sh` -- update with lots of local confg., like the locations of other OpenHDS repositories.
 
-The primary Gandalf script is `do-tags.sh`.  You must run this script from the root of the `openhds-deployment-helpers` repository, so that the script can locate `openhds-env.sh`.
+For remote servers where the application will be deployed:
+ * `config/database.properties` -- update with local database credentials for the *openhds* database user.
+ * `database/sample-data/openhds-required-data.sql` update with OpenHDS user/supervisor credentials to be deployed.
 
-When you run the Gandalf scripts, you might have to type in a lot of passwords for access to repositories.  To save this trouble, you can check out the OpenHDS repositories using ssh instead of https.
+#### Tag Management
+Two Gandalf scripts manage Git repository tags across all of the OpenHDS repositories.  This allows the repositories to be versioned together and deployed in sync:
+ * `deployment/create-tags.sh` creates a tag with the same name in each repository.  It's a way to declare "this is an application snapshot that we want to deploy".
+ * `deployment/restore-tags.sh` checks out the same tag in each repository.  It's a way to put repositories in sync before a deployment.
+
+#### Automatic Deployment 
+Several other Gandalf scripts can automate a deployment, after repositories are put in sync:
+ * `deployment/openhds-tablet/deploy.sh` - builds the tablet application .apk
+ * `deployment/openhds-server/deploy.sh` - deploys the server application .war to Tomcat 
+ * `deployment/mirth-channels/deploy.sh` - deploys Mirth channels and congif. to Mirth
+ * `deployment/mobile-forms/deploy.sh` - deploys xforms to ODK Aggregate
 
 #### General Usage
-The general pattern for invoking Gandalf scripts is to invoke `do-tags.sh` from the command line with multiple arguments:
+In general, you should run the Gandalf scripts from the `openhds-deployment-helpers` folder.  This avoids confusion about relative file paths used in scripts.
+
+When you run the Gandalf scripts, you might have to type in a lot of passwords.  Many scripts require *sudo* or access to repositories at Github and Stash.  To save some trouble, you can check out the OpenHDS repositories using ssh instead of https.
+
+
+#### `deployment/create-tags.sh`
+This will create a tag with the same name in each repository.  You should run this command from a machine that has all of the OpenHDS repositories on it, like your developer workstation.  That way all repositories can be tagged at once.
 
 ```
 cd openhds-deployment-helpers
-./deployment/do-tags.sh <script to run> <tag-name> <tag-number> <repo-branch>
+./deployment/create-tags.sh <tag-name> <tag-number> <repo-branch>
 ```
 
 The arguments are:
- * `<script to run>` is an operation to apply to each OpenHDS repository.  It may be:
-   * `create-tag.sh` - this will create the tag `<tag-name>` in each repository, based on `<repo-branch>`
-   * `restore-tag.sh` - this will checkout the `<tag-name>` from each repository
-   * `deploy-tag.sh` - this takes special actions for each repository to deploy the application
  * `<tag-name>` is the unique name for a snapshot or release of OpenHDS, perhaps *awesome-asteroid*
  * `<tag-number>` is the unique number for a snapshot or release of OpenHDS, perhaps *1234*
  * `<repo-branch>` is the name of the repository branch to use when creating a tag.  The default branch is *releases*
 
-Read on for some specific examples.
+This would create a new repository tag called *awesome-asteroid* in all of the OpenHDS repositories.  The tag will be pushed back to the origin of each repository.
 
-#### Example: Creating a New Tag
-You should run this command from a machine that has all of the OpenHDS repositories on it, like your developer workstation.  That way all repositories can be tagged at once.
-
-```
-cd openhds-deployment-helpers
-./deployment/do-tags.sh create-tag.sh awesome-asteroid 1234 releases
-```
-
-This will create a new repository tag called *awesome-asteroid* in all of the OpenHDS repositories.  The tag will be pushed back to the origin of each repository, so you might need to type in credentials.
-
-The new tags in each repository will contain a file `version-tag.properties`.  It will contain the current tag name and number.  For example:
+The tags in each repository will contain a file `version-tag.properties`.  It will contain the current `<tag-name>` and `<tag-number>`.  For example:
 
 `version-tag.properties`
 ```
@@ -46,9 +51,9 @@ openhds.tag.name=awesome-asteroid
 openhds.tag.number=1234
 ```
 
-For the `openhds-server` repository, this will cause *awesome-asteroid* and *1234* to appear in the server's web interface, next time the server is built and deployed.
+For the `openhds-server`, this would allow *awesome-asteroid* and *1234* to appear in the server's web interface, next time the server is deployed.
 
-For the `openhds-tablet` repository, this will cause *awesome-asteroid* and *1234* to appear in the tablet UI, next time the tablet is built and deployed.  It will also cause *awesome-asteroid* and *1234* to be available a run-time, as the Android package `versionCode` and `versionName`.
+For the `openhds-tablet` repository, this would cause *awesome-asteroid* and *1234* to appear in the tablet UI, next time the tablet is deployed.  It will also cause *awesome-asteroid* and *1234* to be available a run-time, as the Android package `versionCode` and `versionName`.
 
 For the `mobile-forms`, next time the forms are deployed, this will cause *1234* to be used as the `version` attribute for each form.  It will also cause *awesome-asteroid* to appear as the `openhdsTagName` element in each form's data section.
 
@@ -56,27 +61,27 @@ For the `mirth-channels` repository, this will just capture the current state of
 
 For `openhds-deployment-helpers`, this will just capture the current state of the `openhds-deployment-helpers` code and config.  This includes sample data and data import scripts.
 
-#### Example: Restoring an Existing Tag
-You should run this command from any machine where you want to update or revert to the *awesome-asteroid* tag.  It will skip any repositories that are missing.  For example, if you're on a server machine, it can skip the `openhds-tablet` repository.
+#### `deployment/restore-tags.sh`
+This will checkout a named tag from all of the repositories it can find.  You should run this command from any machine where you want to put the repositories in sync and do a deployment.
 
 ```
 cd openhds-deployment-helpers
-./deployment/do-tags.sh restore-tag.sh awesome-asteroid 1234 releases
+./deployment/restore-tags.sh <tag-name>
 ```
 
-This will checkout *awesome-asteroid* from all of the OpenHDS repositories it can find.  It will leave each repository in a "detached head" state.  That means, it does not create a full-fledged branch for *awesome-asteroid*.  This is good because we should not usually do development on top of tags.  We should think of them as immutable snapshots.
+The only argument is:
+ * `<tag-name>` the unique name for a snapshot or release of OpenHDS, perhaps *awesome-asteroid*
 
-#### Example: Deploying from a Tag
-You should run this command from any machine where you want deploy OpenHDS, based on the currently checked out branch or tag.  It will skip any repositories that are missing.  For example, if you're on a server machine, it can skip the `openhds-tablet` repository.
+For each repository, this would check out *awesome-asteroid* and leave the repository in a "detached head".  So, it would does not create a full-fledged *awesome-asteroid* branch.  This is good because we should think of tags as immutable snapshots.  If we want to start a development branch based on a tag, we can do that by hand.
 
-```
-cd openhds-deployment-helpers
-./deployment/do-tags.sh deploy-tag.sh awesome-asteroid 1234 releases
-```
+#### `deployment/openhds-tablet/deploy.sh`
+ * build the `openhds-tablet.apk` from the `openhds-tablet` codebase
+ * rename the .apk to include the `<tag-name>` name, for example, `openhds-tablet-awesome-asteroid.apk`
+ * copy the renamed .apk to the `APK_FOLDER` folder specified in `openhds-env.sh`.  This should facilitate uploading the new .apk to Dropbox, for example.
 
-This will do special deployment steps for each repository.
 
-For the `openhds-server` repository, it will:
+
+#### `deployment/openhds-server/deploy.sh`
  * stop Tomcat
  * pull to the currently checked out branch or tag (which may do nothing)
  * copy project-specific config files into the `openhds-server` codebase
@@ -84,16 +89,13 @@ For the `openhds-server` repository, it will:
  * remove any `openhds.war` from Tomcat
  * copy the newly built `openhds.war` to Tomcat
 
-For the `openhds-tablet` repository, it will:
- * build the `openhds-tablet.apk` from the `openhds-tablet` codebase
- * rename the .apk to include the `<tag-name>` name, for example, `openhds-tablet-awesome-asteroid.apk`
- * copy the renamed .apk to the `APK_FOLDER` folder specified in `openhds-env.sh`.  This should facilitate uploading the new .apk to Dropbox, for example.
 
-For the `mobile-forms` repository, it will:
+#### `deployment/mobile-forms/deploy.sh`
  * do a maven build to generate mobile form definitions that include the `version` attribute *1234* and `openhdsTagName` element *awesome-asteroid*.
  * attempt to POST each form to ODK Aggregate at the `AGGREGATE_URL` specified in `openhds-env.sh`.  The POST will only succeed if the new form definitions have a higher `version` attribute than the forms currently loaded in ODK Aggregate.
 
-For the `mirth-channels` repository, it will:
+
+#### `deployment/mirth-channels/deploy.sh`
  * generate a script of Mirth commands called `deploy-channels.mirth` 
  * connect to Mirth using the Mirth Connect Command Line Interface executable specified in `openhds-env.sh` as `MIRTH_CLI`
  * execute the `deploy-channels.mirth` script on the Mirth server.  This script will do the following:
