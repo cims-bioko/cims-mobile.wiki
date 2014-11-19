@@ -164,7 +164,7 @@ cd openhds-deployment-helpers
 ./deployment/openhds-tablet/deploy.sh awesome-asteroid
 ```
 
-This will produce the tablet .apk in the local `APK_FOLDER` defined `openhds-env.sh`.  `APK_FOLDER` could be set up with a service like Dropbox to automatically publish the .apk to a place where clients can find it.
+This will produce the tablet .apk in the local `APK_FOLDER` defined `openhds-env.sh`.  `APK_FOLDER` could be set up with a service like Dropbox to automatically publish the .apk to a place where users can find it.
 
 #### Remote Server
 Connect to the sever where OpenHDS will be deployed.  The server should have the `openhds-server`, `mobile-forms`, and `mirth-channels` repositories.  It should also have Tomcat.
