@@ -44,7 +44,7 @@ The arguments are:
  * `<tag-number>` is the unique number for a snapshot or release of OpenHDS, perhaps *1234*
  * `<repo-branch>` is the name of the repository branch to use when creating a tag.  The default branch is *releases*
 
-This would create a new repository tag called *awesome-asteroid* in all of the OpenHDS repositories.  The tag will be pushed back to the origin of each repository.
+This will create a new repository tag called *awesome-asteroid* in all of the OpenHDS repositories.  The tag will be pushed back to the origin of each repository.
 
 The tags in each repository will contain a file `version-tag.properties`.  It will contain the current `<tag-name>` and `<tag-number>`.  For example:
 
@@ -54,9 +54,9 @@ openhds.tag.name=awesome-asteroid
 openhds.tag.number=1234
 ```
 
-For the `openhds-server`, this would allow *awesome-asteroid* and *1234* to appear in the server's web interface, next time the server is deployed.
+For the `openhds-server`, this will allow *awesome-asteroid* and *1234* to appear in the server's web interface, next time the server is deployed.
 
-For the `openhds-tablet` repository, this would cause *awesome-asteroid* and *1234* to appear in the tablet UI, next time the tablet is deployed.  It will also cause *awesome-asteroid* and *1234* to be available a run-time, as the Android package `versionCode` and `versionName`.
+For the `openhds-tablet` repository, this will cause *awesome-asteroid* and *1234* to appear in the tablet UI, next time the tablet is deployed.  It will also cause *awesome-asteroid* and *1234* to be available a run-time, as the Android package `versionCode` and `versionName`.
 
 For the `mobile-forms`, next time the forms are deployed, this will cause *1234* to be used as the `version` attribute for each form.  It will also cause *awesome-asteroid* to appear as the `openhdsTagName` element in each form's data section.
 
@@ -75,7 +75,7 @@ cd openhds-deployment-helpers
 The only argument is:
  * `<tag-name>` the unique name for a snapshot or release of OpenHDS, perhaps *awesome-asteroid*
 
-For each repository, this would check out *awesome-asteroid* and leave the repository in a "detached head".  So, it would does not create a full-fledged *awesome-asteroid* branch.  This is good because we should think of tags as immutable snapshots.  If we want to start a development branch based on a tag, we can do that by hand.
+For each repository, this will check out *awesome-asteroid* and leave the repository in a "detached head".  So, it will does not create a full-fledged *awesome-asteroid* branch.  This is good because we should think of tags as immutable snapshots.  If we want to start a development branch based on a tag, we can do that by hand.
 
 ### Automatic Deployment 
 
