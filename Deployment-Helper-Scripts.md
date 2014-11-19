@@ -90,7 +90,7 @@ cd openhds-deployment-helpers
 The only argument is:
  * `<tag-name>` the unique name for a snapshot or release of OpenHDS, perhaps *awesome-asteroid*
 
-The specific deployment steps are:
+The script will:
  * build the `openhds-tablet.apk` from the `openhds-tablet` codebase
  * rename the .apk to include the `<tag-name>` name, for example, `openhds-tablet-awesome-asteroid.apk`
  * copy the renamed .apk to the `APK_FOLDER` folder specified in `openhds-env.sh`.  This should facilitate uploading the new .apk to Dropbox, for example.
@@ -103,7 +103,7 @@ cd openhds-deployment-helpers
 ./deployment/openhds-server/deploy.sh
 ```
 
-The specific deployment steps are:
+The script will:
  * stop Tomcat
  * copy project-specific config files from the `config` folder into the `openhds-server` codebase
  * build the `openhds.war` from the `openhds-server` codebase
@@ -119,7 +119,7 @@ cd openhds-deployment-helpers
 ./deployment/mobile-forms/deploy.sh
 ```
 
-The specific deployment steps are:
+The script will:
  * do a maven build to generate mobile form definitions that include the tagged `version` attribute like *1234* and `openhdsTagName` element like *awesome-asteroid*.
  * POST each xform to ODK Aggregate at the `AGGREGATE_URL` specified in `openhds-env.sh`.
 
@@ -134,7 +134,7 @@ cd openhds-deployment-helpers
 ./deployment/mirth-channels/deploy.sh
 ```
 
-The specific deployment steps are:
+The script will:
  * generate a script of Mirth commands called `deploy-channels.mirth`.  This script will do the following:
    * stop all channels
    * remove all channels
