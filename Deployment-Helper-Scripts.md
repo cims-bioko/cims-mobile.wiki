@@ -56,7 +56,7 @@ openhds.tag.number=1234
 
 For the `openhds-server`, this will allow *awesome-asteroid* and *1234* to appear in the server's web interface, next time the server is deployed.
 
-For the `openhds-tablet` repository, this will cause *awesome-asteroid* and *1234* to appear in the tablet UI, next time the tablet is deployed.  It will also cause *awesome-asteroid* and *1234* to be available a run-time, as the Android package `versionCode` and `versionName`.
+For the `openhds-tablet` repository, this will cause *awesome-asteroid* and *1234* to appear in the tablet UI, next time the tablet is deployed.  It will also cause *awesome-asteroid* and *1234* to be available a run-time, as the Android package `versionName` and `versionCode`.
 
 For the `mobile-forms`, next time the forms are deployed, this will cause *1234* to be used as the `version` attribute for each form.  It will also cause *awesome-asteroid* to appear as the `openhdsTagName` element in each form's data section.
 
