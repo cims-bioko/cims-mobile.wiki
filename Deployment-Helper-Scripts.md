@@ -46,7 +46,7 @@ The arguments are:
 
 This will create a new repository tag called *awesome-asteroid* in all of the OpenHDS repositories.  The tag will be pushed back to the origin of each repository.
 
-The tags in each repository will contain a file `version-tag.properties`.  It will contain the current `<tag-name>` and `<tag-number>`.  For example:
+The tag in each repository will contain a file `version-tag.properties`.  It will contain the current `<tag-name>` and `<tag-number>`.  For example:
 
 `version-tag.properties`
 ```
