@@ -92,7 +92,7 @@ The only argument is:
 
 The script will:
  * build the `openhds-tablet.apk` from the `openhds-tablet` codebase
- * rename the .apk to include the `<tag-name>` name, for example, `openhds-tablet-awesome-asteroid.apk`
+ * rename the .apk to include `<tag-name>`, for example, `openhds-tablet-awesome-asteroid.apk`
  * copy the renamed .apk to the `APK_FOLDER` folder specified in `openhds-env.sh`.  This should facilitate uploading the new .apk to Dropbox, for example.
 
 #### Script: `deployment/openhds-server/deploy.sh`
