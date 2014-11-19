@@ -75,7 +75,7 @@ cd openhds-deployment-helpers
 The only argument is:
  * `<tag-name>` the unique name for a snapshot or release of OpenHDS, perhaps *awesome-asteroid*
 
-For each repository, this will check out *awesome-asteroid* and leave the repository in a "detached head".  So, it will does not create a full-fledged *awesome-asteroid* branch.  This is good because we should think of tags as immutable snapshots.  If we want to start a development branch based on a tag, we can do that by hand.
+For each repository, this will check out *awesome-asteroid* and leave the repository in a "detached head".  It will not create a full-fledged *awesome-asteroid* branch.  This is good because we should think of tags as immutable snapshots.  If we want to start a development branch based on a tag, we can do that by hand.
 
 ### Automatic Deployment 
 
