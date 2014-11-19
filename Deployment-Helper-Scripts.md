@@ -5,7 +5,7 @@ This page describes utilities that the technical team will use to manage Bioko p
 #### Setup
 These scripts are located in a private `openhds-deployment-helpers` repository maintained by the technical team.  The repository is private because it may contain sensitive information. 
 
-Once you checkout the `openhds-deployment-helpers`, you must edit a few files to reflect configuration of the local machine.  For any workstation or remote server:
+Once you checkout the `openhds-deployment-helpers`, you must edit a few files to reflect configuration of a particular machine.  For any workstation or remote server:
  * `openhds-env.sh` -- update with lots of local confg., like the locations of other OpenHDS repositories.
 
 For remote servers where the application will be deployed:
