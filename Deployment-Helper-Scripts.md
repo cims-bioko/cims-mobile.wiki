@@ -127,7 +127,7 @@ The POST will only succeed if the new form definitions have a higher `version` a
 
 
 #### Script: `deployment/mirth-channels/deploy.sh`
-This will deploy Mirth channels and config. to the running Mirth Connect application.
+This will deploy Mirth channels and config. to the running Mirth Connect service.
 
 ```
 cd openhds-deployment-helpers
