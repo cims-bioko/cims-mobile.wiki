@@ -125,6 +125,17 @@ The script will:
 
 The POST will only succeed if the new form definitions have a higher `version` attribute than the forms currently loaded in ODK Aggregate.
 
+##### Note:
+When deploying, you may need to temporarily allow anonymous access to ODK Aggregate when uploading forms:
+ * Log in to ODK Aggregate with a browser
+ * Click on site admin
+ * For the *anonymousUser*, check `Form Manager`
+ * Click `Save Changes`.
+ * Upload forms as above.
+ * **Un-** check `Form Manager`
+ * Click `Save Changes`.
+
+This is an unfortunate workaround.  We should be able to POST forms to ODK Aggregate using `curl` using digest security.  But Aggregate responds with a 302 redirect instead of the expected 200 or 4XX status.  See [Aggregate documentation](https://code.google.com/p/opendatakit/wiki/BriefcaseAggregateAPI) and the [Open Rosa specification](https://bitbucket.org/javarosa/javarosa/wiki/AuthenticationAPI), which Aggregate claims to follow, but doesn't quite follow.
 
 #### Script: `deployment/mirth-channels/deploy.sh`
 This will deploy Mirth channels and config. to the running Mirth Connect service.
