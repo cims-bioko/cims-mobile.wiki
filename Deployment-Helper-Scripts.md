@@ -178,7 +178,6 @@ cd openhds-deployment-helpers
 Then deploy from each repository:
 ```
 cd openhds-deployment-helpers
-`deployment/openhds-tablet/deploy.sh`
 `deployment/openhds-server/deploy.sh` 
 `deployment/mirth-channels/deploy.sh`
 `deployment/mobile-forms/deploy.sh`
