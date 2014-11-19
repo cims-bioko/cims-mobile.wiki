@@ -186,8 +186,10 @@ cd openhds-deployment-helpers
 This should do it.
 
 ### Fresh Database
-The scripts above should not modify any of the databases for OpenHDS, ODK Aggregate, or Mirth.  If you want to start theses databases fresh, connect to the server and run:
+The scripts above should not modify the OpenHDS database.  If you want to start fresh, connect to the server and run:
 ```
 cd openhds-deployment-helpers
+./stop-openhds-tomcat.sh
 ./database/sample-data/run-me.sh
+./restart-openhds-tomcat.sh
 ```
