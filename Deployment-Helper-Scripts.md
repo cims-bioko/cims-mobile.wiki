@@ -157,6 +157,15 @@ The script will:
  * connect to Mirth using the Mirth Connect Command Line Interface executable specified in `openhds-env.sh` as `MIRTH_CLI`
  * execute the `deploy-channels.mirth` script on the Mirth server.  
 
+##### Note:
+We have not fully automated the Mirth deployment yet.  For now, you will have to manually change some credentials using the Mirth UI:
+ * Deploy Mirth channels and con
+ * Launch the Mirth Connect Client as above
+ * For all channel destinations, make sure the Username and Password are correct.
+ * In the *Deploy* global script, make sure the ODK and OpenHDS USER and PASSWORD are correct.
+
+This is an unfortunate manual step.  We may be able to eliminate it by using a pre-processor like [sed](http://unixhelp.ed.ac.uk/CGI/man-cgi?sed) to find and replace the credentials just before we deploy.
+
 ### Doing a Release
 Doing a full release would take a few steps using the Gandalf scripts above.  Say we're doing a release with `<tag-name>` *awesome-asteroid* and `<tag-number>` *1234*.
 
