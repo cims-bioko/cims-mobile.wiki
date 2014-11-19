@@ -187,9 +187,17 @@ This should do it.
 
 ### Fresh Database
 The scripts above should not modify the OpenHDS database.  If you want to start fresh, connect to the server and run:
+
 ```
 cd openhds-deployment-helpers
 ./stop-openhds-tomcat.sh
 ./database/sample-data/run-me.sh
 ./restart-openhds-tomcat.sh
+```
+
+### Database Triggers
+The scripts above should not modify any Database triggers.  If you want to create or update triggers to reflect the new deployment (like ODK form definitions), run the following:
+```
+cd openhds-deployment-helpers
+./clear-and-init-bioko-project-data.sh
 ```
