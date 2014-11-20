@@ -1,3 +1,34 @@
+## 21November2014 (Ascii-Asteroid)
+
+This release comes with several important changes, most notably:
+
+* We now have version names to help keep track of the development and progress of the application. These will mostly be used internally, but are visible in certain areas of the application as well as the server and forms. The version names can also help with diagnosing potential problems field workers run into, for example a user trying to fill out a form in the application when the two have different versions will be warned of the potential for errors to occur.
+
+* Field workers now have the ability to jump between activities. When in either Census, Bed Net, or Update activity, click the three square icon in the upper right corner (android calls this the overflow menu) and select the activity you wish to jump to. Your location in the hierarchy will maintain the same as the activity changes.
+
+* Smarter form sequences are now supported. Currently only one is implemented when creating an individual who is pregnant. While creating a new individual who is female and between the ages 12 and 45, the field worker will be able to record whether or not she is pregnant. If the individual is pregnant, a visit form and pregnancy observation form will launch automatically in the correct sequence before returning the field worker back to the hierarchy.
+
+* Changes have been made to the way birth dates are recorded. Unfortunately, due to the limitations of ODK Forms the ability to pre-fill a birth date is not possible with out considerable problems. The implemented alternative presents the field worker with a date range based on the age of the individual and the selected 'range of uncertainty'. The field worker will have to manually enter the birth date within this range.
+
+* Supervisors now have the ability to delete forms from within the supervisor menu. The functionality is very similar to the 'approve forms' feature. Use this feature carefully because forms can depend on one another: deleting a form that another depends on will create issues on the server.
+
+* Field workers can now fill out an 'evaluate location' form. This can be done from any of the activities. The form records up to three possible states of a location: 'Uninhabited', 'Rejected Intervention', or 'Never Available'. 
+
+* A description of a location can now be recorded upon creation of the location. _(Unfortunately, the previously existing location descriptions were not carried over for this release.)_
+
+* More English to Spanish translations have been made. _(With the addition of new features over time, it is likely that some phrases will still be in English, please let us know if you find any.)_
+
+
+
+**A complete wipe and re-installation of both ODKCollect and OpenHDS is required for this release.**
+
+
+##### Download
+
+The Android .apk file for this intermediate release is available at Dropbox (either link works):
+* coming soon...
+* coming soon...
+
 ## 25October2014 (Intermediate Release)
 
 This release comes with several important changes, most notably:
