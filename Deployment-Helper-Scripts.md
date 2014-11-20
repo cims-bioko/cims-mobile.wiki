@@ -163,6 +163,7 @@ We have not fully automated the Mirth deployment yet.  For now, you will have to
  * Launch the Mirth Connect Client as above
  * For all channel destinations, make sure the Username and Password are correct.
  * In the *Deploy* global script, make sure the ODK and OpenHDS USER and PASSWORD are correct.
+ * Re-deploy all channels to reflect changes.
 
 This is an unfortunate manual step.  We may be able to eliminate it by using a pre-processor like [sed](http://unixhelp.ed.ac.uk/CGI/man-cgi?sed) to find and replace the credentials just before we deploy.
 
