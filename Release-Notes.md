@@ -26,8 +26,8 @@ This release comes with several important changes, most notably:
 ##### Download
 
 The Android .apk file for this intermediate release is available at Dropbox (either link works):
-* coming soon...
-* coming soon...
+* https://www.dropbox.com/s/nh5gqa3z4llid5v/openhds-tablet-ascii-asteroid.apk?dl=0
+* http://goo.gl/7oyFw5
 
 ## 25October2014 (Intermediate Release)
 
