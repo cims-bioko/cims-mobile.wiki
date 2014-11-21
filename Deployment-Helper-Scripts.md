@@ -220,5 +220,5 @@ cd openhds-deployment-helpers
 The scripts above should not modify any Database triggers.  If you want to create or update triggers to reflect the new deployment (like ODK form definitions), run the following:
 ```
 cd openhds-deployment-helpers
-./clear-and-init-bioko-project-data.sh
+./database/clear-and-init-bioko-project-data.sh
 ```
