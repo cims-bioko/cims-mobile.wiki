@@ -14,7 +14,9 @@ This release comes with several important changes, most notably:
 
 * Field workers can now fill out an 'evaluate location' form. This can be done from any of the activities. The form records up to three possible states of a location: 'Uninhabited', 'Rejected Intervention', or 'Never Available'. 
 
-* A description of a location can now be recorded upon creation of the location. _(Unfortunately, the previously existing location descriptions were not carried over for this release.)_
+* A description of a location can now be recorded upon creation of the location.
+
+* The longitude and latitude of a location can now be recorded upon its creation.
 
 * More English to Spanish translations have been made. _(With the addition of new features over time, it is likely that some phrases will still be in English, please let us know if you find any.)_
 
