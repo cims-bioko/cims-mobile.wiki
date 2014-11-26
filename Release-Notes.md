@@ -15,8 +15,8 @@ This hotfix address some of the major issues with the previous release:
 ##### Download
 
 The Android .apk file for this intermediate release is available at Dropbox (either link works):
-* coming soon...
-* coming soon...
+* http://goo.gl/7oyFw5
+* https://www.dropbox.com/s/nh5gqa3z4llid5v/openhds-tablet-ascii-asteroid.apk?dl=0
 
 ## 21November2014 (Ascii-Asteroid)
 
