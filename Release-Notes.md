@@ -1,3 +1,23 @@
+## 26November2014 (Ascii-Asteroid 2)
+
+This hotfix address some of the major issues with the previous release:
+
+* The error with the imported data has been resolved, the correct number of districts should appear in the hierarchy and the rest of the data should look normal as well.
+
+* The details shown for data in the middle column of Census / Bioko / Update activity has been reworked to be more readable.
+
+* The evaluation of a Location (Uninhabited, Never Available, or Rejected Intervention) is now displayed in the middle column as well as other information like whether or not the household has received bed nets. As of this release that information is lost in the tablet upon a fresh sync.
+
+* More English to Spanish translations have been made. _(With the addition of new features over time, it is likely that some phrases will still be in English, please let us know if you find any.)_
+
+**A complete wipe and re-installation of both ODKCollect and OpenHDS is required for this release.**
+
+##### Download
+
+The Android .apk file for this intermediate release is available at Dropbox (either link works):
+* coming soon...
+* coming soon...
+
 ## 21November2014 (Ascii-Asteroid)
 
 This release comes with several important changes, most notably:
