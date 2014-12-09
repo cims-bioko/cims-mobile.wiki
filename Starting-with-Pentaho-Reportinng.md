@@ -16,3 +16,9 @@ Copy the `mysql-connector-java-5.1.34-bin.jar` and paste it into the Kettle fold
 
 Now kettle will be able to connect to our MySQL database.
 
+#### Get the Reporting Files
+
+#### Set up Database Connections
+
+#### Run the Field Activity Report
+
