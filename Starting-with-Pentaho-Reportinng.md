@@ -75,3 +75,5 @@ This will bring up a window for configuring the report.  You should change some 
 `query-end-date` and `query-start-date` define the time range of the report.  You should specify a range of about one week at a time.  If you specify a larger range, Kettle might run out of memory and crash.  For example, you might choose `query-end-date` = `2014-12-02` and `query-start-date` = `2014-11-27`.  Enter these dates in the `Value` column.
 
 Now click the `Launch` button.  The report should run!  It may take several seconds.  When complete, you should see a green check mark on the last icon, which is named "Body to Spreadsheet".
+
+#### Reading the Field Activity Report
