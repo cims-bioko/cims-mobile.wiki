@@ -1,12 +1,24 @@
-This guild will take you through the first steps of setting up for running reports with Pentaho Data Integration.
+This guild will take you through the first steps for running reports with Pentaho Data Integration (also called "Kettle").  First you will get our Bioko project reporting files.  Then you will download and configure Kettle.  Finally you will use Kettle to generate a report.
+
+#### Get the Reporting Files
+Our reporting files are located in our [reporting repository](https://github.com/USM-RCG/reporting) at GitHub.  To access the files you should use [Git](http://git-scm.com/), a popular tool for sharing files and tracking changes over time.
+
+Git can access our reporting repository using this url: `https://github.com/USM-RCG/reporting.git`.
+
+From Windows, you might try the free, popular [Tortoise Git](https://code.google.com/p/tortoisegit/) for accessing Git repositories.
+
+From OS X or Linux you can check out the repository on the command line: `git clone https://github.com/USM-RCG/reporting.git`
+
+You should now have a folder called `reporting`.  Inside there should be a folder called `kettle` and a few files with names like `field-activity.ktr`.  These files define our Bioko project reports.
+
 
 #### Download Kettle
-Pentaho Data Integration (also called "Kettle") is a tool that we can use to query and load data and generate reports.  You should download this [free edition of Kettle](http://community.pentaho.com/projects/data-integration/) from the Pentaho community site.
+You should download this [free edition of Kettle](http://community.pentaho.com/projects/data-integration/) from the Pentaho community site.
 
 This will give you a zip file.  You should unzip this file in a folder where you want to install Kettle.  Let's call this your `kettle-folder`.  You will now have a `data-integration` folder inside your `kettle-folder`.
 
 #### Download the MySQL Connector
-OpenHDS uses a MySQL database, and we need Kettle to connect to it.  To make this work we need to download a database "connector" for MySQL and give it to Kettle.
+We need Kettle to connect to the MySQL database that OpenHDS uses.  To make this work we need to download a database "connector" for MySQL and give it to Kettle.
 
 You should download the [free MySQL connector](http://dev.mysql.com/downloads/connector/j/) from the MySQL site.  Where it says "Select Platform:" you should choose "Platform Independent".  Then you should choose "Platform Independent (Architecture Independent), ZIP Archive".  The site may ask you to create an account.  Instead, you can choose "No thanks, just start my download." near the bottom of the page.
 
@@ -14,11 +26,26 @@ Now you will have a file with a name like `mysql-connector-java-5.1.34.zip`.  Yo
 
 Copy the `mysql-connector-java-5.1.34-bin.jar` and paste it into the Kettle folder at `kettle-folder/data-integration/lib`.
 
-Now kettle will be able to connect to our MySQL database.
-
-#### Get the Reporting Files
+Now Kettle will be able to MySQL databases.
 
 #### Set up Database Connections
+Now that Kettle can talk to MySQL, we need define connections to our project database.
 
-#### Run the Field Activity Report
+You should open Kettle.  From Windows, you should be able to launch Kettle by clicking on `Spoon.bat` (We don't know why it's called "Spoon").  From OS X and Linux, you should execute `spoon.sh`.  Both files are located inside of the folder `kettle-folder/data-integration/`.
+
+Now you can open one of our project reporting files.  The one we need to set up is called `system-events.ktr`.  Click on `File` -> `Open...` and choose this file.  It should be located where you accessed the git repository, like `reporting/kettle/system-events.ktr`.  You should see a new tab in the Spoon work area with the title `system-events`.  You should see several icons connected by arrows.
+
+On the left of the Spoon window you should see a tab called `View`.  In this tab you should see an Explorer with items like `Transformations`, `system-events` and `Database connections`.  Right-click on `Database connections` and select `New`.  This will bring up a window for creating a new connection.
+
+Fill in values as in the following table to create a connection to the `openhds` database:
+| field | value |
+| --- | --- |
+| Connection Name | ODK MySQL |
+| Connection Type | MySQL |
+| Host Name | cims-bioko.org |
+| Database Name | odk_prod |
+| User Name | odk |
+| Password | ??? |
+
+#### Run  the Field Activity Report
 
