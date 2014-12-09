@@ -38,14 +38,30 @@ Now you can open one of our project reporting files.  The one we need to set up 
 On the left of the Spoon window you should see a tab called `View`.  In this tab you should see an Explorer with items like `Transformations`, `system-events` and `Database connections`.  Right-click on `Database connections` and select `New`.  This will bring up a window for creating a new connection.
 
 Fill in values as in the following table to create a connection to the `openhds` database:
+
+| field | value |
+| --- | --- |
+| Connection Name | OpenHDS MySQL |
+| Connection Type | MySQL |
+| Host Name | cims-bioko.org |
+| Database Name | openhds |
+| User Name | ??? |
+| Password | ??? |
+
+For the user name and password, please consult the project `credentials.txt` on Dropbox.  When all the fields are filled in, click the `Test` button.  You should see a message like "Connection to database [OpenHDS MySQL] is OK".  Finally, click `OK` to save the new connection.
+
+Repeat this process to create another database connection.  This one is for the ODK Aggregate database that stores our raw project forms.  Again, you must consult the `credentials.txt`.
+
 | field | value |
 | --- | --- |
 | Connection Name | ODK MySQL |
 | Connection Type | MySQL |
 | Host Name | cims-bioko.org |
 | Database Name | odk_prod |
-| User Name | odk |
+| User Name | ??? |
 | Password | ??? |
+
+Now you will be able to run our project reports.
 
 #### Run  the Field Activity Report
 
