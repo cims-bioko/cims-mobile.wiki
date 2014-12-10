@@ -87,7 +87,7 @@ You can also change default parameter values.  That way you won't have to re-typ
 Now click the `Launch` button.  The report should run!  It may take several seconds.  When complete, you should see a green check mark on the last icon, which is named "Body to Spreadsheet".
 
 #### Reading the Field Activity Report
-Once the report finishes, you should have a new spreadsheet in your `output-folder`.  It will have a name like `field-activity-2014-11-27-2014-12-02.xlsx`.  You should open this spreadsheet.
+Once the report finishes, you should have a new spreadsheet in your `output-folder`.  It will have a name like `field-activity_2014-11-27_2014-12-02.xlsx`.  You should open this spreadsheet.
 
 The field activity spreadsheet has two sheets named `Overview` and `Details`.
 
