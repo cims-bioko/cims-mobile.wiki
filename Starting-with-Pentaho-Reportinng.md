@@ -22,7 +22,7 @@ We need Kettle to connect to the MySQL database that OpenHDS uses.  To make this
 
 You should download the [free MySQL connector](http://dev.mysql.com/downloads/connector/j/) from the MySQL site.  Where it says "Select Platform:" you should choose "Platform Independent".  Then you should choose "Platform Independent (Architecture Independent), ZIP Archive".  The site may ask you to create an account.  Instead, you can choose "No thanks, just start my download." near the bottom of the page.
 
-Now you will have a file with a name like `mysql-connector-java-5.1.34.zip`.  You should unzip this to any folder you like.  In the unzipped folder, you will have another file named `mysql-connector-java-5.1.34-bin.jar`.  This is what we want.
+Now you will have a file with a name like `mysql-connector-java-5.1.34.zip`.  You should unzip this to any folder you like.  In the unzipped folder, you will have another file named `mysql-connector-java-5.1.34-bin.jar`.  This `jar` file is what we want.
 
 Copy the `mysql-connector-java-5.1.34-bin.jar` and paste it into the Kettle folder at `kettle-folder/data-integration/lib`.
 
