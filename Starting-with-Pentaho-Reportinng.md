@@ -68,7 +68,7 @@ Finally, you should be able to run a project report like the `field-activity` re
 
 Click on `File` -> `Open...` and choose `reporting/kettle/field-activity.ktr`.  You should see some new icons and arrows.  Click on the green arrow in the upper-left part of the workspace.  Or click on `Action` -> `Run`.
 
-This will bring up a window for configuring the report.  You should change some of the values on the left side of the window, in the `Parameters` section.
+This will bring up a window for configuring the report.  You should change some of the `Parameters` in the left side of the window.
 
 `query-end-date` and `query-start-date` define the time range of the report.  You should specify a range of about one week at a time.  If you specify a larger range, Kettle might run out of memory and crash.  For example, you might choose `query-end-date` = `2014-12-02` and `query-start-date` = `2014-11-27`.  Enter these dates in the `Value` column.
 
