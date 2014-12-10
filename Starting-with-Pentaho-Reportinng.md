@@ -33,7 +33,7 @@ Now that Kettle knows how to talk to MySQL, we need define specific connections 
 
 You should open Kettle.  From Windows, you should be able to launch Kettle by clicking on `Spoon.bat` (We don't know why it's called "Spoon").  From OS X and Linux, you should execute `spoon.sh`.  Both files are located inside of the folder `kettle-folder/data-integration/`.
 
-Now you can open one of our project reporting files.  The one we need to set up is called `system-events.ktr`.  Click on `File` -> `Open...` and choose this file.  It should be located where you accessed the git repository, like `reporting/kettle/system-events.ktr`.  You should see a new tab in the Spoon work area with the title `system-events`.  You should see several icons connected by arrows.
+Now you can open one of our project reporting files.  The one we need to set up is called `system-events.ktr`.  Click on `File` -> `Open...` and choose this file.  It should be located with our project reporting files, somewhere like `reporting/kettle/system-events.ktr`.  You should see a new tab in the Spoon work area with the title `system-events`.  You should see several icons connected by arrows.
 
 On the left of the Spoon window you should see a tab called `View`.  In this tab you should see an Explorer with items like `Transformations`, `system-events` and `Database connections`.  Right-click on `Database connections` and select `New`.  This will bring up a window for creating a new connection.
 
