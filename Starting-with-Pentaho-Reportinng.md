@@ -64,7 +64,7 @@ Repeat this process to create another database connection.  This one is for the 
 Now you will be able to run our project reports.
 
 #### Run the Field Activity Report
-Finally, you should be able to run a project report like the `field-activity` report.  This uses the `system-events` report that you just configured, and formats the data into a spreadsheet.
+Finally, you should be able to run a project report like the `field-activity` report.  This draws on the `system-events` report that you just configured, and formats the data into a spreadsheet.
 
 Click on `File` -> `Open...` and choose `reporting/kettle/field-activity.ktr`.  You should see some new icons and arrows.  Click on the green arrow in the upper-left part of the workspace.  Or click on `Action` -> `Run`.
 
