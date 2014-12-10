@@ -88,16 +88,16 @@ The field activity spreadsheet has two sheets named `Overview` and `Details`.
    * `ODK` indicates raw forms filled out by surveyors and uploaded to the OpenHDS server. 
    * `OpenHDS` indicates forms that were processed by OpenHDS.
  * `Records` shows how many records were found in each system in the reporting time range.
- * `Query Start` and `Query End` describe the reporting time range
+ * `Query Start` and `Query End` describe the reporting time range.
 
 `Details` summarizes all records in the reporting time range, broken down into categories.
  * `System` is the same as in the overview.
  * `FieldWorker` is the Id of the surveyor who collected the record.
  * `RecordType` is the type of record collected:
-   * `Individual` is for a household head or member
-   * `Location` is for a new household
-   * `LocationEvaluation` is for recording household status
-   * `BedNet` id for recording bed net distributions
-   * `Visit` and `PregnancyObservation` are for observing pregnancies
+   * `Individual` is for a household head or member.
+   * `Location` is for a new household.
+   * `LocationEvaluation` is for recording household status.
+   * `BedNet` id for recording bed net distributions.
+   * `Visit` and `PregnancyObservation` are for observing pregnancies.
  * `Count` is the number of records collected of a given type, by a given field worker, for a given system.
  * `First` and `Last` give a timestamp for the first and last record collected of a given type, by a given field worker, for a given system.
