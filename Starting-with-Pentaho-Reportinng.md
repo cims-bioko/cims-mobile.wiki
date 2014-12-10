@@ -85,7 +85,7 @@ The field activity spreadsheet has two sheets named `Overview` and `Details`.
 
 `Overview` has a brief summary of data in the reporting time range:
  * `System` shows where records came from.
-   *`ODK` is the raw forms from the ODK Aggregate application.
+   * `ODK` is the raw forms from the ODK Aggregate application.
    * `OpenHDS` is processed forms in the OpenHDS itself.
  * `Records` shows how many records were found in each system in the reporting time range.
  * `Query Start` and `Query End` describe the reporting time range
