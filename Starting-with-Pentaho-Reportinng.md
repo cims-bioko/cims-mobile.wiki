@@ -79,3 +79,13 @@ You can change the default value for parameters like `output-folder`, so that yo
 Now click the `Launch` button.  The report should run!  It may take several seconds.  When complete, you should see a green check mark on the last icon, which is named "Body to Spreadsheet".
 
 #### Reading the Field Activity Report
+Once the report finishes, you should have a new spreadsheet in your `output-folder`.  It will have a name like `field-activity-2014-11-27-2014-12-02.xlsx`.  You should open this spreadsheet.
+
+The field activity spreadsheet has two sheets named `Overview` and `Details`.
+
+`Overview` has a brief summary of data in the reporting time range:
+ * `System` shows where records came from.
+   *`ODK` is the raw forms from the ODK Aggregate application.
+   * `OpenHDS` is processed forms in the OpenHDS itself.
+ * `Records` shows how many records were found in each system in the reporting time range.
+ * `Query Start` and `Query End` describe the reporting time range
