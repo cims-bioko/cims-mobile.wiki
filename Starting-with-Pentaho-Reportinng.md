@@ -66,20 +66,23 @@ Now you will be able to run our project reports.
 #### Run the Field Activity Report
 Finally, you should be able to run a project report like the `field-activity` report.  This draws on the `system-events` report that you just configured, and formats the data into a spreadsheet.
 
-Click on `File` -> `Open...` and choose `reporting/kettle/field-activity.ktr`.  You should see some new icons and arrows.  Click on the green arrow in the upper-left part of the workspace.  Or click on `Action` -> `Run`.
+Click on `File` -> `Open...` and choose `reporting/kettle/field-activity.ktr`.  You should see some new icons and arrows.  Click on the green arrow in the upper-left part of the work space.  Or click on `Action` -> `Run`.
 
 This will bring up a window for configuring the report.  You should change some of the `Parameters` in the left side of the window.
 
-`query-end-date` and `query-start-date` define the time range of the report.  You should specify a range of about one week at a time.  If you specify a larger range, Kettle might run out of memory and crash.  For example, you might choose the following values:
+`output-folder` is where the new spreadsheet will go.  You should change this to whatever folder you want.  This should be an absolute path.  On Windows it should start with something like `C:\` and on OS X and Linux it should start with `/`.
+
+`query-end-date` and `query-start-date` define the time range of the report.  You should specify a range of about one week at a time.  If you specify a larger range, Kettle might run out of memory and crash.  
+
+You might choose the following parameters by typing values into the `Value` column:
 
 | Parameter | Value|
 | --- | --- |
+| output-folder | c:\my-folder\reports |
 | query-end-date | 2014-12-02 |
 | query-start-date | 2014-11-27 |
 
-`output-folder` is where the new spreadsheet will go.  You should change this to whatever folder you want.  This should be an absolute path.  On Windows it should start with something like `C:\` and on OS X and Linux it should start with `/`.  Enter this folder path in the `Value` column.
-
-You can change the default value for parameters like `output-folder`, so that you don't have to re-type them every time.  From the main work space click `Edit` -> `Settings...` and click on the `Parameters` tab.  Then change the values in the `Default Value` column and click `OK`.
+You can also change default parameter values.  That way you won't have to re-type the `output-folder` every time you run a report.  From the main work space click `Edit` -> `Settings...` and click on the `Parameters` tab.  Then change the values in the `Default Value` column and click `OK`.
 
 Now click the `Launch` button.  The report should run!  It may take several seconds.  When complete, you should see a green check mark on the last icon, which is named "Body to Spreadsheet".
 
