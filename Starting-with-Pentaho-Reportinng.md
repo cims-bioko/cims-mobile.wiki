@@ -1,4 +1,4 @@
-This guild will take you through the first steps for running reports with Pentaho Data Integration (also called "Kettle").  First you will get our Bioko project reporting files.  Then you will download and configure Kettle.  Finally you will use Kettle to generate a report.
+This guild will take you through the first steps of running reports with Pentaho Data Integration (also called "Kettle").  First you will get our Bioko project reporting files.  Then you will download and configure Kettle.  Finally you will use Kettle to generate a report.
 
 #### Get the Reporting Files
 Our reporting files are located in our [reporting repository](https://github.com/USM-RCG/reporting) at GitHub.  To access the files you should use [Git](http://git-scm.com/), a popular tool for sharing files and tracking changes over time.
