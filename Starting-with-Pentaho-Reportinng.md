@@ -70,9 +70,11 @@ Click on `File` -> `Open...` and choose `reporting/kettle/field-activity.ktr`.  
 
 This will bring up a window for configuring the report.  You should change some of the values on the left side of the window, in the `Parameters` section.
 
+`query-end-date` and `query-start-date` define the time range of the report.  You should specify a range of about one week at a time.  If you specify a larger range, Kettle might run out of memory and crash.  For example, you might choose `query-end-date` = `2014-12-02` and `query-start-date` = `2014-11-27`.  Enter these dates in the `Value` column.
+
 `output-folder` is where the new spreadsheet will go.  You should change this to whatever folder you want.  This should be an absolute path.  On Windows it should start with something like `C:\` and on OS X and Linux it should start with `/`.  Enter this folder path in the `Value` column.
 
-`query-end-date` and `query-start-date` define the time range of the report.  You should specify a range of about one week at a time.  If you specify a larger range, Kettle might run out of memory and crash.  For example, you might choose `query-end-date` = `2014-12-02` and `query-start-date` = `2014-11-27`.  Enter these dates in the `Value` column.
+You can change the default value for parameters like `output-folder`, so that you don't have to re-type them every time.  From the main work space click `Edit` -> `Settings...` and click on the `Parameters` tab.  Then change the values in the `Default Value` column and click `OK`.
 
 Now click the `Launch` button.  The report should run!  It may take several seconds.  When complete, you should see a green check mark on the last icon, which is named "Body to Spreadsheet".
 
