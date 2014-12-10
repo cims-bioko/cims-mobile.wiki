@@ -29,7 +29,7 @@ Copy the `mysql-connector-java-5.1.34-bin.jar` and paste it into the Kettle fold
 Now Kettle will be able to MySQL databases.
 
 #### Set up Database Connections
-Now that Kettle can talk to MySQL, we need define connections to our project database.
+Now that Kettle knows how to talk to MySQL, we need define specific connections for our Bioko project database.
 
 You should open Kettle.  From Windows, you should be able to launch Kettle by clicking on `Spoon.bat` (We don't know why it's called "Spoon").  From OS X and Linux, you should execute `spoon.sh`.  Both files are located inside of the folder `kettle-folder/data-integration/`.
 
