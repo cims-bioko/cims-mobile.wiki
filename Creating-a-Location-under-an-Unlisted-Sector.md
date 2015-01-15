@@ -20,6 +20,6 @@ After returning to the OpenHDS application, navigate back up the location hierar
 
 Navigate and log in to the Supervisor Portal. Here, the Location form we just created will be listed under `Approve Recent Forms`. Approve the form, then select `Send Forms`. This will take you to ODKCollect, where you can send the Location form to the server.
 
-After the form has been successfully submitted to the server, you can re-cache the data so that our newly created Location and Sector are available to all tablet devices. Navigate to [cims-bioko.org:8080/openhds](cims-bioko.org:8080/openhds) and re-cache the server, as explained in the [Supervisor Review Workflow Guide](https://github.com/USM-RCG/openhds-tablet/wiki/Supervisor-Review-Workflow-Guide#confirming-your-changes).
+After the form has been successfully submitted to the server, you can re-cache the data so that our newly created Location and Sector are available to all tablet devices. Navigate to [cims-bioko.org:8080/openhds](http://cims-bioko.org:8080/openhds) and re-cache the server, as explained in the [Supervisor Review Workflow Guide](https://github.com/USM-RCG/openhds-tablet/wiki/Supervisor-Review-Workflow-Guide#confirming-your-changes).
 
 Once the caching is complete, log in to the Supervisor Portal on a different device and re-sync the data from the server. Once the sync is complete, navigate down the location hierarchy - in our example, {PLACEHOLDER} - where you should notice the newly created sector.
