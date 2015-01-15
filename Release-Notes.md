@@ -7,7 +7,7 @@ This release comes includes several important changes:
 * The bed net form no longer constrains the number of nets to distribute by the number of household members.
 * The number of bed nets distributed can now be edited.
 * The application now communicates under a secure, encrypted HTTPS connection. See the important  configuration changes below.
-* Locations can now be created in sectors that are navigable in the hierarchy. For more, see:
+* Locations can now be created in sectors that are navigable in the hierarchy. For more, see: {PLACEHOLDER}
 
 **A complete wipe and re-installation of both ODKCollect and OpenHDS is required for this release.**
 
