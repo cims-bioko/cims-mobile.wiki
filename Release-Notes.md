@@ -1,3 +1,21 @@
+## 15January2015 (Binary-Booster)
+
+This release comes includes several important changes:
+
+* The application now relies on internal, randomly-generated unique ids to identify entities such as Location and Individual. This change allows for more flexibility when the application encounters duplicate extIds, which in earlier releases prevented some form submissions from being correctly processed. 
+* Key fields, such as extId, are now editable in the forms.
+* The bed net form no longer constrains the number of nets to distribute by the number of household members.
+* The number of bed nets distributed can now be edited.
+* The application now communicates under a secure, encrypted HTTPS connection. See the important  configuration changes below.
+* Locations can now be created in sectors that are navigable in the hierarchy. For more, see:
+
+**A complete wipe and re-installation of both ODKCollect and OpenHDS is required for this release.**
+
+##### Download
+
+The Android .apk file for this release is available at here:
+
+
 ## 26November2014 (Ascii-Asteroid 2)
 
 This hotfix address some of the major issues with the previous release:
