@@ -7,7 +7,7 @@ This release comes includes several important changes:
 * The bed net form no longer constrains the number of nets to distribute by the number of household members.
 * The number of bed nets distributed can now be edited.
 * The application now communicates under a secure, encrypted HTTPS connection. See the important  configuration changes below.
-* Locations can now be created in sectors that are navigable in the hierarchy. For more, see: {PLACEHOLDER}
+* Locations can now be created under sectors that are not listed in the location hierarchy. This feature is documented in this new workflow: [Creating a Location under an Unlisted Sector](https://github.com/USM-RCG/openhds-tablet/wiki/Creating-a-Location-under-an-Unlisted-Sector)
 
 **A complete wipe and re-installation of both ODKCollect and OpenHDS is required for this release.**
 
