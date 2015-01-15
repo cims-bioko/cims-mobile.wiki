@@ -1,6 +1,6 @@
 ## 15January2015 (Binary-Booster)
 
-This release comes includes several important changes:
+This release includes several important changes:
 
 * The application now relies on internal, randomly-generated unique ids to identify entities such as Location and Individual. This change allows for more flexibility when the application encounters duplicate extIds, which in earlier releases prevented some form submissions from being correctly processed. 
 * Key fields, such as extId, are now editable in the forms.
