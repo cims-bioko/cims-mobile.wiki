@@ -1,4 +1,4 @@
-## 15January2015 (Binary-Booster)
+## 15January2015 (Binary-Burst 3)
 
 This release includes several important changes:
 
