@@ -40,7 +40,7 @@ After ODK Collect finishes installing, you must configure it to work with OpenHD
 * Click the menu button.  This is often in the top right corner of the screen, with an icon that looks like 3 squares.
 * Click on `General Settings`.
 * In the SERVER SETTINGS section click on `URL` and enter the address of our OpenHDS server: 
-  * http://cims-bioko.org:8080/ODKAggregate
+  * https://cims-bioko.org:8443/ODKAggregate
 * Under Username, enter `openhds`
 * Under Password, enter the password provided to you for ODKAggregate access
 * In the USER INTERFACE section, deselect all items, except
