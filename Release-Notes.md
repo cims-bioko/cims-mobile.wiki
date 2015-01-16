@@ -15,7 +15,6 @@ This release includes several important changes:
 
 The Android .apk file for this release is available here:
 + https://www.dropbox.com/s/9ew37yvgrevg7yk/openhds-tablet-binary-burst.apk?dl=0
-+ http://goo.gl/ZeKNJ3
 
 ## 26November2014 (Ascii-Asteroid 2)
 
