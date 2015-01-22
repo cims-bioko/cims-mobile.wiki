@@ -1,6 +1,24 @@
+## 22January2015 (Binary-Burst 4)
+This release fixes a few issues from the previous release (Binary-Burst 3), including a missing Spanish language translation in the bed net form.
+
+It also represents some system admin. work which should allow tablets to sync. data from the OpenHDS server.
+
+**A complete wipe and re-installation of both ODKCollect and OpenHDS is required for this release.**
+
+##### Download
+
+The Android .apk file for this release is available here:
++ https://www.dropbox.com/s/5dt5qs3oi1d5b6m/openhds-tablet-binary-burst-4.apk?dl=0
+
+
 ## 15January2015 (Binary-Burst 3)
 
 This release includes several important changes:
+
+##### Download
+
+The Android .apk file for this release is available here:
++ https://www.dropbox.com/s/9ew37yvgrevg7yk/openhds-tablet-binary-burst.apk?dl=0
 
 * The application now relies on internal, randomly-generated unique ids to identify entities such as Location and Individual. This change allows for more flexibility when the application encounters duplicate extIds, which in earlier releases prevented some form submissions from being correctly processed. 
 * Key fields, such as extId, are now editable in the forms.
