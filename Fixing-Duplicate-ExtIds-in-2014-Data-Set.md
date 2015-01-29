@@ -31,4 +31,11 @@ Again, this "by hand" process should only apply to the 2014 data set.  Once we f
 ### An Example
 So, we have to correct for some duplicate extIds by reviewing and editing 6 spreadsheets.  What exactly does this work look like?  I'll give an example using location registrations and related forms.
 
-...
+Here is an excerpt from the top of the `duplicate-locations` spreadsheet:
+
+| FIELD_WORKER_EXT_ID | COLLECTION_DATE_TIME | ExtId_Count | OldExtId | NewExtId |
+| --- | --- | --- | --- | --- |
+| FWRM1 | 2014-12-09 14:16:32 | 2 | M0218S089E51P1 | |
+| FWJE1 | 2014-12-09 14:22:17 | 2 | M0218S089E51P1 | |
+| FWRE2 | 2014-12-09 15:56:12 | 2 | M0276S050E32P1 | |
+| FWHB1 | 2014-12-12 16:44:00 | 2 | M0276S050E32P1 | |
