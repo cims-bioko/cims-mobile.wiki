@@ -99,12 +99,33 @@ For individual extIds, this might be as easy as a spreadsheet "fill down" operat
 
 | NewExtId |
 | --- |
-| **9900001A** |
-| **9900002A** |
-| **9900003A** |
+| 9900001A |
+| 9900002A |
+| 9900003A |
 | ... |
-| **9902204A** |
-| **9902205A** |
+| 9902204A |
+| 9902205A |
+
+It might be harder to pick fresh UNIQUEBIDs, since there's field worker prefix in those ids.  I'm not sure how to choose fresh building numbers without having to consult the database every time to see if the building number is already taken.
+
+One possibility would be to extend the format of the UNIQUEBID.  For example, we might consider appending a serial number to each duplicated UNIQUEBID.  This would ensure that the corrected ids can never collide with previously collected ids, or with each other.  The results might look like this:
+
+| NewExtId |
+| --- |
+| M0218S089E51P1**X00** |
+| M0218S089E51P1**X01** |
+| ... |
+
+But this would change the UNIQURBID length, which might be bad.
+
+One other option would be to modify the building field for corrected ids.  We might replace the `E` with an `X`.  This would also make it easy to guarantee that the corrected ids are unique. The results might look like this:
+| NewExtId |
+| --- |
+| M0218S089**X00**P1 |
+| M0218S089**X01**P1 |
+| ... |
+
+The development team isn't sure what would be best.  We're be interested in feedback.
 
 ### Going Forward
 If you've read this far, I think you'll agree that correcting duplicate Ids is a pain in the neck and not anyone's favorite use of time!
