@@ -91,7 +91,7 @@ The process would be similar: start with the `duplicate-individuals` spreadsheet
 Unfortunately, the `duplicate-individuals` spreadsheet contains 2205 rows, which all need to be reviewed.  The `duplicate-pregnancy-observations` contains 81 rows.
 
 ### Going Forward
-If you've read this far, I think you'll agree that correcting duplicate Ids is a pain in the neck and not our preferred use of time!
+If you've read this far, I think you'll agree that correcting duplicate Ids is a pain in the neck and not anyone's favorite use of time!
 
 Since 2014, the development team has modified OpenHDS to generate "Universally Unique Identifiers" for each record, to use in addition to extIds.  These UUIDs should save us from this kind of corrections work in the future.
 
