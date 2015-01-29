@@ -57,7 +57,7 @@ Now we have four UNIQUEBIDs and four location registrations.  This should work. 
 In some cases, a UNIQUEBID may be used more than twice.  The most I saw was 7 uses of the same UNIQUEBID.  In these cases, just keep making up new UNIQUEBIDs, perhaps by adding to the building number, until each location registration has its own UNIQUEBID. 
 
 ### An Example with Bed Nets
-Once the locations registrations have been fixed, we also need to fix form submissions that are linked to the locations.  In a sense, we need to "tell" the other forms about the UNIQUEBIDs that we just made up.
+Once the locations registrations have been fixed, we also need to fix form submissions that are linked to the locations.  In a sense, we need to "tell the other forms" about the UNIQUEBIDs that we just made up.
 
 For example, here is an excerpt from the top of the `duplicate-bed-nets` spreadsheet:
 
