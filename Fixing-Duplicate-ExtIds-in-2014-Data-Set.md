@@ -119,6 +119,7 @@ One possibility would be to extend the format of the UNIQUEBID.  For example, we
 But this would change the UNIQURBID length, which might be bad.
 
 One other option would be to modify the building field for corrected ids.  We might replace the `E` with an `X`.  This would also make it easy to guarantee that the corrected ids are unique. The results might look like this:
+
 | NewExtId |
 | --- |
 | M0218S089**X00**P1 |
