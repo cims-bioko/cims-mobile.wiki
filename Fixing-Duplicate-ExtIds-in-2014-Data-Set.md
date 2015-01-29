@@ -54,6 +54,8 @@ We need to write in some new UNIQUEBIDs in the `NewExtId` column.  For this exam
 
 Now we have four UNIQUEBIDs and four location registrations.  This should work.  We need to repeat this process for all 131 rows in the `duplicate-locations` spreadsheet.
 
+In some cases, a UNIQUEBID may be used more than twice.  The most I saw was 7 uses of the same UNIQUEBID.  In these cases, just keep making up new UNIQUEBIDs, perhaps by adding to the building number, until each location registration has its own UNIQUEBID. 
+
 ### An Example with Bed Nets
 Once the locations registrations have been fixed, we also need to fix form submissions that are linked to the locations.  In a sense, we need to "tell" the other forms about the UNIQUEBIDs that we just made up.
 
