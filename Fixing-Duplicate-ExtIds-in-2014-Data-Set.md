@@ -39,3 +39,18 @@ Here is an excerpt from the top of the `duplicate-locations` spreadsheet:
 | FWJE1 | 2014-12-09 14:22:17 | 2 | M0218S089E51P1 | |
 | FWRE2 | 2014-12-09 15:56:12 | 2 | M0276S050E32P1 | |
 | FWHB1 | 2014-12-12 16:44:00 | 2 | M0276S050E32P1 | |
+
+This shows us four of the new location registrations from 2014.  We can see which field workers did the registrations, at what date and time, and what UNIQUEBIDs / extIds they recorded.  It also shows us how many times each UNIQUEBID was recorded -- in this case, two times each.  So we have two UNIQUEBIDs standing for four location registrations, and this won't work.
+
+So we need to write in some new UNIQUEBIDs in the NewExtId column.  For this example, I will just make them up by adding one to the building number, which follows the `E`.  I'll make my made-up extIds in **bold**:
+
+| FIELD_WORKER_EXT_ID | COLLECTION_DATE_TIME | ExtId_Count | OldExtId | NewExtId |
+| --- | --- | --- | --- | --- |
+| FWRM1 | 2014-12-09 14:16:32 | 2 | M0218S089E51P1 | M0218S089E51P1 |
+| FWJE1 | 2014-12-09 14:22:17 | 2 | M0218S089E51P1 | **M0218S089E52P1** |
+| FWRE2 | 2014-12-09 15:56:12 | 2 | M0276S050E32P1 | M0276S050E32P1 |
+| FWHB1 | 2014-12-12 16:44:00 | 2 | M0276S050E32P1 | **M0276S050E33P1** |
+
+Now we have four UNIQUEBIDs and four location registrations.  This should work fine.  We need to repeat this process for all 131 rows in the `duplicate-locations` spreadsheet.
+
+We also need to update the 
