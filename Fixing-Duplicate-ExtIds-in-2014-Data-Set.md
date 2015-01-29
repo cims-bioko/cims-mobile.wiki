@@ -15,16 +15,16 @@ We need to edit our form 2014 form submissions to remove the duplicates.  For th
 The development team will provide spreadsheets that summarize the duplicate extIds for individuals and locations.  The spreadsheets will contain an extra column for writing in new, unique extIds.  We will ask the field team to review the spreadsheets and fill in these new extIds.  Then the development team will use the spreadsheets to update the form submissions on the server.
 
 There will be six spreadsheets to review and fill out.  Two are the "sources" of duplicate extIds.
- * duplicate-locations -- contains form data for locations registered in 2014.  This is the source of the duplicate location extIds.
- * duplicate-individuals -- contains form data for individuals registered in 2014.  This is the source of the duplicate individual extIds.
+ * `duplicate-locations` -- contains form data for locations registered in 2014.  This is the source of the duplicate location extIds.
+ * `duplicate-individuals` -- contains form data for individuals registered in 2014.  This is the source of the duplicate individual extIds.
 
 We also need to fix some forms related to locations.  These forms are linked to location forms.  But since the location extIds were duplicated, we can't quite tell which forms should link to which locations.
- * duplicate-bed-nets -- contains form data for bed net distributions at locations where the location extId was duplicated
- * duplicate-location-evaluations -- contains form data for location evaluations at locations where the extId was duplicated
- * duplicate-visits -- contains form data for visits that were recorded at locations where the extId was duplicated.  In the 2014 data set, "visits" are a part of registering pregnancy observations. 
+ * `duplicate-bed-nets` -- contains form data for bed net distributions at locations where the location extId was duplicated
+ * `duplicate-location-evaluations` -- contains form data for location evaluations at locations where the extId was duplicated
+ * `duplicate-visits` -- contains form data for visits that were recorded at locations where the extId was duplicated.  In the 2014 data set, "visits" are a part of registering pregnancy observations. 
 
 We also need to fix pregnancy observation forms since they're related to individuals.  We can't quite tell who was pregnant because the individual extIds were duplicated. 
- * duplicate-pregnancy-observations -- contains form data for pregnancy observations for individuals who had their extId duplicated.
+ * `duplicate-pregnancy-observations` -- contains form data for pregnancy observations for individuals who had their extId duplicated.
 
 Again, this "by hand" process should only apply to the 2014 data set.  Once we fix the 2014 data set we should be in good shape to move forward.
 
