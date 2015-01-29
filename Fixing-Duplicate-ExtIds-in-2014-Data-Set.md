@@ -62,3 +62,34 @@ For example, here is an excerpt from the top of the `duplicate-bed-nets` spreads
 | --- | --- | --- | --- | --- |
 | FWJE1 | 2014-12-09 14:37:58 | 2 | M0218S089E51P1 | |
 | FWHB1 | 2014-12-12 16:51:26 | 2 | M0276S050E32P1 | |
+
+This shows us two bed net distribution forms.  Looking at the UNIQUEBIDs, we can see that the bed nets were distributed at two of the four locations we saw above.  But which two?  Since the ids were duplicated, we can't tell just by looking at the ids.  So we need to look at a few other columns to figure it out.
+
+Take the first row.  This bed net distribution was collected by field worker FWJE1, around 2:30pm on December 9th.  FWJE1 also collected one of our location registrations above, around 2:20pm on December 9th.  It looks like these records go together.
+
+So let's make sure that this bed net distribution is associated with the correct location registration.  We can do this by copying over the extId that we wrote in for above for FWJE1, **M0218S089E52P1**.
+
+We can do the same for the bed net distribution collected by field worker FWHB1.  This record looks like it belongs with our fourth location registration above.
+
+Our write-ins for the duplicate-bed-nets spreadsheet should look like this:
+
+| FIELD_WORKER_EXT_ID | COLLECTION_DATE_TIME | ExtId_Count | OldExtId | NewExtId |
+| --- | --- | --- | --- | --- |
+| FWJE1 | 2014-12-09 14:37:58 | 2 | M0218S089E51P1 | **M0218S089E52P1** |
+| FWHB1 | 2014-12-12 16:51:26 | 2 | M0276S050E32P1 | **M0276S050E33P1** |
+
+Now we have figured out which bed net distributions should go with which location registrations.  This should work fine.  We need to repeat this process for all 55 rows in the `duplicate-bed-nets` spreadsheet.  We also need to do this process for all 21 rows in the `duplicate-location-evaluations` spreadsheet and all 4 rows in the `duplicate-visits` spreadsheet.
+
+### Individuals and Pregnancy Observations
+The example above deals with location registrations and forms that are related to locations.
+
+We also need to fix individual registrations and the pregnancy observation forms that are related to individuals.  The process would be similar: start with the `duplicate-individuals` spreadsheet and write in new, unique ids in the `NewExtId` column.  Then move to the `duplicate-pregnancy-observations` spreadsheet and write in the correct extId to make sure each pregnancy observation is associated with the correct individual registration.  The field worker id and collection date and time should help with this.
+
+Unfortunately, the `duplicate-individuals` contains 2205 rows, which all need to be reviewed.  The `duplicate-pregnancy-observations` contains 81 rows.
+
+### Going Forward
+If you've read this far, I think you'll agree that correcting duplicate Ids is a pain in the neck and not our preferred use of time!
+
+Since 2014, the development team has modified OpenHDS to generate "Universally Unique Identifiers" for each record, to use in addition to extIds.  These UUIDs should save us from this kind of corrections work in the future.
+
+We are also interested in other ways, technical or operational, that we can prevent duplicate UNIQUEBIDs and extIds going forward.  Any thoughts?
