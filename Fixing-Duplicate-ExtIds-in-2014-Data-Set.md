@@ -54,7 +54,7 @@ We need to write in some new UNIQUEBIDs in the `NewExtId` column.  For this exam
 
 Now we have four UNIQUEBIDs and four location registrations.  This should work.  We need to repeat this process for all 131 rows in the `duplicate-locations` spreadsheet.
 
-In some cases, a UNIQUEBID may be used more than twice.  The most I saw was 7 uses of the same UNIQUEBID.  In these cases, just keep making up new UNIQUEBIDs, perhaps by adding to the building number, until each location registration has its own UNIQUEBID. 
+In some cases, a UNIQUEBID may be used more than twice.  The most I saw was 7 uses of the same UNIQUEBID.  In these cases, just keep making up new UNIQUEBIDs until each location registration has its own UNIQUEBID.
 
 ### An Example with Bed Nets
 Once the locations registrations have been fixed, we also need to fix form submissions that are linked to the locations.  In a sense, we need to "tell the other forms" about the UNIQUEBIDs that we just made up.
@@ -91,6 +91,20 @@ The example above deals with location registrations and forms that are linked to
 The process would be similar: start with the `duplicate-individuals` spreadsheet and write in new, unique ids in the `NewExtId` column.  Then move to the `duplicate-pregnancy-observations` spreadsheet and write in the correct extId to make sure each pregnancy observation is linked with the correct individual registration.  The field worker id and collection date and time should help with this.
 
 Unfortunately, the `duplicate-individuals` spreadsheet contains 2205 rows, which all need to be reviewed.  The `duplicate-pregnancy-observations` contains 81 rows.
+
+### Choosing New Ids
+When we write in new ids in the `NewExtId` column, we should make sure that we don't accidentally collide with another ids that's already in the system.
+
+For individual extIds, this might be as easy as a spreadsheet "fill down" operation.  We can choose a special prefix like "99" that doesn't correspond to any existing field worker.  Then we can append a serial number for each row in the `duplicate-individuals` spreadsheet.  The results in the `NewExtId` column might look something like this:
+
+| NewExtId |
+| --- |
+| **9900001A** |
+| **9900002A** |
+| **9900003A** |
+| ... |
+| **9902204A** |
+| **9902205A** |
 
 ### Going Forward
 If you've read this far, I think you'll agree that correcting duplicate Ids is a pain in the neck and not anyone's favorite use of time!
