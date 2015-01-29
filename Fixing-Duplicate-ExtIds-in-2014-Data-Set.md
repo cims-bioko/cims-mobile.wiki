@@ -1,6 +1,6 @@
 This wiki page is about fixing duplicate Ids in our form submissions from Fall 2014 through 21 January 2015.  Let's call this the "2014 data set".  This page will *only apply to the 2014 data set*.  Going forward in 2015, the OpenHDS application will handle ids in a different way that avoids this kind of problem.
 
-The goal here is to fix our 2014 form submissions so that we can process them into OpenHDS and move forward.
+So the goal here is to fix our 2014 form submissions so that we can process them into OpenHDS and move forward.
 
 ### Overview of the Problem
 The 2014 forms contain duplicate ids for some locations and individuals that should really be distinct.  This is a problem because the duplicate ids collide, and OpenHDS can't tell which location or individual we're dealing with.
