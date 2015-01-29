@@ -126,11 +126,11 @@ One other option would be to modify the building field for corrected ids.  We mi
 | M0218S089**X01**P1 |
 | ... |
 
-The development team isn't sure what would be best.  We're be interested in feedback.
+The development team isn't sure what would be best.  What do you think?
 
 ### Going Forward
 If you've read this far, I think you'll agree that correcting duplicate Ids is a pain in the neck and not anyone's favorite use of time!
 
 Since 2014, the development team has modified OpenHDS to generate "Universally Unique Identifiers" for each record, to use in addition to extIds.  These UUIDs should save us from this kind of corrections work in the future.
 
-We are also interested in other ways, technical or operational, that we can prevent duplicate UNIQUEBIDs and extIds going forward.  Any thoughts?
+We are also interested in other ways, technical or operational, that we can prevent duplicate UNIQUEBIDs and extIds going forward.  What do you think?
