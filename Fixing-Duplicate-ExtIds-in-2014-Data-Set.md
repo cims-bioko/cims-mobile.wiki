@@ -28,7 +28,7 @@ We also need to fix pregnancy observation forms since they're related to individ
 
 Again, this "by hand" process should only apply to the 2014 data set.  Once we fix the 2014 data set we should be in good shape to move forward.
 
-### An Example
+### An Example with Locations
 So, we have to correct for some duplicate extIds by reviewing and editing 6 spreadsheets.  What exactly does this work look like?  I'll give an example using location registrations and related forms.
 
 Here is an excerpt from the top of the `duplicate-locations` spreadsheet:
@@ -53,4 +53,12 @@ So we need to write in some new UNIQUEBIDs in the NewExtId column.  For this exa
 
 Now we have four UNIQUEBIDs and four location registrations.  This should work fine.  We need to repeat this process for all 131 rows in the `duplicate-locations` spreadsheet.
 
-We also need to update the 
+### An Example with Bed Nets
+Once the locations registrations have been fixed, we also need to fix form submissions that are related to the locations.  In a sense, we need to "tell" the other forms about the extIds that we made up.
+
+For example, here is an excerpt from the top of the `duplicate-bed-nets` spreadsheet:
+
+| FIELD_WORKER_EXT_ID | COLLECTION_DATE_TIME | ExtId_Count | OldExtId | NewExtId |
+| --- | --- | --- | --- | --- |
+| FWJE1 | 2014-12-09 14:37:58 | 2 | M0218S089E51P1 | |
+| FWHB1 | 2014-12-12 16:51:26 | 2 | M0276S050E32P1 | |
