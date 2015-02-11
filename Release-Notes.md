@@ -1,3 +1,10 @@
+## 15February2015 (Commit-Comet 5)
+
+##### Download
+
+The Android .apk file for this release is available here:
++ https://www.dropbox.com/s/dfibz40hsciytxb/openhds-tablet-commit-comet.apk?dl=0
+
 ## 22January2015 (Binary-Burst 4)
 This release fixes a few issues from the previous release (Binary-Burst 3), including a missing Spanish language translation in the bed net form.
 
