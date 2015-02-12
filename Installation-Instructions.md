@@ -94,4 +94,4 @@ Finally you must set the address of the OpenHDS server:
 * Click the `Preferences` button in top right corner.
 * Click on `OpenHDS Server URL`.
 * Enter the address of our OpenHDS server
-   * http://cims-bioko.org:8080/openhds
+   * https://cims-bioko.org:8443/openhds
