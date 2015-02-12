@@ -1,11 +1,15 @@
 ## 15February2015 (Commit-Comet 5)
+
 This release addressed some optimization issues with the tablet and server.
 
 In particular:
+
 + Traversing the hierarchy and the tablet UI in general should be faster.
 + A server issue that was making it very difficult or impossible for multiple tablets to sync at the same time has been resolved.
 + The server now supports HTTPS connections and the tablets should now point at `https://cimsbioko.org:8443/openhds`
 + Ext Ids are now displayed in the form lists in the tablet interface.
+
+**A complete wipe and re-installation of both ODKCollect and OpenHDS is required for this release.**
 
 ##### Download
 
