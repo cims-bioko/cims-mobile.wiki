@@ -13,7 +13,7 @@ In particular:
 ##### Download
 
 The Android .apk file for this release is available here:
-+ coming soon...
++ https://www.dropbox.com/s/7j0qxkkajifmtwm/openhds-tablet-dos-dust.apk?dl=0
 
 
 ## 15February2015 (Commit-Comet 5)
