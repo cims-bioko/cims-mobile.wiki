@@ -1,3 +1,21 @@
+## 05March2015 (Dos-Dust)
+
+This release changes the format of external ids for Individuals and Locations.
+
+In particular:
+
++ Locations that have clashing external ids when they reach the server (duplicates) will have a -d# appended to the end of the id where 'd' stands for duplicate and '#' is a sequential number based on the number of duplicates.
++ Individuals have a new external id format that is now their associated location's external id with a sequence number appended to the end of it. This works in cojunction with the change mentioned above. 
++ As the older data is reprocessed with the new id changes, it will be added to the OpenHDS server. Eventually the whole data set will be in the server and syncing with the server will bring it all to the tablet as well.
+
+**A complete wipe and re-installation of both ODKCollect and OpenHDS is required for this release.**
+
+##### Download
+
+The Android .apk file for this release is available here:
++ coming soon...
+
+
 ## 15February2015 (Commit-Comet 5)
 
 This release addressed some optimization issues with the tablet and server.
