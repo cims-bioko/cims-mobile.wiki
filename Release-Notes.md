@@ -1,3 +1,10 @@
+## 26March2015 (Executable-Exoplanet)
+
+##### Download
+
+The Android .apk file for this release is available here:
++ https://www.dropbox.com/s/spe1rjn0th5cqzc/openhds-tablet-executable-exoplanet.apk?dl=0
+
 ## 05March2015 (Dos-Dust)
 
 This release changes the format of external ids for Individuals and Locations.
