@@ -1,3 +1,6 @@
+### Overview
+A submission from the OpenHDS tablet to the OpenHDS server can result in an error for several reasons. For example, an IndividualForm may be entered for a household that does not exist or is not yet known to the system. A problematic submission that does not rise to the level of an error may also require the server to save information about the encountered problem, especially if it results in modifications to the original submission before it is saved, such as modifying a new location's extId to prevent duplication with an existing location's extId. These 
+
 When are errors created:
 
 What are the types of errors:
