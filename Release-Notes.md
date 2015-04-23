@@ -1,4 +1,4 @@
-## 23April2015 (foo-flare)
+## 23April2015 (Foo-Flare)
 
 This release introduces Update Activity functionality to the tablet application. New features include the ability to record external and internal InMigrations, OutMigrations, PregnancyOutcomes, and Deaths.
 
