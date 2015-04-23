@@ -1,3 +1,12 @@
+## 23April2015 (Executable-Exoplanet)
+
+This release introduces Update Activity functionality to the tablet application. New features include the ability to record external and internal InMigrations, OutMigrations, PregnancyOutcomes, and Deaths.
+
+A thorough overview of these update-round features can be found in the [Update Workflow Guide] (https://github.com/USM-RCG/openhds-tablet/wiki/Update-Workflow-Guide)
+
+##### Download
+The Android .apk file for this release is available here:
+
 ## 26March2015 (Executable-Exoplanet)
 
 This release provides a new error reviewing utility on the server.
