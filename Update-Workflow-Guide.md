@@ -78,10 +78,10 @@ A pregnancy outcome records one or more possible outcomes of pregnancy for a par
 * Press one of the individuals in the right column.  The `Find and individual` item will turn from red to green and the individual's Id will appear.
 * Press `Done`.  You will then be presented with a form in ODKCollect.
 * Enter the outcome date and number of outcomes.
-* For a live birth, enter information about the child, such as name, gender, and relationship to the head of household.
+* For each live birth, enter information about the child, such as name, gender, and relationship to the head of household.
 * Press `Save Form and Exit`.
 
-Live births will note appear under the mother's household until the form has been sent to the server and newly cached individuals are synced with the tablet application.
+Live births will not appear under the mother's household until the form has been sent to the server and newly cached individuals are synced with the tablet application.
 
 ##### Record a Death
 Recording a death for an individual ensures that no further update demographic events will be able to be associated with them.
