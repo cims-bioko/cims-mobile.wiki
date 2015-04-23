@@ -72,8 +72,8 @@ A pregnancy outcome records one or more possible outcomes of pregnancy for a par
 * Navigate to a household created during the Census Guide.
 * Select a female individual listed at the household.
 * Press `Record a Pregnancy Outcome`. You will be presented with the OpenHDS search activity.
-* Press `Find and individual`. This will allow you to search for the father of the outcome.
-* Enter the name of the father in the text field labeled `First name` or `Last name`.
+* Press `Find father`. This will allow you to search for the father of the outcome.
+* Enter the name of the father in the text field labeled `First name` or `Last name`. To not record a father, simply select `Done` without searching for an individual.
 * Press the search icon, which looks like a magnifying glass.  In the right column you should see a list of individuals with the name you entered.
 * Press one of the individuals in the right column.  The `Find and individual` item will turn from red to green and the individual's Id will appear.
 * Press `Done`.  You will then be presented with a form in ODKCollect.
