@@ -5,7 +5,7 @@ This release introduces Update Activity functionality to the tablet application.
 A thorough overview of these update-round features can be found in the [Update Workflow Guide] (https://github.com/USM-RCG/openhds-tablet/wiki/Update-Workflow-Guide)
 
 ##### Download
-The Android .apk file for this release is available here: http://bit.ly/1bZ3E7Z
+The Android .apk file for this release is available here: http://bit.ly/1bZ3E7Z or https://www.dropbox.com/s/adhcgeqn3j5hs3f/openhds-tablet-foo-flare.apk?dl=0
 
 ## 26March2015 (Executable-Exoplanet)
 
