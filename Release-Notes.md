@@ -1,3 +1,11 @@
+## 24June2015 (Giga-Gegenschein)
+
+https://www.dropbox.com/s/iba0j90uzcozyfv/openhds-tablet-giga-gegenschein.apk?dl=0
+
+or
+
+http://bit.ly/1Hgm53O
+
 ## 23April2015 (Foo-Flare)
 
 This release introduces Update Activity functionality to the tablet application. New features include the ability to record external and internal InMigrations, OutMigrations, PregnancyOutcomes, and Deaths.
