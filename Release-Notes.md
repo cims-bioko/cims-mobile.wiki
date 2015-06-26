@@ -1,10 +1,10 @@
 ## 24June2015 (Giga-Gegenschein)
 
-https://www.dropbox.com/s/iba0j90uzcozyfv/openhds-tablet-giga-gegenschein.apk?dl=0
+This release includes support for two additional forms: IRS and SuperOjo. These forms can be launched from the Bed Net and Spraying activity after traversing the hierarchy and selecting a particular location.
 
-or
+##### Download
+The Android .apk file for this release is available here: http://bit.ly/1Hgm53O or https://www.dropbox.com/s/iba0j90uzcozyfv/openhds-tablet-giga-gegenschein.apk?dl=0
 
-http://bit.ly/1Hgm53O
 
 ## 23April2015 (Foo-Flare)
 
