@@ -34,4 +34,4 @@ This item means that you need to download a campaign file from the server. After
 
 This item means that you need to download a campaign database. Normally, once you download and/or update the campaign file, a database download is automatically started. Once the download is complete, you should see a message reading "Database updated", completing the item.
 
-Once all steps have been completed, the button should simply read "Next". Tap it to launch the application.
+Once all steps have been completed, the button should simply read "Next". Tap it to launch the application. You should be presented with the fieldworker login screen.
