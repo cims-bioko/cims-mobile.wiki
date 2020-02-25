@@ -35,3 +35,7 @@ This item means that you need to download a campaign file from the server. After
 This item means that you need to download a campaign database. Normally, once you download and/or update the campaign file, a database download is automatically started. Once the download is complete, you should see a message reading "Database updated", completing the item.
 
 Once all steps have been completed, the button should simply read "Next". Tap it to launch the application. You should be presented with the fieldworker login screen.
+
+### Downloading Forms
+
+Currently, there is one task that needs to be performed that is not present in the checklist. You must perform the task in the CIMS Forms application. Once you have attached the device to a server, open the CIMS Forms app and tap the "Get Blank Form" button, tap "Select All", and then hit "Get Selected". This fetches the ODK forms required for the campaign. You can return to the CIMS mobile app and continue to login as a fieldworker. 
