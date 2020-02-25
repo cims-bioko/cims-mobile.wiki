@@ -1,4 +1,1 @@
-## Getting Started
-
-* [[Installation Instructions]]
-* [[Release Notes]]
+[[Getting Started]]
