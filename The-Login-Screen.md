@@ -10,6 +10,10 @@ In addition to allowing fieldworkers to login, you can slide in from the left si
 
 [[/images/login-screen-drawer-expanded.png|login-drawer-screenshot]]
 
+### Device Name
+
+When successfully registered with a CIMS server, the device name is displayed underneath the CIMS logo. This is often helpful in identifying which device may be having problems, or needs to have its configuration updated.
+
 ### Manage Forms
 
 This item allows you to inspect and optionally remove forms that have been collected so far. This can be handy in certain circumstances, such as when data was collected for the same location twice due to an error.
