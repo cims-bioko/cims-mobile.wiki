@@ -8,11 +8,7 @@ Installing CIMS Mobile is fairly simple. The application can be installed on any
 
 After the application is installed, you should see an initial setup screen. On it will be listed a series of tasks necessary to setup the system the first time. Currently, the list consists of:
 
-* Fix permissions
-* Install Apps
-* Attach to Server
-* Download Campaign
-* Download Data
+[[images/initial-setup-incomplete.png|Initial Setup Screen Screenshot]]
 
 #### Fixing permissions
 
