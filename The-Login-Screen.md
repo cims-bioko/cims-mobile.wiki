@@ -81,3 +81,5 @@ This settings configures the application for using full-text search to quickly f
 ### Automatic Database Search Indexing 
 
 This setting controls whether database indices should be automatically rebuilt after a user updates to a new campaign database on the "Download Data" screen. This setting can be useful in cases where the mobile device performance is too slow for the database size and stale search results are tolerable.
+
+That summarizes the available functionality on the fieldworker login screen. Next, we will discuss [[the fieldworker home screen]].
