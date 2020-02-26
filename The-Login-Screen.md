@@ -56,3 +56,18 @@ This option restricts database synchronization so that it will only attempt to s
 
 This setting configures whether database synchronization should attempt to synchronize to a remote CIMS server, or whether to use a local synchronization device, called a sidecar. This feature allows deployments with multiple devices sharing the same Internet connection to conserve Internet bandwidth and to drastically increase synchronization performance by eliminating the need for numerous mobile devices to synchronize the same content over the same Internet connection. When enabled, this setting requires a sidecar device on the same local network with access to the same campaign and it will disable direct synchronization with a remote CIMS server.
 
+### Sync Download Optimization
+
+This setting configures whether to use zsync when downloading database updates. ZSync is a method of synchronizing content that takes advantage of the similarity of existing data to the update. Enabling this setting will use more CPU during synchronization, but will often drastically reduce data usage.
+
+### Retain Sync History
+
+This setting configures the retention window for keeping sync history available on the "Download Data" screen. Increasing this window offers a longer trend, but consumes more storage and can reduce performance of the graph display.
+
+### Full Text Search
+
+This settings configures the application for using full-text search to quickly find locations, individuals, and hierarchy. Enabling this will enable the search bar within the application as well as automatic indexing of locations, individuals, and hierarchy created after it is enabled.
+
+### Automatic Database Search Indexing 
+
+This setting controls whether database indices should be automatically rebuilt after a user updates to a new campaign database on the "Download Data" screen. This setting can be useful in cases where the mobile device performance is too slow for the database size and stale search results are tolerable.
