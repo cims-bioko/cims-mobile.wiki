@@ -32,8 +32,27 @@ This item launches the application settings configuration page. We will discuss 
 
 ## Settings
 
-The application offers user-manageable settings to allow users to cater to their particular operation. We will discuss the various options and what they are for here.
+The application offers user-manageable settings to allow users to cater to their particular operation. We will now discuss the various options and what they do.
 
 [[/images/settings-screen.png|settings screenshot]]
 
+### Server URL
+
+This option allows the user to configure the application to communicate to an alternative server. By default, the application uses the production CIMS server for the Bioko Island Malaria Project, https://cims-bioko.org. End-users will not normally need to change this setting, unless explicitly instructed to do so.
+
+### Active Modules
+
+This setting allows the user to enable or disable modules of the current campaign. This can be useful in cases where a campaign has many common components, but some users need to see some modules and others do not.
+
+### Automatic Database Synchronization
+
+This setting configures whether database updates should be synchronized automatically, without user intervention. Disabling this means that users will need to manually request synchronization using the "Download Data" function in order to update their campaign data. This can be handy in certain deployments where the data should is fixed and does not change during the course of the campaign.
+
+### Sync On Wi-Fi
+
+This option restricts database synchronization so that it will only attempt to synchronize data if the connection is Wi-Fi. This option can be helpful for deployments that use mobile devices with both metered data connections as well as Wi-Fi, so that they do not unintentionally use up their expensive data balance.
+
+### Local Network Sync
+
+This setting configures whether database synchronization should attempt to synchronize to a remote CIMS server, or whether to use a local synchronization device, called a sidecar. This feature allows deployments with multiple devices sharing the same Internet connection to conserve Internet bandwidth and to drastically increase synchronization performance by eliminating the need for numerous mobile devices to synchronize the same content over the same Internet connection. When enabled, this setting requires a sidecar device on the same local network with access to the same campaign and it will disable direct synchronization with a remote CIMS server.
 
