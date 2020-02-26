@@ -4,6 +4,12 @@ This article describes the various functions of the login screen.
 
 First and foremost, the login screen is where fieldworkers login with their id and password. It is the first screen presented after initial setup and after logout. Fieldworker logins are used to identify which person is collecting the information using the CIMS, and to grant access to individuals authorized to collect data. Logins are downloaded as part of the campaign database, and they work completely offline. New logins added will only be available after a subsequent database update.
 
+## Campaign Updates
+
+Whenever the user visits the fieldworker login screen, the application will check to confirm that the campaign definition installed on the device is the latest version on the server. When different, the application downloads the new campaign definition and prompts the user to install it. Once installed, a database sync is requested since the database for the new campaign may be different than the old definition.
+
+[[images/campaign-update-prompt.png|campaign update screenshot]]
+
 ## Additional Functions
 
 In addition to allowing fieldworkers to login, you can slide in from the left side of the screen to reveal additional functions available.
