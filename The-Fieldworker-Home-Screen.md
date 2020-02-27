@@ -12,5 +12,9 @@ Moving our attention over to the right, we see an image of a magnifying glass. T
 
 ## Logout
 
-Moving further left to the top-left corner, a logout button is displayed. Tapping this button returns the user to the fieldworker login screen with all navigation history cleared (tapping back buttons on the mobile device will not re-enter the app) and the username and password is cleared so they must be re-entered. 
+Moving further left to the top-left corner, a logout button is displayed. Tapping this button returns the user to the fieldworker login screen with all navigation history cleared (tapping back buttons on the mobile device will not re-enter the app) and the username and password is cleared so they must be re-entered.
+
+## Favorites
+
+Moving our attention to the left-most column, we see the favorites section. This is where nodes that have been marked as favorites from the hierarchy navigator are shown. Tapping on the favorite brings you directly to that position in the hierarchy without having to navigate to it from the top.
 
