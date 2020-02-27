@@ -12,5 +12,5 @@ Moving our attention over to the right, we see an image of a magnifying glass. T
 
 ## Logout
 
-Moving left further to the top-left corner, a logout button is displayed. Tapping this button returns the user to the fieldworker login screen with all navigation history cleared (tapping back buttons on the mobile device will not re-enter the app) and the username and passwords
+Moving further left to the top-left corner, a logout button is displayed. Tapping this button returns the user to the fieldworker login screen with all navigation history cleared (tapping back buttons on the mobile device will not re-enter the app) and the username and password is cleared so they must be re-entered. 
 
