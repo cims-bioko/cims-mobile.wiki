@@ -14,3 +14,10 @@ Moving to the right is the magnifying glass. Tapping this opens a text area wher
 
 To the right of the magnifying glass is the logout button. This works just as the logout button on the fieldworker home screen. It sends the user back to the fieldworker login screen immediately, clears all credentials, and prevents the user from navigating back into the application using the android back button.
 
+## The Three Dots
+
+To the right of the logout button, there is a collapsed menu which can be opened by tapping on the button with three dots. Depending on the device or version of android, this may be displayed differently. In the image above you can see the three dots, and below you can see the menu that opens when it is tapped.
+
+[[images/hierarchy-nav-screenshot-menu-open.png|hierarchy navigator screenshot with menu open]]
+
+The menu contains all of the enabled (modules can be enabled and disabled in application settings) modules in the campaign. Tapping on one of the module names opens the hierarchy navigator of that module at the current position in the hierarchy. This is useful for quickly performing tasks at the same location that are separated into different modules.
