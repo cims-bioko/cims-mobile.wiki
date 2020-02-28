@@ -14,4 +14,4 @@ The following image is an example of what the user might see after executing a s
 
 ### Search Type
 
-Starting from the top-left, we see a selection box with "Basic Search" selected. Basic search is the simplest search interface. Here we see that it shows exactly what the user typed into the search bar. By selecting "Advanced Search", the user can see a more detailed query, which is the actual query the system runs for the equivalent basic search term. Advanced queries are much more powerful as they grant the user full control by means of the Lucene query language.
+Starting from the top-left, we see a selection box with "Basic Search" selected. Basic search is the simplest search interface. Here we see that it shows exactly what the user typed into the search bar. By selecting "Advanced Search", the user can see a more detailed query, which is the actual query the system runs for the equivalent basic search term. Advanced queries are much more powerful as they grant the user full control by means of the [Lucene query language](http://www.lucenetutorial.com/lucene-query-syntax.html).
