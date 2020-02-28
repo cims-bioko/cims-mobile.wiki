@@ -1,0 +1,1 @@
+This article describes the full text search functionality.
