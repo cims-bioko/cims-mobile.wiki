@@ -25,3 +25,11 @@ The menu contains all of the enabled (modules can be enabled and disabled in app
 ## Hierarchy Path
 
 To the far left under the back arrow is the hierarchy path. This column shows the current position in the hierarchy. The position is read from the top down. Each item shown was the node selected at each level in the hierarchy, except the bottom. The bottom displays the name of the current hierarchy level. Tapping on any item, except the bottom, will navigate back to that level.
+
+## Path Items
+
+The middle column is where the items corresponding to the current hierarchy path are displayed. Tapping on one of the displayed items navigates one level deeper in the hierarchy. Long tapping opens a menu where path items can be made "favorites", and unmade, which enables direct navigation to the item from the fieldworker home screen.
+
+## Launcher/Forms Area
+
+The right-most column is the launcher/forms area. This area is where launcher buttons appropriate for the hierarchy level are shown. Tapping a launcher button launches a new form based on the current hierarchy path. Below the launcher buttons, forms that have been created at the current hierarchy path are displayed. Tapping on a form opens the form editor. Long tapping opens a menu that allows the user to edit or delete the form.
