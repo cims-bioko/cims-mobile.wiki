@@ -21,3 +21,7 @@ To the right of the logout button, there is a collapsed menu which can be opened
 [[images/hierarchy-nav-screenshot-menu-open.png|hierarchy navigator screenshot with menu open]]
 
 The menu contains all of the enabled (modules can be enabled and disabled in application settings) modules in the campaign. Tapping on one of the module names opens the hierarchy navigator of that module at the current position in the hierarchy. This is useful for quickly performing tasks at the same location that are separated into different modules.
+
+## Hierarchy Path
+
+To the far left under the back arrow is the hierarchy path. This column shows the current position in the hierarchy. The position is read from the top down. Each item shown was the node selected at each level in the hierarchy, except the bottom. The bottom displays the name of the current hierarchy level. Tapping on any item, except the bottom, will navigate back to that level.
