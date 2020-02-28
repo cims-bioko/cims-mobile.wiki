@@ -76,7 +76,7 @@ This setting configures the retention window for keeping sync history available 
 
 ### Full Text Search
 
-This settings configures the application for using full-text search to quickly find locations, individuals, and hierarchy. Enabling this will enable the search bar within the application as well as automatic indexing of locations, individuals, and hierarchy created after it is enabled.
+This settings configures the application for using full-text search to quickly find locations, individuals, and hierarchy. Enabling this will enable [[the search bar]] within the application as well as automatic indexing of locations, individuals, and hierarchy created after it is enabled.
 
 ### Automatic Database Search Indexing 
 
