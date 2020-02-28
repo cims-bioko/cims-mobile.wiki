@@ -18,3 +18,10 @@ Moving further left to the top-left corner, a logout button is displayed. Tappin
 
 Moving our attention to the left-most column, we see the favorites section. This is where nodes that have been marked as favorites from the hierarchy navigator are shown. Tapping on the favorite brings you directly to that position in the hierarchy without having to navigate to it from the top.
 
+## Module List
+
+To the right of favorites is the module list. It contains the list of enabled modules in the current campaign. Modules can enabled and disabled in application settings. Tapping one of the items in the list launches the hierarchy navigator for that module.
+
+## Unsent Forms
+
+To the right of the module list, we see the unsent form section. All forms created by fieldworkers are displayed in this section until they are sent to the server. Tapping on a form opens it for editing. Long tapping a form opens a menu containing other operations, such as locating where the form was created from in the hierarchy or deleting it.
