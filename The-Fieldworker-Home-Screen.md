@@ -25,3 +25,5 @@ To the right of favorites is the module list. It contains the list of enabled mo
 ## Unsent Forms
 
 To the right of the module list, we see the unsent form section. All forms created by fieldworkers are displayed in this section until they are sent to the server. Tapping on a form opens it for editing. Long tapping a form opens a menu containing other operations, such as locating where the form was created from in the hierarchy or deleting it.
+
+Next, we look at [[the hierarchy navigation screen]].
